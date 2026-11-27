@@ -1,0 +1,1994 @@
+[
+{
+"id": "ucrania-russia",
+"titulo": "Guerra Rússia–Ucrânia",
+"pais": "Ucrânia / Rússia",
+"regiao": "Europa",
+"categoria": "Guerra",
+"severidade": 4,
+"tendencia": "estável",
+"lat": 48.3,
+"lng": 37.6,
+"local": "Frente de Donetsk (Pokrovsk–Kostiantynivka)",
+"resumo": "Frente terrestre quase parada enquanto os dois lados intensificam ataques de longo alcance; rodada trilateral em Abu Dhabi terminou sem avanço.",
+"contexto": "Na primeira rodada trilateral desde fevereiro, em Abu Dhabi (10–11/nov), a delegação russa manteve a exigência de que Kiev entregue as partes de Luhansk, Donetsk, Zaporizhzhia e Kherson que ainda controla, recusou trocas de território e qualquer zona desmilitarizada, e tentou subordinar o fim da guerra a uma renegociação da segurança europeia. EUA, Ucrânia e europeus defenderam garantias de segurança pós-guerra. No terreno, analistas do ISW registram dias sem avanços de nenhum lado, enquanto a Rússia lança ondas de drones e mísseis contra a rede elétrica e a Ucrânia atinge refinarias e instalações militares em profundidade.",
+"eventos": [
+{
+"data": "2026-11-07",
+"texto": "Rússia dispara 36 mísseis balísticos contra a infraestrutura energética; parte deles seria de fabricação norte-coreana.",
+"lat": 50.45,
+"lng": 30.52,
+"local": "Kiev"
+},
+{
+"data": "2026-11-10",
+"texto": "Ucrânia atinge a 123ª Planta de Reparo de Aeronaves, que faz manutenção dos A-50 russos.",
+"lat": 57.99,
+"lng": 31.35,
+"local": "Staraya Russa, Novgorod"
+},
+{
+"data": "2026-11-11",
+"texto": "Negociações em Abu Dhabi: Moscou rejeita trocas territoriais e zona desmilitarizada.",
+"lat": 24.45,
+"lng": 54.38,
+"local": "Abu Dhabi"
+},
+{
+"data": "2026-11-13",
+"texto": "Drone a jato russo danifica hospital em Kiev; pacientes evacuados.",
+"lat": 50.45,
+"lng": 30.52,
+"local": "Kiev"
+},
+{
+"data": "2026-11-15",
+"texto": "Ucrânia ataca o complexo petroquímico de Nizhnekamsk e a refinaria TAIF-NK.",
+"lat": 55.64,
+"lng": 51.82,
+"local": "Nizhnekamsk, Tartaristão"
+},
+{
+"data": "2026-11-17",
+"texto": "ONU: vítimas civis em outubro subiram 95% sobre out/2025 — ao menos 372 mortos e 1.981 feridos."
+},
+{
+"data": "2026-11-18",
+"texto": "Putin apresenta a guerra como peça das relações EUA–China–Rússia; Kremlin cogita conversa Trump–Putin."
+}
+],
+"atores": [
+"Forças Armadas da Ucrânia",
+"Forças Armadas da Rússia",
+"EUA (mediação)",
+"UE"
+],
+"numeros": [
+{
+"r": "Civis mortos (out/2026)",
+"v": "372+"
+},
+{
+"r": "Civis feridos (out/2026)",
+"v": "1.981+"
+},
+{
+"r": "Variação anual",
+"v": "+95%"
+}
+],
+"arcos": [
+{
+"de": [
+50.45,
+30.52
+],
+"para": [
+57.99,
+31.35
+],
+"r": "Ataque ucraniano a Staraya Russa"
+},
+{
+"de": [
+50.45,
+30.52
+],
+"para": [
+55.64,
+51.82
+],
+"r": "Ataque ucraniano a Nizhnekamsk"
+}
+],
+"paises": [
+"Ukraine",
+"Russia"
+],
+"fontes": [
+{
+"n": "ISW – avaliação 12/nov",
+"u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-12-2026"
+},
+{
+"n": "ISW – avaliação 18/nov",
+"u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-18-2026"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/amp/news/2026/11/13/russias-demands-come-from-different-reality-as-war-efforts-stagnates"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "gaza",
+"titulo": "Gaza: cessar-fogo à beira do colapso",
+"pais": "Palestina (Gaza) / Israel",
+"regiao": "Oriente Médio",
+"categoria": "Guerra",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 31.42,
+"lng": 34.36,
+"local": "Centro da Faixa de Gaza (Deir al-Balah)",
+"resumo": "Tanques israelenses voltaram a avançar no centro de Gaza pela primeira vez em um ano; o Conselho da Paz de Trump alerta para colapso iminente da trégua.",
+"contexto": "A trégua em vigor desde 10/out/2025 contém o pior da guerra, mas ataques israelenses continuam quase diariamente. Em 18/nov, o exército ordenou evacuações e entrou com blindados no centro da Faixa, e o ministro da Defesa, Israel Katz, disse que áreas tomadas além da linha do cessar-fogo devem virar zonas de segurança permanentes. O Conselho da Paz, criado sob o plano de 20 pontos de Trump, avisou que o acordo pode ruir sem ação imediata. O Ministério da Saúde de Gaza contabiliza mais de 74 mil mortos desde 2023; chuvas e frio agravam a situação dos deslocados.",
+"eventos": [
+{
+"data": "2026-11-11",
+"texto": "Tenda de família deslocada atingida em Sheikh Radwan, norte de Gaza City.",
+"lat": 31.53,
+"lng": 34.46,
+"local": "Gaza City"
+},
+{
+"data": "2026-11-12",
+"texto": "Ataque ao Hospital Nasser mata seis pessoas, incluindo um cirurgião.",
+"lat": 31.346,
+"lng": 34.303,
+"local": "Khan Younis"
+},
+{
+"data": "2026-11-18",
+"texto": "Ordem de evacuação e avanço de tanques no centro de Gaza, o primeiro em um ano.",
+"lat": 31.42,
+"lng": 34.36,
+"local": "Centro de Gaza"
+},
+{
+"data": "2026-11-18",
+"texto": "Conselho da Paz alerta que o cessar-fogo enfrenta colapso iminente."
+}
+],
+"atores": [
+"Israel (IDF)",
+"Hamas",
+"Conselho da Paz (EUA)",
+"Egito e Catar (mediadores)"
+],
+"numeros": [
+{
+"r": "Mortos desde 2023 (MS Gaza)",
+"v": "74.000+"
+},
+{
+"r": "Trégua em vigor desde",
+"v": "10/out/2025"
+}
+],
+"arcos": [],
+"paises": [
+"Palestine",
+"Israel"
+],
+"fontes": [
+{
+"n": "Irish News / Reuters",
+"u": "https://irishnews.com/news/world/israeli-tanks-advance-into-central-gaza-strip-for-the-first-time-in-a-year-A2HT5GE2BJCERPSQCYEBS3XNPE/"
+},
+{
+"n": "Saudi Gazette",
+"u": "https://saudigazette.com.sa/article/666343/world/trumps-board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action"
+},
+{
+"n": "Common Dreams",
+"u": "https://www.commondreams.org/news/gaza-yellow-line-assault"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "cisjordania",
+"titulo": "Cisjordânia: violência de colonos e anexação de fato",
+"pais": "Palestina (Cisjordânia)",
+"regiao": "Oriente Médio",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 32.05,
+"lng": 35.25,
+"local": "Cisjordânia central (Ramallah–Nablus)",
+"resumo": "Outubro registrou o maior nível mensal de violência de colonos já medido pela ONU; o ACLED projeta 2026 como o pior ano da década.",
+"contexto": "Ataques de colonos, frequentemente ao lado de soldados, vêm deslocando comunidades beduínas e de pastores, sobretudo na Área C. Novos postos avançados se multiplicam e o governo segue licitando moradias em assentamentos. Organizações israelenses e a ONU descrevem uma anexação já em curso, mesmo sem declaração formal.",
+"eventos": [
+{
+"data": "2026-11-04",
+"texto": "Colonos ligados ao grupo Nachala tomam oito casas palestinas em Al-Duyuk al-Tahta.",
+"lat": 31.87,
+"lng": 35.42,
+"local": "Jericó"
+},
+{
+"data": "2026-11-06",
+"texto": "Primeira comunidade beduína removida da área E-1, a leste de Jerusalém.",
+"lat": 31.8,
+"lng": 35.3,
+"local": "E-1"
+},
+{
+"data": "2026-11-09",
+"texto": "Menino de 14 anos morto a tiros por soldados; ambulâncias impedidas de chegar.",
+"lat": 32.3,
+"lng": 35.2,
+"local": "Burqa, Nablus"
+},
+{
+"data": "2026-11-10",
+"texto": "Governo israelense põe em licitação mais 823 casas em assentamentos."
+}
+],
+"atores": [
+"Colonos israelenses",
+"IDF",
+"Autoridade Palestina"
+],
+"numeros": [
+{
+"r": "Ataques/mês (jan–abr, ONU)",
+"v": "~190"
+},
+{
+"r": "Postos avançados criados em 2026",
+"v": "65+ (até ago)"
+}
+],
+"arcos": [],
+"paises": [],
+"fontes": [
+{
+"n": "FMEP – relatório semanal",
+"u": "https://fmep.org/blog/resourcecat/fmep-settlement-report/"
+},
+{
+"n": "Latin Times / AFP",
+"u": "https://www.latintimes.com/un-condemns-settler-seizure-palestinian-homes-jericho-600963"
+},
+{
+"n": "ONU News",
+"u": "https://news.un.org/en/story/2026/07/1168045"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "libano",
+"titulo": "Líbano: ataques israelenses e desarmamento do Hezbollah",
+"pais": "Líbano / Israel",
+"regiao": "Oriente Médio",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 33.38,
+"lng": 35.48,
+"local": "Sul do Líbano (Nabatieh)",
+"resumo": "Israel mantém ataques quase diários no sul e no Bekaa; Beirute negocia com os EUA um arranjo de segurança para substituir a UNIFIL.",
+"contexto": "O Hezbollah arrastou o Líbano para a guerra regional em 2 de março, após a morte do líder supremo iraniano em ataques EUA–Israel. Com a trégua posterior, Israel segue mirando o que diz serem depósitos e campos do grupo. O presidente Joseph Aoun pede que o Hezbollah entregue as armas e aceitou conversas trilaterais com Israel mediadas pelos EUA; a retirada da UNIFIL abriu disputa sobre quem fará o monitoramento da fronteira.",
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Ataque israelense a campo de refugiados palestinos mata 13.",
+"lat": 33.54,
+"lng": 35.38,
+"local": "Ain al-Hilweh, Sídon"
+},
+{
+"data": "2026-11-16",
+"texto": "Enviado dos EUA Mike Waltz e Aoun discutem a fase pós-UNIFIL.",
+"lat": 33.83,
+"lng": 35.54,
+"local": "Baabda"
+},
+{
+"data": "2026-11-17",
+"texto": "Aoun pede publicamente que o Hezbollah entregue as armas.",
+"lat": 33.89,
+"lng": 35.5,
+"local": "Beirute"
+},
+{
+"data": "2026-11-26",
+"texto": "IDF diz ter atingido foguetes num campo da força Radwan.",
+"lat": 33.6,
+"lng": 35.75,
+"local": "Ain el-Tineh, Bekaa Ocidental"
+},
+{
+"data": "2026-11-27",
+"texto": "Lei proíbe venda de imóveis em áreas ocupadas por Israel."
+}
+],
+"atores": [
+"Israel (IDF)",
+"Hezbollah",
+"Governo libanês",
+"EUA"
+],
+"numeros": [
+{
+"r": "Eventos mapeados em nov.",
+"v": "230+"
+}
+],
+"arcos": [],
+"paises": [
+"Lebanon"
+],
+"fontes": [
+{
+"n": "WarHistory – Líbano nov/2026",
+"u": "https://warhistory.org/maps/lebanon/2026-11?amp=0"
+},
+{
+"n": "bdnews24 / Reuters",
+"u": "https://bdnews24.com/world/middle-east/e1e909a1cef7"
+},
+{
+"n": "Middle East Monitor",
+"u": "https://www.middleeastmonitor.com/?p=879512"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "ira",
+"titulo": "Irã: guerra com EUA/Israel, bloqueio e Estreito de Ormuz",
+"pais": "Irã",
+"regiao": "Oriente Médio",
+"categoria": "Guerra",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 35.69,
+"lng": 51.39,
+"local": "Teerã",
+"resumo": "Sob bloqueio naval dos EUA, Teerã alterna sinais de negociação e ameaças de ataque preventivo; minas e drones mantêm o Golfo em alerta.",
+"contexto": "A guerra EUA–Israel contra o Irã, iniciada no início de março de 2026, matou o líder supremo Ali Khamenei; Mojtaba Khamenei o sucedeu. Após um cessar-fogo instável em abril, Washington impôs um bloqueio. Em novembro, Trump disse que a guerra estaria “terminando rápido” e adiou novos ataques após falar com o premiê do Catar, mas autoridades iranianas exigem que os EUA aceitem sete condições. A Assembleia de Especialistas pediu revisão da doutrina nuclear e a AIEA está preocupada com a usina de enriquecimento de Isfahan. Internamente, a crise econômica levou a racionamento de pão em províncias.",
+"eventos": [
+{
+"data": "2026-11-07",
+"texto": "CENTCOM diz ter atingido embarcação que tentava furar o bloqueio."
+},
+{
+"data": "2026-11-07",
+"texto": "Guarda Revolucionária diz que dois petroleiros atingiram minas e pegaram fogo.",
+"lat": 26.56,
+"lng": 56.25,
+"local": "Estreito de Ormuz"
+},
+{
+"data": "2026-11-10",
+"texto": "Trump fala em fim próximo da guerra; Teerã chama de notícia falsa."
+},
+{
+"data": "2026-11-12",
+"texto": "Assembleia de Especialistas pede revisão da doutrina nuclear; AIEA preocupada com Isfahan.",
+"lat": 32.65,
+"lng": 51.67,
+"local": "Isfahan"
+},
+{
+"data": "2026-11-16",
+"texto": "Chegada do porta-aviões USS Theodore Roosevelt; Irã ameaça atacar primeiro."
+},
+{
+"data": "2026-11-17",
+"texto": "CENTCOM intercepta drones iranianos lançados contra o Bahrein.",
+"lat": 26.07,
+"lng": 50.55,
+"local": "Bahrein"
+}
+],
+"atores": [
+"Irã (IRGC)",
+"EUA (CENTCOM)",
+"Israel",
+"Catar e Iraque (mediação)"
+],
+"numeros": [
+{
+"r": "Eventos mapeados em nov.",
+"v": "140+"
+}
+],
+"arcos": [
+{
+"de": [
+32.0,
+51.5
+],
+"para": [
+26.07,
+50.55
+],
+"r": "Drones iranianos contra o Bahrein"
+}
+],
+"paises": [
+"Iran"
+],
+"fontes": [
+{
+"n": "Iran International – Ormuz",
+"u": "https://www.iranintl.com/en/202611076011"
+},
+{
+"n": "Iran International – Bahrein",
+"u": "https://www.iranintl.com/en/202611170533"
+},
+{
+"n": "Al Jazeera – ao vivo 16/nov",
+"u": "https://aljazeera.com/amp/news/liveblog/2026/11/16/iran-war-live-tehran-warns-it-may-strike-first-before-another-us-attack"
+},
+{
+"n": "WarHistory – Irã nov/2026",
+"u": "https://warhistory.org/de/maps/iran/2026-11?amp=0"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "iemen-arabia",
+"titulo": "Iêmen: Houthis x coalizão saudita",
+"pais": "Iêmen / Arábia Saudita",
+"regiao": "Oriente Médio",
+"categoria": "Guerra",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 15.37,
+"lng": 44.19,
+"local": "Sanaa",
+"resumo": "Desde 7/nov os Houthis atacam a Arábia Saudita diariamente — Aramco em Riad, oleoduto Leste–Oeste e Yanbu — em resposta a bombardeios sauditas.",
+"contexto": "A guerra civil iemenita voltou com força em 2026: a coalizão saudita bombardeou a pista do aeroporto de Sanaa em julho e os Houthis tomaram o porto de Mocha em setembro. Desde então o grupo declarou bloqueio naval à Arábia Saudita e passou a mirar instalações de petróleo. Segundo o WSJ, os Houthis pedem US$ 51 bilhões para encerrar o conflito; a Síria anunciou o envio de 600 soldados à fronteira saudita com o Iêmen.",
+"eventos": [
+{
+"data": "2026-11-08",
+"texto": "Míssil Houthi danifica prédio da Aramco.",
+"lat": 24.71,
+"lng": 46.68,
+"local": "Riad"
+},
+{
+"data": "2026-11-12",
+"texto": "Drones contra estação de bombeamento do oleoduto Leste–Oeste e instalação em Yanbu.",
+"lat": 24.09,
+"lng": 38.06,
+"local": "Yanbu"
+},
+{
+"data": "2026-11-13",
+"texto": "Houthis reivindicam ataque ao Aeroporto Internacional Rei Khalid.",
+"lat": 24.96,
+"lng": 46.7,
+"local": "Riad"
+},
+{
+"data": "2026-11-09",
+"texto": "Ataque aéreo atinge vila de Al-Shariya, a leste de Sanaa.",
+"lat": 15.37,
+"lng": 44.3,
+"local": "Al-Shariya"
+}
+],
+"atores": [
+"Houthis (Ansar Allah)",
+"Arábia Saudita",
+"Governo iemenita reconhecido",
+"Irã"
+],
+"numeros": [
+{
+"r": "Exigência Houthi (WSJ)",
+"v": "US$ 51 bi"
+},
+{
+"r": "Tropas sírias à fronteira",
+"v": "600"
+}
+],
+"arcos": [
+{
+"de": [
+15.37,
+44.19
+],
+"para": [
+24.71,
+46.68
+],
+"r": "Mísseis/drones contra Riad"
+},
+{
+"de": [
+15.37,
+44.19
+],
+"para": [
+24.09,
+38.06
+],
+"r": "Drones contra Yanbu"
+}
+],
+"paises": [
+"Yemen"
+],
+"fontes": [
+{
+"n": "Long War Journal",
+"u": "https://www.longwarjournal.org/?p=128285"
+},
+{
+"n": "bdnews24 / Reuters",
+"u": "https://bdnews24.com/world/middle-east/3owqsboxcw"
+},
+{
+"n": "Maritime Executive",
+"u": "https://maritime-executive.com/article/houthi-forces-hit-saudi-aramco-s-headquarters-building"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "sudao",
+"titulo": "Sudão: guerra SAF x RSF em Kordofan",
+"pais": "Sudão",
+"regiao": "África",
+"categoria": "Guerra",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 13.18,
+"lng": 30.22,
+"local": "El Obeid, Kordofan do Norte",
+"resumo": "O exército retomou mais de 30 vilas em Kordofan em novembro e avança sobre Al Nahud; a RSF controla todo Darfur e abriu nova frente no Nilo Azul.",
+"contexto": "Desde a queda de El Fasher para a RSF, em outubro de 2025, o país está dividido de fato: o oeste com os paramilitares, o centro e o leste com o exército. Kordofan virou o eixo da guerra. O ACLED registra avanços do SAF em Kordofan do Norte e do Oeste, com uso intenso de drones; a ONU alerta para o custo civil desses ataques. Há fome confirmada em El Fasher e Kadugli e incursões na fronteira com o Chade.",
+"eventos": [
+{
+"data": "2026-11-08",
+"texto": "SAF e aliados avançam contra a RSF e derrubam drone.",
+"lat": 12.5,
+"lng": 28.8,
+"local": "Kordofan Ocidental"
+},
+{
+"data": "2026-11-15",
+"texto": "Drones do exército bombardeiam posições da RSF; tropas avançam sobre Al Nahud.",
+"lat": 12.7,
+"lng": 28.43,
+"local": "Al Nahud"
+},
+{
+"data": "2026-11-12",
+"texto": "RSF avança em frente secundária no estado do Nilo Azul.",
+"lat": 11.79,
+"lng": 34.39,
+"local": "Ed Damazin"
+},
+{
+"data": "2025-10-26",
+"texto": "Queda de El Fasher: RSF completa controle dos cinco estados de Darfur.",
+"lat": 13.63,
+"lng": 25.35,
+"local": "El Fasher"
+}
+],
+"atores": [
+"Forças Armadas do Sudão (SAF)",
+"Forças de Apoio Rápido (RSF)",
+"EAU, Egito (apoios externos)"
+],
+"numeros": [
+{
+"r": "Localidades retomadas pelo SAF (nov)",
+"v": "30+"
+}
+],
+"arcos": [],
+"paises": [
+"Sudan"
+],
+"fontes": [
+{
+"n": "The National",
+"u": "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/11/14/how-saf-successes-in-sudans-kordofan-could-turn-tide-against-the-rsf"
+},
+{
+"n": "Sudan Tribune",
+"u": "https://sudantribune.com/?p=321257"
+},
+{
+"n": "CTP – Africa File 12/nov",
+"u": "https://www.criticalthreats.org/analysis/fgs-sfc-al-shabaab-somalia-sudan-saf-rsf"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "etiopia-eritreia",
+"titulo": "Etiópia: guerra no Tigré e risco de guerra com a Eritreia",
+"pais": "Etiópia / Eritreia",
+"regiao": "África",
+"categoria": "Guerra",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 14.4,
+"lng": 38.78,
+"local": "Rama, fronteira Tigré–Eritreia",
+"resumo": "Tropas federais empurram as forças do TPLF para a fronteira; a Eritreia mobiliza em larga escala e os dois países romperam relações.",
+"contexto": "A guerra voltou ao Tigré em setembro, quando forças tigrínias tomaram aeroportos; o governo federal retomou Mekelle no início de outubro. Etiópia e Eritreia romperam relações e se acusam mutuamente de agressão na ONU — Adis Abeba acusa Asmara de apoiar o TPLF, enquanto a Eritreia vê ameaça na busca etíope por acesso ao Mar Vermelho. Ministros europeus pediram máxima contenção em 11/nov.",
+"eventos": [
+{
+"data": "2026-11-07",
+"texto": "Confrontos entre ENDF e forças tigrínias em Rama.",
+"lat": 14.4,
+"lng": 38.78,
+"local": "Rama"
+},
+{
+"data": "2026-11-13",
+"texto": "ENDF desloca tropas em direção a Adigrat.",
+"lat": 14.28,
+"lng": 39.46,
+"local": "Adigrat"
+},
+{
+"data": "2026-11-14",
+"texto": "Relatos de mobilização militar ampla na Eritreia.",
+"lat": 15.34,
+"lng": 38.93,
+"local": "Asmara"
+},
+{
+"data": "2026-11-04",
+"texto": "Etiópia fecha o consulado sudanês em Asosa.",
+"lat": 10.07,
+"lng": 34.53,
+"local": "Asosa"
+},
+{
+"data": "2026-11-01",
+"texto": "Toque de recolher militar em Mekelle.",
+"lat": 13.5,
+"lng": 39.47,
+"local": "Mekelle"
+}
+],
+"atores": [
+"Forças federais (ENDF)",
+"TPLF/TDF",
+"Eritreia (EDF)",
+"Sudão"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Ethiopia",
+"Eritrea"
+],
+"fontes": [
+{
+"n": "CTP – Ethiopia War Security Review 17/nov",
+"u": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-17-2026"
+},
+{
+"n": "AllAfrica / DW",
+"u": "https://allafrica.com/stories/202611180081.html"
+},
+{
+"n": "Al Jazeera",
+"u": "https://aljazeera.com/news/2026/10/11/ethiopia-eritrea-ramp-up-rhetoric-are-they-inching-towards-war"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "rd-congo",
+"titulo": "Leste da RD Congo: M23/AFC",
+"pais": "RD Congo",
+"regiao": "África",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "estável",
+"lat": -1.68,
+"lng": 29.22,
+"local": "Goma, Kivu do Norte",
+"resumo": "Processos de paz rivais (Doha e Washington) não contêm a violência; o M23 integra nova coalizão, a FRN, que já se reuniu com a MONUSCO.",
+"contexto": "O M23, apoiado por Ruanda segundo Kinshasa, EUA e peritos da ONU, controla Goma e outras cidades desde 2025. O acordo-quadro de Doha (nov/2025) e o roteiro de agosto de 2026 instalaram uma missão de verificação do cessar-fogo, mas só parte dos protocolos foi assinada. Em outubro surgiu a Frente para a Refundação da Nação (FRN).",
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Chefe da MONUSCO se reúne com líderes da nova coalizão FRN.",
+"lat": -1.68,
+"lng": 29.22,
+"local": "Goma"
+},
+{
+"data": "2026-11-18",
+"texto": "Esforços de paz rivais não conseguem conter violência no leste."
+},
+{
+"data": "2026-08-24",
+"texto": "Missão de monitoramento do cessar-fogo chega à RDC."
+}
+],
+"atores": [
+"M23/AFC (FRN)",
+"FARDC",
+"Wazalendo",
+"Ruanda",
+"MONUSCO"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Dem. Rep. Congo"
+],
+"fontes": [
+{
+"n": "Africanews / AP",
+"u": "https://www.africanews.com/amp/2026/11/03/un-peacekeeping-head-meets-leaders-of-rebel-coalition-in-eastern-drc/"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "mali",
+"titulo": "Mali: junta sitiada por JNIM e rebeldes tuaregues",
+"pais": "Mali",
+"regiao": "África",
+"categoria": "Insurgência",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 12.64,
+"lng": -8.0,
+"local": "Bamako",
+"resumo": "O bloqueio jihadista às estradas de Bamako persiste; Kidal segue com a FLA e o JNIM desde a ofensiva de abril que matou o ministro da Defesa.",
+"contexto": "Em 25/abr/2026, ataques coordenados do JNIM (Al-Qaeda) e da Frente de Libertação do Azawad atingiram Kati e várias regiões; o ministro da Defesa Sadio Camara morreu e Kidal caiu. Desde então o JNIM impõe bloqueio às rotas de acesso à capital, queima comboios e convoca uma frente unida para derrubar a junta de Assimi Goïta, apoiada pelo Africa Corps russo.",
+"eventos": [
+{
+"data": "2026-04-25",
+"texto": "Ofensiva coordenada; ministro da Defesa morto em Kati.",
+"lat": 12.74,
+"lng": -8.07,
+"local": "Kati"
+},
+{
+"data": "2026-04-28",
+"texto": "FLA e JNIM assumem o controle de Kidal.",
+"lat": 18.44,
+"lng": 1.41,
+"local": "Kidal"
+},
+{
+"data": "2026-07-06",
+"texto": "Combates pelo campo de Anefis, onde estão junta e paramilitares russos.",
+"lat": 18.05,
+"lng": 0.6,
+"local": "Anefis"
+},
+{
+"data": "2026-11-07",
+"texto": "Nova onda de ataques do JNIM no Mali, Burkina e Níger na primeira semana de novembro."
+}
+],
+"atores": [
+"Junta militar (FAMa)",
+"JNIM",
+"FLA (tuaregues)",
+"Africa Corps (Rússia)"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Mali"
+],
+"fontes": [
+{
+"n": "PBS / AP",
+"u": "https://www.pbs.org/newshour/amp/world/malian-defense-minister-killed-in-attack-as-jihadi-and-rebel-forces-seized-towns-and-military-bases"
+},
+{
+"n": "Ahram Online / AFP",
+"u": "https://english.ahram.org.eg/News/572320.aspx"
+},
+{
+"n": "HumAngle",
+"u": "https://www.humanglemedia.com/jnims-cross-border-attacks-threaten-sahel-regions-security-architecture"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "sahel-central",
+"titulo": "Burkina Faso e Níger: ofensiva jihadista",
+"pais": "Burkina Faso / Níger",
+"regiao": "África",
+"categoria": "Insurgência",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 14.01,
+"lng": 0.75,
+"local": "Téra, região de Tillabéri (Níger)",
+"resumo": "Emboscada perto de Téra matou ao menos 37 civis em 12/nov; o JNIM atacou milícias VDP no Burkina Faso no início do mês.",
+"contexto": "A região da tríplice fronteira Mali–Burkina–Níger é o epicentro da insurgência ligada à Al-Qaeda e ao Estado Islâmico. As três juntas romperam com a CEDEAO e formaram a Aliança dos Estados do Sahel, o que enfraqueceu a cooperação regional; a violência se espalha para Benin e o noroeste da Nigéria.",
+"eventos": [
+{
+"data": "2026-11-12",
+"texto": "Homens armados matam ao menos 37 civis em emboscada.",
+"lat": 14.01,
+"lng": 0.75,
+"local": "Téra"
+},
+{
+"data": "2026-11-03",
+"texto": "JNIM mata oito membros das VDP e toma munição em Kari.",
+"lat": 13.45,
+"lng": -1.9,
+"local": "Burkina Faso"
+}
+],
+"atores": [
+"JNIM",
+"Estado Islâmico Sahel",
+"Juntas de Burkina e Níger",
+"VDP"
+],
+"numeros": [
+{
+"r": "Civis mortos em Téra",
+"v": "37+"
+}
+],
+"arcos": [],
+"paises": [
+"Burkina Faso",
+"Niger"
+],
+"fontes": [
+{
+"n": "DH / AFP",
+"u": "https://www.dhnet.be/dernieres-depeches/2026/11/13/niger-au-moins-37-civils-tues-par-des-hommes-armes-dans-louest-JXVUWYB6BNACTIBCPJ3FYPHZV4/"
+},
+{
+"n": "HumAngle",
+"u": "https://www.humanglemedia.com/jnims-cross-border-attacks-threaten-sahel-regions-security-architecture"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "nigeria",
+"titulo": "Nigéria: jihadismo no nordeste e na fronteira com Benin",
+"pais": "Nigéria",
+"regiao": "África",
+"categoria": "Insurgência",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 11.85,
+"lng": 13.16,
+"local": "Maiduguri, Borno",
+"resumo": "ISWAP e Boko Haram seguem ativos no nordeste; JNIM e EI do Sahel se expandem pela fronteira Benin–Níger–Nigéria.",
+"contexto": "O ACLED aponta alta de 86% nos eventos jihadistas nas zonas de fronteira entre 2024 e 2025, com o JNIM realizando suas primeiras operações dentro da Nigéria. Os EUA bombardearam alvos do EI em Sokoto em dezembro de 2025. Em abril de 2026, um general morreu em ataque a base em Borno.",
+"eventos": [
+{
+"data": "2026-04-10",
+"texto": "Jihadistas matam um general e soldados em base no estado de Borno.",
+"lat": 11.85,
+"lng": 13.16,
+"local": "Borno"
+},
+{
+"data": "2026-02-15",
+"texto": "Ao menos 46 mortos em ataques a três vilas no estado de Niger.",
+"lat": 9.93,
+"lng": 5.6,
+"local": "Estado de Niger"
+},
+{
+"data": "2025-12-25",
+"texto": "Ataques aéreos dos EUA contra o EI do Sahel em Sokoto.",
+"lat": 13.06,
+"lng": 5.24,
+"local": "Sokoto"
+}
+],
+"atores": [
+"ISWAP",
+"Boko Haram",
+"JNIM",
+"Lakurawa/EI Sahel",
+"Forças nigerianas"
+],
+"numeros": [
+{
+"r": "Alta de eventos na fronteira (2024→25)",
+"v": "+86%"
+}
+],
+"arcos": [],
+"paises": [
+"Nigeria"
+],
+"fontes": [
+{
+"n": "Guardian Nigeria / ACLED",
+"u": "https://guardian.ng/news/nigeria/national/islamist-militancy-surges-in-nigeria-despite-us-intervention-acled-report/"
+},
+{
+"n": "Africanews",
+"u": "https://www.africanews.com/2026/04/10/nigeria-jihadists-kill-army-general-and-soldiers-in-attack-on-borno-state-base/"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "somalia",
+"titulo": "Somália: crise constitucional e al-Shabaab",
+"pais": "Somália",
+"regiao": "África",
+"categoria": "Crise política",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 2.05,
+"lng": 45.32,
+"local": "Mogadíscio",
+"resumo": "A Suprema Corte derrubou decisão do governo federal; rebeldes Laftagareen atacam Baidoa e o al-Shabaab explora a crise.",
+"contexto": "A prorrogação do mandato presidencial provocou combates em Mogadíscio em julho. No estado do Sudoeste, a rebelião ligada a Laftagareen, iniciada em maio, tomou três capitais distritais em outubro e já atacou Baidoa ao menos nove vezes. O al-Shabaab fechou acordo com facções Hawadle em Hiiraan e aumentou sua arrecadação, enquanto o exército mantém operações pontuais.",
+"eventos": [
+{
+"data": "2026-11-02",
+"texto": "Novo ataque rebelde contra Baidoa, capital de fato do Sudoeste.",
+"lat": 3.11,
+"lng": 43.65,
+"local": "Baidoa"
+},
+{
+"data": "2026-11-12",
+"texto": "Suprema Corte anula decisão do governo federal.",
+"lat": 2.05,
+"lng": 45.32,
+"local": "Mogadíscio"
+},
+{
+"data": "2026-11-16",
+"texto": "Exército diz ter matado chefe de finanças do al-Shabaab em Bakool.",
+"lat": 4.1,
+"lng": 43.9,
+"local": "Bakool"
+}
+],
+"atores": [
+"Governo federal",
+"Oposição/estados federados",
+"al-Shabaab",
+"AUSSOM"
+],
+"numeros": [
+{
+"r": "Ataques a Baidoa",
+"v": "9+"
+}
+],
+"arcos": [],
+"paises": [
+"Somalia"
+],
+"fontes": [
+{
+"n": "CTP – Africa File 12/nov",
+"u": "https://www.criticalthreats.org/analysis/fgs-sfc-al-shabaab-somalia-sudan-saf-rsf"
+},
+{
+"n": "Dawan Africa",
+"u": "https://www.dawan.africa/news/somali-army-says-it-kills-al-shabaab-leader-in-charge-of-collecting-money-in-bakool"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "sudao-do-sul",
+"titulo": "Sudão do Sul: julgamento de Machar e risco de guerra",
+"pais": "Sudão do Sul",
+"regiao": "África",
+"categoria": "Crise política",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 4.85,
+"lng": 31.58,
+"local": "Juba",
+"resumo": "O julgamento por traição do vice-presidente afastado Riek Machar se arrasta e corrói o acordo de paz de 2018, cujo prazo vence em dezembro.",
+"contexto": "Machar e sete aliados respondem por assassinato, traição e crimes contra a humanidade ligados a um ataque em Nasir. Peritos da ONU dizem que forças leais a Kiir e à oposição seguem se enfrentando em grande parte do país e que o conflito que se desenha seria diferente dos anteriores.",
+"eventos": [
+{
+"data": "2026-11-01",
+"texto": "Ministro da Justiça admite atrasos, mas diz que o processo se aproxima do fim.",
+"lat": 4.85,
+"lng": 31.58,
+"local": "Juba"
+},
+{
+"data": "2026-12-01",
+"texto": "Prazo final do acordo de paz revitalizado (R-ARCSS)."
+}
+],
+"atores": [
+"Salva Kiir (SPLM)",
+"Riek Machar (SPLM-IO)",
+"White Army"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"S. Sudan"
+],
+"fontes": [
+{
+"n": "Radio Tamazuj",
+"u": "https://www.radiotamazuj.org/en/news/article/justice-minister-acknowledges-delays-in-machar-case"
+},
+{
+"n": "Star Tribune / AP",
+"u": "https://www.startribune.com/treason-trial-of-south-sudans-suspended-vp-is-further-eroding-peace-deal-un-experts-say/601545056"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "mocambique",
+"titulo": "Moçambique: insurgência em Cabo Delgado",
+"pais": "Moçambique",
+"regiao": "África",
+"categoria": "Insurgência",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -11.65,
+"lng": 39.55,
+"local": "Mueda, Cabo Delgado",
+"resumo": "O Estado Islâmico Moçambique matou ao menos 19 pessoas entre 21 e 31 de outubro e atuou em nove distritos da província.",
+"contexto": "A insurgência entra no nono ano. Mais de 7 mil pessoas foram deslocadas entre 21/set e 27/out. A ONU avalia que uma vitória militar não está próxima; tropas ruandesas protegem a área do projeto de gás da TotalEnergies.",
+"eventos": [
+{
+"data": "2026-10-31",
+"texto": "Ataques em vilas entre Mueda e Muidumbe deixam ao menos 19 mortos.",
+"lat": -11.65,
+"lng": 39.55,
+"local": "Mueda"
+}
+],
+"atores": [
+"Estado Islâmico Moçambique",
+"FADM",
+"Ruanda"
+],
+"numeros": [
+{
+"r": "Deslocados (21/set–27/out)",
+"v": "7.029"
+}
+],
+"arcos": [],
+"paises": [
+"Mozambique"
+],
+"fontes": [
+{
+"n": "Rio Times / ACLED",
+"u": "https://www.riotimesonline.com/mozambique-cabo-delgado-19-killed-mueda-muidumbe/"
+},
+{
+"n": "APA News",
+"u": "https://fr.apanews.net/?p=332384"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "madagascar",
+"titulo": "Madagascar: transição militar contestada",
+"pais": "Madagascar",
+"regiao": "África",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -18.88,
+"lng": 47.51,
+"local": "Antananarivo",
+"resumo": "Um ano após a queda de Rajoelina, a junta do coronel Randrianirina enfrenta descontentamento da geração Z e da oposição.",
+"contexto": "Protestos da geração Z contra cortes de água e luz derrubaram o presidente Andry Rajoelina em outubro de 2025, quando a unidade militar CAPSAT tomou o poder. Em março de 2026 o líder militar demitiu o premiê e suspendeu o governo; a Suprema Corte dissolveu uma coalizão de oposição e sociedade civil. A União Africana cobra diálogo inclusivo e calendário eleitoral.",
+"eventos": [
+{
+"data": "2026-03-10",
+"texto": "Líder militar demite o primeiro-ministro e suspende o governo.",
+"lat": -18.88,
+"lng": 47.51,
+"local": "Antananarivo"
+},
+{
+"data": "2026-05-13",
+"texto": "Suprema Corte dissolve o grupo de oposição GCAP."
+}
+],
+"atores": [
+"Junta (CAPSAT)",
+"Movimento Gen Z",
+"Oposição",
+"União Africana"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Madagascar"
+],
+"fontes": [
+{
+"n": "Foreign Policy",
+"u": "https://foreignpolicy.com/2026/05/13/madagascar-gen-z-movement-protests-military-government-elections-democracy/"
+},
+{
+"n": "Amani Africa",
+"u": "https://amaniafrica-et.org/update-on-the-situation-in-madagascar/"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "guine-bissau",
+"titulo": "Guiné-Bissau: junta militar antes das eleições",
+"pais": "Guiné-Bissau",
+"regiao": "África",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 11.86,
+"lng": -15.6,
+"local": "Bissau",
+"resumo": "Militares que tomaram o poder em novembro de 2025 marcaram eleições para dezembro de 2026.",
+"contexto": "O general Horta Inta-A Na Man lidera a junta. A CEDEAO pressiona por uma transição civil e o pleito previsto para dezembro será o teste.",
+"eventos": [
+{
+"data": "2026-12-01",
+"texto": "Eleições previstas para dezembro de 2026.",
+"lat": 11.86,
+"lng": -15.6,
+"local": "Bissau"
+}
+],
+"atores": [
+"Junta militar",
+"CEDEAO",
+"Partidos de oposição"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Guinea-Bissau"
+],
+"fontes": [
+{
+"n": "AllAfrica",
+"u": "https://allafrica.com/stories/202603230001.html"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "venezuela",
+"titulo": "Venezuela: transição sob tutela dos EUA",
+"pais": "Venezuela",
+"regiao": "Américas",
+"categoria": "Tensão internacional",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 10.5,
+"lng": -66.91,
+"local": "Caracas",
+"resumo": "Os EUA assinaram com o governo interino de Delcy Rodríguez um acordo para restabelecer laços militares, dez meses após capturarem Maduro.",
+"contexto": "Em 3/jan/2026, a operação “Absolute Resolve” bombardeou Caracas e levou Nicolás Maduro aos EUA. Delcy Rodríguez assumiu interinamente; Washington mantém pressão militar e controle sobre o petróleo, e a transição democrática segue indefinida. Em 18/nov, o secretário de Defesa Pete Hegseth visitou Miraflores e anunciou cooperação em treinamento e inteligência.",
+"eventos": [
+{
+"data": "2026-11-18",
+"texto": "Hegseth se reúne com Delcy Rodríguez; acordo de cooperação militar.",
+"lat": 10.506,
+"lng": -66.917,
+"local": "Palácio de Miraflores"
+},
+{
+"data": "2026-01-03",
+"texto": "Ataques dos EUA a Caracas e captura de Maduro.",
+"lat": 10.5,
+"lng": -66.91,
+"local": "Caracas"
+}
+],
+"atores": [
+"Governo interino (Delcy Rodríguez)",
+"EUA",
+"Oposição venezuelana"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Venezuela"
+],
+"fontes": [
+{
+"n": "WBTV / AP",
+"u": "https://www.wbtv.com/2026/11/18/us-venezuela-sign-deal-reestablish-military-ties-hegseth-says-visit-interim-leaders/"
+},
+{
+"n": "CFR – Global Conflict Tracker",
+"u": "https://www.cfr.org/global-conflict-tracker/conflict/instability-venezuela"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "cuba",
+"titulo": "Cuba: colapso energético sob bloqueio de petróleo dos EUA",
+"pais": "Cuba",
+"regiao": "Américas",
+"categoria": "Crise política",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 23.11,
+"lng": -82.37,
+"local": "Havana",
+"resumo": "Apagões nacionais recorrentes e escassez de combustível após o bloqueio de petróleo imposto por Washington em janeiro alimentam protestos raros.",
+"contexto": "Uma ordem executiva de janeiro de 2026 ameaçou com tarifas qualquer país que fornecesse combustível a Cuba; México e Venezuela pararam de enviar. A ilha sofreu ao menos seis apagões nacionais em 2026 e Havana viu, em maio, a maior noite de protestos desde o início da crise, com hospitais suspendendo cirurgias.",
+"eventos": [
+{
+"data": "2026-09-18",
+"texto": "Novo apagão nacional, o sexto do ano.",
+"lat": 23.11,
+"lng": -82.37,
+"local": "Havana"
+},
+{
+"data": "2026-05-13",
+"texto": "Maior noite de protestos e panelaços em Havana.",
+"lat": 23.13,
+"lng": -82.38,
+"local": "Havana"
+}
+],
+"atores": [
+"Governo cubano",
+"EUA",
+"Manifestantes"
+],
+"numeros": [
+{
+"r": "Apagões nacionais em 2026",
+"v": "6+"
+}
+],
+"arcos": [],
+"paises": [
+"Cuba"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/9/19/cuba-works-to-restore-power-after-another-major-nationwide-blackout"
+},
+{
+"n": "Arab News / Reuters",
+"u": "https://www.arabnews.com/node/2643526/world"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "haiti",
+"titulo": "Haiti: domínio das gangues e força de supressão",
+"pais": "Haiti",
+"regiao": "Américas",
+"categoria": "Crise humanitária",
+"severidade": 4,
+"tendencia": "estável",
+"lat": 18.54,
+"lng": -72.34,
+"local": "Porto Príncipe",
+"resumo": "Mais de mil mortos no 3º trimestre; gangues atuam em cinco dos dez departamentos enquanto a nova força internacional se instala.",
+"contexto": "As gangues controlam cerca de 85–90% de Porto Príncipe. A Força de Supressão de Gangues (GSF), autorizada em 2025, teve o mandato renovado por seis meses em 29/set. O Crisis Group alerta que missões sobrepostas e polícia mal treinada ameaçam os ganhos. Os EUA encerraram o TPS para haitianos em julho e deportam centenas.",
+"eventos": [
+{
+"data": "2026-11-16",
+"texto": "ONU: mais de 1.000 mortos entre julho e setembro.",
+"lat": 18.54,
+"lng": -72.34,
+"local": "Porto Príncipe"
+},
+{
+"data": "2026-09-29",
+"texto": "Conselho de Segurança prorroga mandato da GSF."
+},
+{
+"data": "2026-09-15",
+"texto": "Ataques em Kenscoff deslocam mais de 2.600 pessoas.",
+"lat": 18.45,
+"lng": -72.28,
+"local": "Kenscoff"
+}
+],
+"atores": [
+"Viv Ansanm (gangues)",
+"Polícia Nacional",
+"GSF",
+"Governo de transição"
+],
+"numeros": [
+{
+"r": "Mortos no 3º tri/2026",
+"v": "1.000+"
+},
+{
+"r": "Deslocados internos",
+"v": "1,3 mi+"
+}
+],
+"arcos": [],
+"paises": [
+"Haiti"
+],
+"fontes": [
+{
+"n": "DevelopmentAid / ONU",
+"u": "https://www.developmentaid.org/amp/news-stream/post/214884/haiti-records-more-than-1000-killings-between-july-and-september-un-reports"
+},
+{
+"n": "Global R2P",
+"u": "https://www.globalr2p.org/countries/haiti/"
+},
+{
+"n": "Latin Times / Crisis Group",
+"u": "https://www.latintimes.com/haiti-police-reform-security-gang-operations-report-601504"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "bolivia",
+"titulo": "Bolívia: bloqueios contra o governo Paz",
+"pais": "Bolívia",
+"regiao": "Américas",
+"categoria": "Protestos",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -16.5,
+"lng": -68.15,
+"local": "La Paz – El Alto",
+"resumo": "Seguidores de Evo Morales mantêm bloqueios em La Paz e El Alto; contramanifestantes pedem o fim das interdições.",
+"contexto": "Desde maio, mineiros, camponeses e grupos ligados a Morales exigem a renúncia do presidente Rodrigo Paz em meio à pior crise econômica em 40 anos. Paz decretou estado de emergência em junho; dezenas de dias de bloqueios deixaram ao menos 14 mortos.",
+"eventos": [
+{
+"data": "2026-11-14",
+"texto": "Bloqueios continuam em La Paz e El Alto; protestos contra as interdições.",
+"lat": -16.5,
+"lng": -68.19,
+"local": "El Alto"
+},
+{
+"data": "2026-06-20",
+"texto": "Estado de emergência nacional após 50 dias de protestos.",
+"lat": -16.5,
+"lng": -68.15,
+"local": "La Paz"
+}
+],
+"atores": [
+"Governo Rodrigo Paz",
+"Evo Morales e apoiadores",
+"Sindicatos mineiros"
+],
+"numeros": [
+{
+"r": "Mortos nos protestos",
+"v": "14+"
+}
+],
+"arcos": [],
+"paises": [
+"Bolivia"
+],
+"fontes": [
+{
+"n": "Última Hora",
+"u": "https://www.ultimahora.com/queremos-trabajar-el-otro-clamor-en-bolivia"
+},
+{
+"n": "bdnews24 / Reuters",
+"u": "https://bdnews24.com/world/19bf8485d3f4"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "brasil",
+"titulo": "Brasil: contestação do resultado eleitoral",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -15.8,
+"lng": -47.86,
+"local": "Brasília",
+"resumo": "Lula foi reeleito em 25/out com virada inédita; Flávio Bolsonaro não reconheceu o resultado e anunciou pedido de anulação na Justiça.",
+"contexto": "Pela primeira vez desde 1989, o segundo colocado no 1º turno venceu o 2º. O dia da votação teve episódio sem precedentes: o ministro Cristiano Zanin, do STF, determinou a prorrogação da votação até as 19h. A tensão entre o Congresso e o STF, com pedidos de impeachment de ministros, é apontada como desafio para o novo mandato.",
+"eventos": [
+{
+"data": "2026-10-25",
+"texto": "STF prorroga votação; Lula é declarado eleito pelo TSE às 21h10.",
+"lat": -15.8,
+"lng": -47.86,
+"local": "Brasília"
+},
+{
+"data": "2026-10-25",
+"texto": "Flávio Bolsonaro rejeita o resultado e anuncia pedido de anulação."
+}
+],
+"atores": [
+"Lula (PT)",
+"Flávio Bolsonaro (PL)",
+"TSE",
+"STF"
+],
+"numeros": [
+{
+"r": "1º turno: Flávio / Lula",
+"v": "47,0% / 45,2%"
+}
+],
+"arcos": [],
+"paises": [],
+"fontes": [
+{
+"n": "Times Brasil / CNBC",
+"u": "https://timesbrasil.com.br/brasil/decisao-2026-em-discurso-lula-promete-governar-para-todos-flavio-rejeita-resultado-e-diz-que-vai-pedir-anulacao-da-eleicao/"
+},
+{
+"n": "Agência Senado",
+"u": "https://www12.senado.leg.br/noticias/materias/2026/10/25/lula-2018vira2019-e-e-reeleito-para-quarto-mandato-de-presidente"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "equador",
+"titulo": "Equador: escalada da violência de gangues",
+"pais": "Equador",
+"regiao": "Américas",
+"categoria": "Conflito armado",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": -3.26,
+"lng": -79.96,
+"local": "Machala, El Oro",
+"resumo": "A guerra entre Los Lobos e a dissidência Los Lobos Box elevou a violência contra civis a recordes; eleições locais ocorrem em 29/nov.",
+"contexto": "O governo de Daniel Noboa perdeu o referendo de 2025 para uma Constituinte e bases estrangeiras. A fragmentação das gangues após prisões e mortes de chefes alimenta disputas internas, com massacres em prisões e alta de homicídios.",
+"eventos": [
+{
+"data": "2026-11-29",
+"texto": "Eleições locais sob forte esquema de segurança."
+},
+{
+"data": "2026-07-31",
+"texto": "ACLED: violência de gangues contra civis atinge máxima mensal.",
+"lat": -2.19,
+"lng": -79.89,
+"local": "Guayaquil"
+}
+],
+"atores": [
+"Governo Noboa",
+"Los Lobos",
+"Los Lobos Box",
+"Los Choneros"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Ecuador"
+],
+"fontes": [
+{
+"n": "ACLED – América Latina jul/2026",
+"u": "https://acleddata.com/all-analysis-ecuador"
+},
+{
+"n": "Americas Quarterly",
+"u": "https://americasquarterly.org/issue_category/security"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "servia",
+"titulo": "Sérvia: fim da era Vučić",
+"pais": "Sérvia",
+"regiao": "Europa",
+"categoria": "Crise política",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 44.82,
+"lng": 20.46,
+"local": "Belgrado",
+"resumo": "A Lista Estudantil venceu as eleições antecipadas de 25/out com maioria absoluta; Vučić reconheceu a derrota após 14 anos no poder.",
+"contexto": "Dois anos de protestos estudantis, desencadeados pelo desabamento da marquise da estação de Novi Sad em 2024, culminaram em participação recorde. A Crta estimou 51,5% para a Lista Estudantil e cerca de 40% para a coalizão de Vučić. O novo governo enfrenta o desafio de reformas anticorrupção e o equilíbrio entre UE e Rússia.",
+"eventos": [
+{
+"data": "2026-10-25",
+"texto": "Vučić admite derrota; estudantes celebram diante da Assembleia.",
+"lat": 44.81,
+"lng": 20.46,
+"local": "Belgrado"
+},
+{
+"data": "2026-10-26",
+"texto": "Comemorações em Novi Sad, berço dos protestos.",
+"lat": 45.27,
+"lng": 19.83,
+"local": "Novi Sad"
+}
+],
+"atores": [
+"Lista Estudantil",
+"SNS (Vučić)"
+],
+"numeros": [
+{
+"r": "Lista Estudantil (Crta)",
+"v": "51,5%"
+},
+{
+"r": "Coalizão de Vučić",
+"v": "40,4%"
+}
+],
+"arcos": [],
+"paises": [
+"Serbia"
+],
+"fontes": [
+{
+"n": "European Western Balkans",
+"u": "https://europeanwesternbalkans.com/2026/10/25/the-student-list-won-snap-parliamentary-elections-in-serbia/"
+},
+{
+"n": "Brussels Signal",
+"u": "https://brusselssignal.eu/2026/10/serbian-students-end-vucics-14-years-in-power/"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "georgia",
+"titulo": "Geórgia: um ano de protestos pró-UE",
+"pais": "Geórgia",
+"regiao": "Europa",
+"categoria": "Protestos",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 41.7,
+"lng": 44.8,
+"local": "Avenida Rustaveli, Tbilisi",
+"resumo": "Manifestações contínuas desde a suspensão das negociações com a UE; o país tem cerca de 150 presos de consciência.",
+"contexto": "O premiê Irakli Kobakhidze suspendeu a adesão à UE até 2028, gerando protestos diários diante do Parlamento. O Sonho Georgiano endureceu a repressão a imprensa e sociedade civil; manifestantes exigem novas eleições e libertação de presos políticos, como a jornalista Mzia Amaglobeli.",
+"eventos": [
+{
+"data": "2026-11-28",
+"texto": "Aniversário dos protestos contínuos; novas marchas convocadas.",
+"lat": 41.7,
+"lng": 44.8,
+"local": "Tbilisi"
+}
+],
+"atores": [
+"Sonho Georgiano",
+"Oposição e sociedade civil"
+],
+"numeros": [
+{
+"r": "Presos de consciência",
+"v": "~150"
+}
+],
+"arcos": [],
+"paises": [
+"Georgia"
+],
+"fontes": [
+{
+"n": "JAMnews",
+"u": "https://jam-news.net/year-of-continuous-demonstrations-video-blog-from-protests-in-georgia/"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "taiwan",
+"titulo": "Taiwan: exercícios “silenciosos” da China",
+"pais": "Taiwan / China",
+"regiao": "Ásia-Pacífico",
+"categoria": "Tensão internacional",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 25.03,
+"lng": 121.56,
+"local": "Taipé",
+"resumo": "Pequim concentrou mais de 100 navios militares e da guarda costeira no Pacífico Ocidental em exercícios não anunciados de negação de área.",
+"contexto": "Segundo autoridades de Taiwan, as manobras do início de novembro simularam ataques a forças e cidades, sem anúncio público para evitar reação diplomática. Analistas não veem ação militar iminente, mas o padrão lembra ensaios de bloqueio, como o “Justice Mission 2025” de dezembro passado.",
+"eventos": [
+{
+"data": "2026-11-05",
+"texto": "Ministro da Defesa Wellington Koo fala em dissuasão militar chinesa.",
+"lat": 25.03,
+"lng": 121.56,
+"local": "Taipé"
+},
+{
+"data": "2026-11-10",
+"texto": "Taiwan denuncia exercícios de negação de área no Pacífico Ocidental.",
+"lat": 23.5,
+"lng": 124.5,
+"local": "Pacífico Ocidental"
+}
+],
+"atores": [
+"China (ELP e guarda costeira)",
+"Taiwan",
+"EUA e Japão"
+],
+"numeros": [
+{
+"r": "Navios mobilizados",
+"v": "100+"
+}
+],
+"arcos": [],
+"paises": [
+"Taiwan"
+],
+"fontes": [
+{
+"n": "Star-Advertiser / Reuters",
+"u": "https://www.staradvertiser.com/2026/11/13/breaking-news/china-stages-unannounced-pacific-drills-in-intimidation-of-taiwan/"
+},
+{
+"n": "ThePrint / Reuters",
+"u": "https://theprint.in/world/taiwan-says-china-is-conducting-area-denial-drills-in-western-pacific/3094717/"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "mar-sul-china",
+"titulo": "Mar do Sul da China: Filipinas x China",
+"pais": "Filipinas / China",
+"regiao": "Ásia-Pacífico",
+"categoria": "Tensão internacional",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 9.72,
+"lng": 115.86,
+"local": "Banco Second Thomas (Ren'ai)",
+"resumo": "Abalroamentos, canhões d'água e uma “reserva natural” chinesa em Scarborough aprofundam a disputa; EUA reiteram que defenderão Manila.",
+"contexto": "Os incidentes se multiplicaram desde julho, quando um marinheiro filipino ficou ferido junto ao navio encalhado no Second Thomas. Em setembro, a guarda costeira chinesa abalroou um barco de pesca filipino perto de Palawan. Pequim declarou Scarborough reserva natural com proibição de pesca. Os dois países dizem buscar um Código de Conduta até o fim do ano.",
+"eventos": [
+{
+"data": "2026-11-10",
+"texto": "Guarda costeira chinesa denuncia missão filipina de reabastecimento.",
+"lat": 9.72,
+"lng": 115.86,
+"local": "Second Thomas"
+},
+{
+"data": "2026-11-15",
+"texto": "Reuters: cresce o fosso entre Manila e Pequim."
+},
+{
+"data": "2026-09-18",
+"texto": "Navio chinês abalroa embarcação de pesca filipina.",
+"lat": 9.9,
+"lng": 117.0,
+"local": "Perto de Palawan"
+},
+{
+"data": "2026-08-12",
+"texto": "Manobras perigosas em Scarborough.",
+"lat": 15.15,
+"lng": 117.76,
+"local": "Scarborough"
+}
+],
+"atores": [
+"China",
+"Filipinas",
+"EUA"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Philippines"
+],
+"fontes": [
+{
+"n": "Internazionale / Reuters",
+"u": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/15/rift-deepens-between-the-philippines-china-over-south-china-sea"
+},
+{
+"n": "USNI News",
+"u": "https://news.usni.org/2026/10/09/philippine-and-chinese-incidents-spike-in-south-china-sea-luzon-strait"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "coreias",
+"titulo": "Península Coreana: minas na DMZ e mísseis",
+"pais": "Coreia do Norte / Coreia do Sul",
+"regiao": "Ásia-Pacífico",
+"categoria": "Tensão internacional",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 37.96,
+"lng": 126.68,
+"local": "Zona Desmilitarizada (Panmunjom)",
+"resumo": "Após minas ferirem três soldados sul-coreanos, as duas Coreias testaram mísseis e Pyongyang ignora a oferta de conversas militares.",
+"contexto": "Seul acusa o Norte de plantar minas ao sul da linha de demarcação; Pyongyang chama a acusação de farsa na ONU, exibiu um obus apontado para o Sul e anunciou a volta das transmissões de propaganda. Desde janeiro, soldados norte-coreanos cruzaram a linha ao menos 50 vezes.",
+"eventos": [
+{
+"data": "2026-09-21",
+"texto": "Explosão de minas na DMZ fere três soldados sul-coreanos.",
+"lat": 37.96,
+"lng": 126.68,
+"local": "DMZ"
+},
+{
+"data": "2026-10-25",
+"texto": "Obus norte-coreano visto junto à fronteira.",
+"lat": 37.77,
+"lng": 126.68,
+"local": "Gimpo"
+},
+{
+"data": "2026-10-29",
+"texto": "Coreia do Norte dispara mísseis em meio à disputa.",
+"lat": 39.02,
+"lng": 125.75,
+"local": "Pyongyang"
+}
+],
+"atores": [
+"Coreia do Norte",
+"Coreia do Sul",
+"EUA"
+],
+"numeros": [
+{
+"r": "Cruzamentos da linha em 2026",
+"v": "50+"
+}
+],
+"arcos": [],
+"paises": [
+"North Korea",
+"South Korea"
+],
+"fontes": [
+{
+"n": "Arms Control Association",
+"u": "https://www.armscontrol.org/node/15539"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/amp/news/2026/10/29/north-korea-fires-missiles-as-row-over-landmine-blast-intensifies"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "paquistao-afeganistao",
+"titulo": "Paquistão x Talibã afegão",
+"pais": "Paquistão / Afeganistão",
+"regiao": "Ásia-Pacífico",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 34.1,
+"lng": 71.1,
+"local": "Passagem de Torkham",
+"resumo": "Confrontos de fronteira desde 29/out; o TTP matou 10 policiais em 11/nov e o comércio bilateral desabou.",
+"contexto": "Islamabad acusa Cabul de abrigar o TTP e realiza ataques aéreos (Operação Ghazab lil-Haq) desde fevereiro. As conversas no Formato de Moscou fracassaram em outubro, e há relatos de contatos paquistaneses com grupos antitalibãs.",
+"eventos": [
+{
+"data": "2026-11-01",
+"texto": "Confrontos em Angoor Adda e perto de Torkham.",
+"lat": 32.6,
+"lng": 69.68,
+"local": "Angoor Adda"
+},
+{
+"data": "2026-11-05",
+"texto": "Paquistão diz ter frustrado infiltração do TTP em Kurram.",
+"lat": 33.9,
+"lng": 70.1,
+"local": "Shalozan, Kurram"
+},
+{
+"data": "2026-11-11",
+"texto": "Ataque reivindicado pelo TTP mata 10 policiais paquistaneses."
+},
+{
+"data": "2026-09-24",
+"texto": "Ataques aéreos paquistaneses em Khost, Kandahar e Paktia.",
+"lat": 33.34,
+"lng": 69.92,
+"local": "Khost"
+}
+],
+"atores": [
+"Exército do Paquistão",
+"Talibã afegão",
+"TTP"
+],
+"numeros": [
+{
+"r": "Policiais mortos (11/nov)",
+"v": "10"
+}
+],
+"arcos": [],
+"paises": [
+"Pakistan",
+"Afghanistan"
+],
+"fontes": [
+{
+"n": "FDD Long War Journal",
+"u": "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
+},
+{
+"n": "Asia News Network",
+"u": "https://asianews.network/?p=312060"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "mianmar",
+"titulo": "Mianmar: guerra civil e novas eleições da junta",
+"pais": "Mianmar",
+"regiao": "Ásia-Pacífico",
+"categoria": "Guerra",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 19.76,
+"lng": 96.08,
+"local": "Naypyidaw",
+"resumo": "A junta anunciou eleições suplementares para abril em 55 distritos, inclusive em zonas de combate, enquanto a guerra continua.",
+"contexto": "As eleições de dez/2025–jan/2026, vistas como farsa pela ONU e governos ocidentais, ocorreram em apenas parte dos municípios. O país está entre os cinco com violência política mais intensa do mundo, segundo o ACLED, com o Exército Arakan, a KIA e forças da resistência ainda em guerra contra o regime.",
+"eventos": [
+{
+"data": "2026-11-06",
+"texto": "Comissão eleitoral anuncia votação suplementar em abril.",
+"lat": 19.76,
+"lng": 96.08,
+"local": "Naypyidaw"
+},
+{
+"data": "2026-11-04",
+"texto": "Governo de Unidade Nacional alerta EUA contra priorizar interesses próprios."
+}
+],
+"atores": [
+"Junta (Tatmadaw)",
+"NUG/PDF",
+"Exército Arakan",
+"KIA"
+],
+"numeros": [
+{
+"r": "Distritos na votação de abril",
+"v": "55"
+}
+],
+"arcos": [],
+"paises": [
+"Myanmar"
+],
+"fontes": [
+{
+"n": "The Irrawaddy",
+"u": "https://www.irrawaddy.com/?p=156436"
+},
+{
+"n": "The Star / AFP",
+"u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/06/myanmar-announces-by-elections-expanding-parliament-writ-and-confident-of-holding-on-to-territories"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "siria",
+"titulo": "Síria: integração das SDF e impasse em Sweida",
+"pais": "Síria",
+"regiao": "Oriente Médio",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 32.71,
+"lng": 36.57,
+"local": "Sweida",
+"resumo": "Damasco avança na integração das forças curdas, mas Sweida segue sob controle druso e Israel mantém presença no sul.",
+"contexto": "O cessar-fogo de janeiro com as SDF previu a integração de suas instituições ao Estado. Em Sweida, onde confrontos em 2025 deixaram mais de 2 mil mortos, cresce a demanda por autonomia ou independência, com apoio israelense. A Síria anunciou o envio de 600 soldados à fronteira saudita com o Iêmen.",
+"eventos": [
+{
+"data": "2026-11-08",
+"texto": "Síria enviará 600 soldados à fronteira sul saudita.",
+"lat": 33.51,
+"lng": 36.29,
+"local": "Damasco"
+},
+{
+"data": "2026-01-18",
+"texto": "Cessar-fogo e acordo de integração com as SDF.",
+"lat": 36.2,
+"lng": 37.15,
+"local": "Aleppo"
+}
+],
+"atores": [
+"Governo al-Sharaa",
+"SDF",
+"Milícias drusas",
+"Israel",
+"Turquia"
+],
+"numeros": [],
+"arcos": [],
+"paises": [
+"Syria"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/1/18/syria-announces-ceasefire-agreement-with-kurd-led-sdf-after-heavy-fighting"
+},
+{
+"n": "Long War Journal",
+"u": "https://www.longwarjournal.org/?p=128285"
+}
+],
+"atualizado": "2026-11-27T19:50:00Z"
+}
+]

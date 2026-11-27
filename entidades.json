@@ -1,0 +1,1154 @@
+[
+{
+"id": "onu-csnu",
+"sigla": "ONU",
+"nome": "Conselho de Segurança da ONU",
+"tipo": "Organização internacional",
+"lat": 40.7489,
+"lng": -73.968,
+"local": "Sede da ONU, Nova York",
+"resumo": "Órgão que autoriza missões de paz e sanções; em 2026 encerra a UNIFIL, mantém a missão na Somália e conduz a escolha do próximo secretário-geral.",
+"papel": "Define mandatos de missões (UNIFIL, MONUSCO, UNMISS), autoriza a força anti-gangues no Haiti e a força de estabilização de Gaza (Res. 2803).",
+"crises": [
+"libano",
+"rd-congo",
+"sudao-do-sul",
+"haiti",
+"somalia",
+"gaza",
+"sudao",
+"ucrania-russia"
+],
+"eventos": [
+{
+"data": "2026-12-31",
+"texto": "Fim das operações da UNIFIL previsto pela resolução 2790."
+},
+{
+"data": "2026-09-29",
+"texto": "Prorrogação por seis meses do mandato da Força de Supressão de Gangues no Haiti."
+},
+{
+"data": "2025-11-25",
+"texto": "Início formal da seleção do próximo secretário-geral."
+}
+],
+"presencas": [
+{
+"lat": 46.2266,
+"lng": 6.1402,
+"local": "Genebra",
+"texto": "Escritório da ONU e Conselho de Direitos Humanos"
+}
+],
+"fontes": [
+{
+"n": "Times of Israel",
+"u": "https://www.timesofisrael.com/un-security-council-renews-unifil-mission-for-one-final-year-before-shutdown/"
+},
+{
+"n": "Security Council Report",
+"u": "https://www.securitycouncilreport.org/monthly-forecast/2025-12/status-update-since-our-november-forecast-7.php"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "unifil",
+"sigla": "UNIFIL",
+"nome": "Força Interina da ONU no Líbano",
+"tipo": "Missão de paz",
+"lat": 33.1153,
+"lng": 35.1386,
+"local": "Quartel-general, Naqoura",
+"resumo": "Em fase final: deve cessar operações em 31/dez/2026 e retirar quase todo o efetivo até meados de 2027.",
+"papel": "Monitora a Linha Azul entre Israel e Líbano e apoia o Exército libanês; hoje limitada a registrar violações.",
+"crises": [
+"libano"
+],
+"eventos": [
+{
+"data": "2026-08-27",
+"texto": "Força contava com mais de 7.400 militares de 46 países (Stimson)."
+},
+{
+"data": "2026-11-16",
+"texto": "EUA e Líbano discutem arranjo de segurança para substituir a missão."
+}
+],
+"presencas": [
+{
+"lat": 33.2,
+"lng": 35.4,
+"local": "Setor oeste/leste ao sul do Litani",
+"texto": "Patrulhas na Linha Azul"
+}
+],
+"fontes": [
+{
+"n": "Stimson Center",
+"u": "https://www.stimson.org/2026/unifils-drawdown-and-the-future-of-security-in-southern-lebanon/"
+},
+{
+"n": "The New Arab / AFP",
+"u": "https://www.newarab.com/news/un-force-withdraw-most-troops-lebanon-mid-2027?amp=1"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "monusco",
+"sigla": "MONUSCO",
+"nome": "Missão da ONU na RD Congo",
+"tipo": "Missão de paz",
+"lat": -4.3217,
+"lng": 15.3126,
+"local": "Quartel-general, Kinshasa",
+"resumo": "Mantém presença no leste e dialoga com a nova coalizão rebelde FRN, que inclui o M23.",
+"papel": "Proteção de civis e apoio ao monitoramento do cessar-fogo do processo de Doha.",
+"crises": [
+"rd-congo"
+],
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Chefe da missão se reúne com líderes da FRN em Goma."
+}
+],
+"presencas": [
+{
+"lat": -1.6792,
+"lng": 29.2228,
+"local": "Goma",
+"texto": "Contatos com a FRN/M23"
+},
+{
+"lat": 1.5594,
+"lng": 30.2522,
+"local": "Bunia, Ituri",
+"texto": "Base da missão"
+}
+],
+"fontes": [
+{
+"n": "Africanews / AP",
+"u": "https://www.africanews.com/amp/2026/11/03/un-peacekeeping-head-meets-leaders-of-rebel-coalition-in-eastern-drc/"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "unmiss",
+"sigla": "UNMISS",
+"nome": "Missão da ONU no Sudão do Sul",
+"tipo": "Missão de paz",
+"lat": 4.8594,
+"lng": 31.5713,
+"local": "Juba",
+"resumo": "Acompanha o acordo de paz de 2018, cada vez mais corroído pelo julgamento de Riek Machar.",
+"papel": "Proteção de civis e bases de acolhimento de deslocados.",
+"crises": [
+"sudao-do-sul"
+],
+"eventos": [],
+"presencas": [
+{
+"lat": 9.53,
+"lng": 31.66,
+"local": "Malakal",
+"texto": "Sítio de proteção de civis"
+}
+],
+"fontes": [
+{
+"n": "Star Tribune / AP",
+"u": "https://www.startribune.com/treason-trial-of-south-sudans-suspended-vp-is-further-eroding-peace-deal-un-experts-say/601545056"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "gsf-haiti",
+"sigla": "GSF",
+"nome": "Força de Supressão de Gangues (Haiti)",
+"tipo": "Missão de paz",
+"lat": 18.58,
+"lng": -72.29,
+"local": "Porto Príncipe",
+"resumo": "Sucedeu a missão liderada pelo Quênia em 1º/abr/2026, com teto de 5.500 militares e policiais e poder de prisão.",
+"papel": "Neutralizar gangues, proteger infraestrutura e abrir acesso humanitário, ao lado da polícia haitiana.",
+"crises": [
+"haiti"
+],
+"eventos": [
+{
+"data": "2026-10-18",
+"texto": "Quatro soldados salvadorenhos da força desaparecem em área controlada por gangues."
+},
+{
+"data": "2026-09-29",
+"texto": "Conselho de Segurança prorroga o mandato por seis meses."
+},
+{
+"data": "2026-04-01",
+"texto": "Chegam as primeiras tropas, do Chade."
+}
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/4/1/first-troops-from-un-backed-gang-suppression-force-arrive-in-haiti"
+},
+{
+"n": "GI-TOC",
+"u": "https://globalinitiative.net/?p=44199"
+}
+],
+"presencas": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "aussom",
+"sigla": "AUSSOM",
+"nome": "Missão da União Africana na Somália",
+"tipo": "Missão de paz",
+"lat": 2.0136,
+"lng": 45.3047,
+"local": "Aeroporto de Mogadíscio",
+"resumo": "Cerca de 12 mil soldados; depois de anunciar o fim do apoio, os EUA recuaram em novembro e vão financiar o suporte logístico da ONU por mais um ano.",
+"papel": "Principal força de apoio ao exército somali contra o al-Shabaab.",
+"crises": [
+"somalia"
+],
+"eventos": [
+{
+"data": "2026-11-16",
+"texto": "EUA revertem decisão e financiarão o escritório de apoio da ONU por mais um ano."
+},
+{
+"data": "2026-07-01",
+"texto": "EUA avisam a UA que deixariam de financiar o UNSOS após 31/dez."
+},
+{
+"data": "2026-04-21",
+"texto": "UE anuncia € 75 milhões para o componente militar."
+}
+],
+"presencas": [
+{
+"lat": 3.11,
+"lng": 43.65,
+"local": "Baidoa",
+"texto": "Setor Sudoeste"
+},
+{
+"lat": -0.36,
+"lng": 42.55,
+"local": "Kismayo",
+"texto": "Setor Jubaland"
+}
+],
+"fontes": [
+{
+"n": "Citizen Digital / AFP",
+"u": "https://citizen.digital/article/in-reversal-us-to-fund-un-military-support-in-somalia-for-another-year-n393976"
+},
+{
+"n": "Dawn / AFP",
+"u": "https://www.dawn.com/news/2012844"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "otan",
+"sigla": "OTAN",
+"nome": "Organização do Tratado do Atlântico Norte",
+"tipo": "Aliança militar",
+"lat": 50.877,
+"lng": 4.4219,
+"local": "Quartel-general, Bruxelas",
+"resumo": "Sob Mark Rutte, aposta no reforço europeu (“OTAN 3.0”) e no apoio de longo prazo à Ucrânia enquanto lida com ações híbridas russas.",
+"papel": "Defesa coletiva do flanco leste; coordena ajuda militar à Ucrânia e capacidades antidrone.",
+"crises": [
+"ucrania-russia"
+],
+"eventos": [
+{
+"data": "2026-11-17",
+"texto": "Grupo de Contato de Defesa da Ucrânia se reúne no QG; Rutte promete apoio além do inverno."
+},
+{
+"data": "2026-11-12",
+"texto": "Rutte participa da cúpula da Comunidade Política Europeia em Dublin."
+},
+{
+"data": "2026-07-07",
+"texto": "Cúpula de Ancara anuncia mais de US$ 40 bilhões em defesa antidrone em cinco anos."
+}
+],
+"presencas": [
+{
+"lat": 59.26,
+"lng": 25.96,
+"local": "Tapa, Estônia",
+"texto": "Grupo de batalha avançado"
+},
+{
+"lat": 57.08,
+"lng": 24.32,
+"local": "Ādaži, Letônia",
+"texto": "Grupo de batalha avançado"
+},
+{
+"lat": 55.03,
+"lng": 24.38,
+"local": "Rukla, Lituânia",
+"texto": "Grupo de batalha avançado"
+},
+{
+"lat": 53.81,
+"lng": 21.94,
+"local": "Orzysz, Polônia",
+"texto": "Grupo de batalha avançado"
+},
+{
+"lat": 45.92,
+"lng": 24.8,
+"local": "Cincu, Romênia",
+"texto": "Grupo de batalha avançado"
+},
+{
+"lat": 42.52,
+"lng": 26.18,
+"local": "Novo Selo, Bulgária",
+"texto": "Grupo de batalha avançado"
+}
+],
+"fontes": [
+{
+"n": "Brussels Times",
+"u": "https://www.brusselstimes.com/2412642/nato-pledges-long-term-support-for-ukraine-amid-calls-for-stronger-defence"
+},
+{
+"n": "Novaya Gazeta Europe",
+"u": "https://novayagazeta.eu/en/articles/2026/07/07/nato-announces-new-arms-deals-as-europe-seeks-to-show-trump-and-putin-its-investing-in-defence-en-news"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "ue",
+"sigla": "UE",
+"nome": "União Europeia",
+"tipo": "Organização internacional",
+"lat": 50.8434,
+"lng": 4.3826,
+"local": "Comissão Europeia, Bruxelas",
+"resumo": "Propôs em 18/nov um novo empréstimo de € 45 bilhões à Ucrânia para 2027, a ser pago só quando a Rússia indenizar o país.",
+"papel": "Maior financiador da Ucrânia; sanções à Rússia; financia missões africanas como a AUSSOM.",
+"crises": [
+"ucrania-russia",
+"somalia",
+"georgia",
+"servia"
+],
+"eventos": [
+{
+"data": "2026-11-18",
+"texto": "Comissão propõe € 45 bi para 2027: até € 25 bi militares e € 20 bi de apoio orçamentário."
+},
+{
+"data": "2026-06-01",
+"texto": "Primeiros desembolsos do empréstimo de € 90 bi para 2026–2027."
+}
+],
+"fontes": [
+{
+"n": "The Star / Reuters",
+"u": "https://www.thestar.com.my/news/world/2026/11/18/eu-proposes-45-billion-ukraine-loan-to-be-repaid-after-russia-pays-reparations"
+},
+{
+"n": "EEAS",
+"u": "https://www.eeas.europa.eu/node/465550_ar"
+}
+],
+"presencas": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "ua",
+"sigla": "UA",
+"nome": "União Africana",
+"tipo": "Organização internacional",
+"lat": 9.0055,
+"lng": 38.7636,
+"local": "Sede, Adis Abeba",
+"resumo": "Busca saída para a AUSSOM, cobra calendário eleitoral de Madagascar e rejeita o governo paralelo da RSF no Sudão.",
+"papel": "Conselho de Paz e Segurança decide missões e sanções no continente.",
+"crises": [
+"somalia",
+"madagascar",
+"sudao",
+"etiopia-eritreia",
+"rd-congo"
+],
+"eventos": [
+{
+"data": "2026-07-31",
+"texto": "Cúpula extraordinária em Kampala sobre o futuro da AUSSOM."
+}
+],
+"fontes": [
+{
+"n": "Amani Africa",
+"u": "https://amaniafrica-et.org/with-no-viable-collective-plan-emerging-from-the-au-and-kampala-summit-it-falls-on-each-aussom-tcc-to-plan-for-saving-itself-individually/"
+}
+],
+"presencas": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "conselho-paz",
+"sigla": "CdP",
+"nome": "Conselho da Paz e Força Internacional de Estabilização (Gaza)",
+"tipo": "Organização internacional",
+"lat": 31.132,
+"lng": 33.803,
+"local": "Centro de comando, El Arish (Egito)",
+"resumo": "Órgão criado pelo plano de Trump para Gaza; alertou em 18/nov para colapso iminente do cessar-fogo. A força de estabilização segue mínima.",
+"papel": "Supervisiona a transição em Gaza; a ISF deveria entrar onde Israel não tem controle militar.",
+"crises": [
+"gaza"
+],
+"eventos": [
+{
+"data": "2026-11-18",
+"texto": "Alerta de colapso iminente do cessar-fogo."
+},
+{
+"data": "2026-07-26",
+"texto": "Israel aprova entrada inicial de cerca de 200 integrantes da ISF, sob condições."
+}
+],
+"presencas": [
+{
+"lat": 31.29,
+"lng": 34.25,
+"local": "Rafah",
+"texto": "Primeira área prevista para a ISF"
+}
+],
+"fontes": [
+{
+"n": "Saudi Gazette",
+"u": "https://saudigazette.com.sa/article/666343/world/trumps-board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action"
+},
+{
+"n": "Long War Journal",
+"u": "https://www.longwarjournal.org/archives/2026/07/israel-approves-entry-of-international-stabilization-force-into-gaza.php"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "aiea",
+"sigla": "AIEA",
+"nome": "Agência Internacional de Energia Atômica",
+"tipo": "Organização internacional",
+"lat": 48.235,
+"lng": 16.4155,
+"local": "Viena",
+"resumo": "Diz estar cada vez mais preocupada com a usina de enriquecimento de Isfahan e com a falta de acesso desde os ataques de 2025.",
+"papel": "Inspeções nucleares e verificação de salvaguardas.",
+"crises": [
+"ira"
+],
+"eventos": [
+{
+"data": "2026-11-13",
+"texto": "AIEA manifesta preocupação crescente com Isfahan."
+}
+],
+"presencas": [
+{
+"lat": 32.65,
+"lng": 51.67,
+"local": "Isfahan",
+"texto": "Instalação sem acesso de inspetores"
+}
+],
+"fontes": [
+{
+"n": "Al Jazeera – ao vivo 13/nov",
+"u": "https://www.aljazeera.com/amp/news/liveblog/2026/11/13/iran-war-live-riyadh-china-discuss-houthis-as-group-claims-aramco-attacks"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "aes",
+"sigla": "AES",
+"nome": "Aliança dos Estados do Sahel",
+"tipo": "Aliança militar",
+"lat": 13.5116,
+"lng": 2.1254,
+"local": "Niamey",
+"resumo": "Confederação das juntas de Mali, Burkina Faso e Níger, fora da CEDEAO; tem força unificada que reage a ofensivas jihadistas.",
+"papel": "Cooperação militar entre as juntas, com apoio russo.",
+"crises": [
+"mali",
+"sahel-central"
+],
+"eventos": [
+{
+"data": "2026-04-25",
+"texto": "Força unificada lança campanha aérea após ataques em Gao, Ménaka e Kidal."
+}
+],
+"presencas": [
+{
+"lat": 12.64,
+"lng": -8.0,
+"local": "Bamako",
+"texto": ""
+},
+{
+"lat": 12.37,
+"lng": -1.52,
+"local": "Uagadugu",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "Dhaka Tribune / AFP",
+"u": "https://www.dhakatribune.com/amp/world/409114/mali-jihadists-call-for-unified-front-begin"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "cedeao",
+"sigla": "CEDEAO",
+"nome": "Comunidade Econômica dos Estados da África Ocidental",
+"tipo": "Organização internacional",
+"lat": 9.0579,
+"lng": 7.4951,
+"local": "Abuja",
+"resumo": "Pressiona pela volta de governos civis na Guiné-Bissau e tenta conter a expansão jihadista rumo à costa.",
+"papel": "Bloco regional; mediação política e cooperação de segurança.",
+"crises": [
+"guine-bissau",
+"nigeria",
+"sahel-central"
+],
+"eventos": [],
+"fontes": [
+{
+"n": "Standard / AFP",
+"u": "https://www.standardmedia.co.ke/business/africa/article/2001551930/nigeria-pushing-anti-jihadist-collaboration-with-benin-niger-defence-minister"
+}
+],
+"presencas": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "centcom",
+"sigla": "CENTCOM",
+"nome": "Comando Central dos EUA",
+"tipo": "Força estatal",
+"lat": 26.21,
+"lng": 50.61,
+"local": "5ª Frota, Manama (Bahrein)",
+"resumo": "Executa o bloqueio naval ao Irã e intercepta drones iranianos no Golfo; recebeu o porta-aviões USS Theodore Roosevelt em novembro.",
+"papel": "Operações dos EUA no Oriente Médio, incluindo a guerra com o Irã.",
+"crises": [
+"ira",
+"iemen-arabia"
+],
+"eventos": [
+{
+"data": "2026-11-17",
+"texto": "Intercepta drones iranianos contra o Bahrein."
+},
+{
+"data": "2026-11-07",
+"texto": "Ataca embarcação que tentava furar o bloqueio."
+}
+],
+"presencas": [
+{
+"lat": 25.117,
+"lng": 51.315,
+"local": "Al Udeid, Catar",
+"texto": "Base aérea"
+}
+],
+"fontes": [
+{
+"n": "Iran International",
+"u": "https://www.iranintl.com/en/202611070633"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "africa-corps",
+"sigla": "AfC",
+"nome": "Africa Corps (Ministério da Defesa da Rússia)",
+"tipo": "Força estatal",
+"lat": 12.64,
+"lng": -8.0,
+"local": "Bamako",
+"resumo": "Sucessor do Grupo Wagner no Sahel; protege a junta malinesa, mas foi surpreendido pela ofensiva de abril.",
+"papel": "Apoio militar às juntas do Sahel em troca de acordos de segurança e recursos.",
+"crises": [
+"mali"
+],
+"eventos": [
+{
+"data": "2026-07-06",
+"texto": "Combates pelo campo de Anefis, onde estão tropas russas e malinesas."
+}
+],
+"presencas": [
+{
+"lat": 18.05,
+"lng": 0.6,
+"local": "Anefis",
+"texto": "Campo cercado"
+}
+],
+"fontes": [
+{
+"n": "Ahram Online / AFP",
+"u": "https://english.ahram.org.eg/News/572320.aspx"
+},
+{
+"n": "PBS / AP",
+"u": "https://www.pbs.org/newshour/amp/world/malian-defense-minister-killed-in-attack-as-jihadi-and-rebel-forces-seized-towns-and-military-bases"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "irgc",
+"sigla": "IRGC",
+"nome": "Guarda Revolucionária do Irã",
+"tipo": "Força estatal",
+"lat": 35.6892,
+"lng": 51.389,
+"local": "Teerã",
+"resumo": "Mantém pressão no Estreito de Ormuz e diz que seus mísseis não estão mais limitados em alcance.",
+"papel": "Braço militar ideológico do regime; apoia Hezbollah e Houthis.",
+"crises": [
+"ira",
+"libano",
+"iemen-arabia"
+],
+"eventos": [
+{
+"data": "2026-11-07",
+"texto": "Diz que dois petroleiros atingiram minas em Ormuz."
+},
+{
+"data": "2026-11-07",
+"texto": "Anuncia fim dos limites de alcance de mísseis."
+}
+],
+"presencas": [
+{
+"lat": 26.56,
+"lng": 56.25,
+"local": "Estreito de Ormuz",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "Iran International",
+"u": "https://www.iranintl.com/en/202611076011"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "saf",
+"sigla": "SAF",
+"nome": "Forças Armadas do Sudão (governo de Porto Sudão)",
+"tipo": "Força estatal",
+"lat": 19.6158,
+"lng": 37.2164,
+"local": "Porto Sudão",
+"resumo": "Recuperou dezenas de localidades em Kordofan em novembro e avança sobre Al Nahud com drones.",
+"papel": "Governo reconhecido pela ONU, em guerra com a RSF desde abril de 2023.",
+"crises": [
+"sudao"
+],
+"eventos": [
+{
+"data": "2026-11-15",
+"texto": "Ofensiva rumo a Al Nahud."
+}
+],
+"presencas": [
+{
+"lat": 13.18,
+"lng": 30.22,
+"local": "El Obeid",
+"texto": "Frente de Kordofan"
+}
+],
+"fontes": [
+{
+"n": "Sudan Tribune",
+"u": "https://sudantribune.com/?p=321257"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "hamas",
+"sigla": "Hamas",
+"nome": "Hamas",
+"tipo": "Facção armada",
+"lat": 31.5017,
+"lng": 34.4668,
+"local": "Cidade de Gaza",
+"resumo": "Controla áreas de Gaza fora da “linha amarela”; Israel condiciona sua retirada ao desarmamento total do grupo.",
+"papel": "Parte do cessar-fogo de outubro de 2025.",
+"crises": [
+"gaza"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/7/27/israels-approval-of-limited-gaza-force-a-calculated-manoeuvre-experts-say"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "hezbollah",
+"sigla": "Hzb",
+"nome": "Hezbollah",
+"tipo": "Facção armada",
+"lat": 33.8547,
+"lng": 35.5096,
+"local": "Dahiyeh, Beirute",
+"resumo": "Rejeitou o quadro trilateral EUA–Israel–Líbano e resiste à pressão do presidente Aoun para entregar as armas.",
+"papel": "Milícia e partido xiita apoiado pelo Irã.",
+"crises": [
+"libano"
+],
+"eventos": [
+{
+"data": "2026-11-17",
+"texto": "Aoun pede publicamente que o grupo entregue as armas."
+}
+],
+"presencas": [
+{
+"lat": 33.6,
+"lng": 35.75,
+"local": "Bekaa Ocidental",
+"texto": "Campo da força Radwan atacado por Israel"
+}
+],
+"fontes": [
+{
+"n": "Stimson Center",
+"u": "https://www.stimson.org/unifils-drawdown-and-the-future-of-security-in-southern-lebanon/"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "houthis",
+"sigla": "Houthis",
+"nome": "Ansar Allah (Houthis)",
+"tipo": "Facção armada",
+"lat": 15.3694,
+"lng": 44.191,
+"local": "Sanaa",
+"resumo": "Ataca diariamente alvos de petróleo e aeroportos sauditas desde 7/nov e declarou bloqueio naval à Arábia Saudita.",
+"papel": "Controla o norte do Iêmen; aliado do Irã.",
+"crises": [
+"iemen-arabia"
+],
+"presencas": [
+{
+"lat": 13.32,
+"lng": 43.25,
+"local": "Mocha",
+"texto": "Porto tomado em setembro"
+}
+],
+"fontes": [
+{
+"n": "Long War Journal",
+"u": "https://www.longwarjournal.org/?p=128285"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "rsf",
+"sigla": "RSF",
+"nome": "Forças de Apoio Rápido / governo Tasis",
+"tipo": "Facção armada",
+"lat": 12.0489,
+"lng": 24.8807,
+"local": "Nyala, Darfur do Sul",
+"resumo": "Controla Darfur e mantém em Nyala um governo paralelo, liderado por Hemedti, sem reconhecimento da ONU ou da UA.",
+"papel": "Paramilitar em guerra com o exército; montou banco central e conselho de defesa próprios.",
+"crises": [
+"sudao"
+],
+"eventos": [
+{
+"data": "2026-06-01",
+"texto": "Hemedti cria Conselho de Segurança e Defesa e planeja novo exército."
+},
+{
+"data": "2026-01-08",
+"texto": "Passos para um banco central paralelo."
+}
+],
+"presencas": [
+{
+"lat": 13.63,
+"lng": 25.35,
+"local": "El Fasher",
+"texto": "Tomada em out/2025"
+},
+{
+"lat": 11.79,
+"lng": 34.39,
+"local": "Nilo Azul",
+"texto": "Nova frente"
+}
+],
+"fontes": [
+{
+"n": "Sudan Tribune",
+"u": "https://sudantribune.com/article/314541"
+},
+{
+"n": "Sudan Tribune",
+"u": "https://sudantribune.com/?p=309152"
+}
+],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "tplf",
+"sigla": "TPLF",
+"nome": "Frente de Libertação do Povo Tigré / TDF",
+"tipo": "Facção armada",
+"lat": 14.4,
+"lng": 38.78,
+"local": "Área de Rama (Tigré)",
+"resumo": "Recuou para a fronteira com a Eritreia após perder Mekelle; Adis Abeba acusa Asmara de apoiá-la.",
+"papel": "Força regional tigrínia em guerra com o governo federal.",
+"crises": [
+"etiopia-eritreia"
+],
+"fontes": [
+{
+"n": "CTP",
+"u": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-17-2026"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "m23",
+"sigla": "M23",
+"nome": "M23 / AFC (coalizão FRN)",
+"tipo": "Facção armada",
+"lat": -1.6792,
+"lng": 29.2228,
+"local": "Goma",
+"resumo": "Integra desde outubro a Frente para a Refundação da Nação; controla Goma e grande parte dos Kivus.",
+"papel": "Rebelião apoiada por Ruanda segundo Kinshasa, EUA e peritos da ONU.",
+"crises": [
+"rd-congo"
+],
+"presencas": [
+{
+"lat": -2.49,
+"lng": 28.86,
+"local": "Bukavu",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "Africanews / AP",
+"u": "https://www.africanews.com/amp/2026/11/03/un-peacekeeping-head-meets-leaders-of-rebel-coalition-in-eastern-drc/"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "jnim",
+"sigla": "JNIM",
+"nome": "Jama'at Nusrat al-Islam wal-Muslimin",
+"tipo": "Grupo jihadista",
+"lat": 14.4,
+"lng": -4.2,
+"local": "Centro do Mali (área de atuação aproximada)",
+"resumo": "Afiliado da Al-Qaeda que impõe bloqueio às estradas de Bamako e se expande para Burkina, Níger, Benin e Nigéria.",
+"papel": "Principal insurgência do Sahel; cobra impostos e governa áreas rurais.",
+"crises": [
+"mali",
+"sahel-central",
+"nigeria"
+],
+"presencas": [
+{
+"lat": 12.64,
+"lng": -8.0,
+"local": "Acessos a Bamako",
+"texto": "Bloqueio rodoviário"
+},
+{
+"lat": 13.45,
+"lng": -1.9,
+"local": "Burkina Faso",
+"texto": "Ataques às VDP"
+}
+],
+"fontes": [
+{
+"n": "HumAngle",
+"u": "https://www.humanglemedia.com/jnims-cross-border-attacks-threaten-sahel-regions-security-architecture"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "fla",
+"sigla": "FLA",
+"nome": "Frente de Libertação do Azawad",
+"tipo": "Facção armada",
+"lat": 18.4411,
+"lng": 1.4078,
+"local": "Kidal",
+"resumo": "Rebeldes tuaregues que, aliados ao JNIM, tomaram Kidal em abril de 2026.",
+"papel": "Separatistas do norte do Mali.",
+"crises": [
+"mali"
+],
+"fontes": [
+{
+"n": "AllAfrica",
+"u": "https://allafrica.com/stories/202604280283.html"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "ei-sahel",
+"sigla": "EI-S",
+"nome": "Estado Islâmico – Província do Sahel",
+"tipo": "Grupo jihadista",
+"lat": 15.9182,
+"lng": 2.4022,
+"local": "Ménaka (área de atuação)",
+"resumo": "Disputa território com o JNIM e ataca o oleoduto Benin–Níger e a fronteira com a Nigéria.",
+"papel": "Afiliado do Estado Islâmico.",
+"crises": [
+"sahel-central",
+"nigeria"
+],
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "iswap",
+"sigla": "ISWAP",
+"nome": "Estado Islâmico – África Ocidental",
+"tipo": "Grupo jihadista",
+"lat": 13.3,
+"lng": 13.9,
+"local": "Bacia do Lago Chade",
+"resumo": "Mantém ataques a bases militares no nordeste da Nigéria.",
+"papel": "Afiliado do EI no Lago Chade.",
+"crises": [
+"nigeria"
+],
+"fontes": [
+{
+"n": "Africanews",
+"u": "https://www.africanews.com/2026/04/10/nigeria-jihadists-kill-army-general-and-soldiers-in-attack-on-borno-state-base/"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "al-shabaab",
+"sigla": "aS",
+"nome": "al-Shabaab",
+"tipo": "Grupo jihadista",
+"lat": 0.493,
+"lng": 42.77,
+"local": "Jilib (reduto)",
+"resumo": "Explora a crise constitucional somali, fecha acordos com clãs e amplia a arrecadação.",
+"papel": "Afiliado da Al-Qaeda no Chifre da África.",
+"crises": [
+"somalia"
+],
+"fontes": [
+{
+"n": "CTP – Africa File",
+"u": "https://www.criticalthreats.org/analysis/fgs-sfc-al-shabaab-somalia-sudan-saf-rsf"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "ttp",
+"sigla": "TTP",
+"nome": "Talibã paquistanês (TTP)",
+"tipo": "Grupo jihadista",
+"lat": 33.0,
+"lng": 70.07,
+"local": "Waziristão (área de atuação)",
+"resumo": "Matou 10 policiais em 11/nov; o Paquistão acusa Cabul de abrigar o grupo.",
+"papel": "Insurgência no noroeste do Paquistão.",
+"crises": [
+"paquistao-afeganistao"
+],
+"fontes": [
+{
+"n": "FDD Long War Journal",
+"u": "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "arakan",
+"sigla": "AA",
+"nome": "Exército Arakan",
+"tipo": "Facção armada",
+"lat": 20.59,
+"lng": 93.19,
+"local": "Rakhine (Mrauk-U)",
+"resumo": "Controla grande parte do estado de Rakhine e combate a junta perto do porto de Kyaukphyu.",
+"papel": "Força étnica arakanesa.",
+"crises": [
+"mianmar"
+],
+"presencas": [
+{
+"lat": 19.43,
+"lng": 93.55,
+"local": "Kyaukphyu",
+"texto": "Frente de combate"
+}
+],
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/report/ahead-elections-myanmars-military-capitalizes-foreign-support-divide-resistance"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "viv-ansanm",
+"sigla": "VA",
+"nome": "Viv Ansanm",
+"tipo": "Crime organizado",
+"lat": 18.54,
+"lng": -72.335,
+"local": "Porto Príncipe",
+"resumo": "Coalizão das principais gangues haitianas; controla a maior parte da capital e avança sobre outros departamentos.",
+"papel": "Alvo central da Força de Supressão de Gangues.",
+"crises": [
+"haiti"
+],
+"fontes": [
+{
+"n": "Global R2P",
+"u": "https://www.globalr2p.org/countries/haiti/"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "sdf",
+"sigla": "SDF",
+"nome": "Forças Democráticas Sírias",
+"tipo": "Facção armada",
+"lat": 36.5,
+"lng": 40.75,
+"local": "Hasakah",
+"resumo": "Em processo de integração ao Estado sírio pelo acordo de 14 pontos de janeiro.",
+"papel": "Força de maioria curda no nordeste.",
+"crises": [
+"siria"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/1/18/syria-announces-ceasefire-agreement-with-kurd-led-sdf-after-heavy-fighting"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "ei-mocambique",
+"sigla": "EIM",
+"nome": "Estado Islâmico Moçambique",
+"tipo": "Grupo jihadista",
+"lat": -12.25,
+"lng": 40.13,
+"local": "Macomia (área de atuação)",
+"resumo": "Ativo em nove distritos de Cabo Delgado em outubro; ataques mataram ao menos 19 pessoas.",
+"papel": "Insurgência em Cabo Delgado desde 2017.",
+"crises": [
+"mocambique"
+],
+"fontes": [
+{
+"n": "Rio Times / ACLED",
+"u": "https://www.riotimesonline.com/mozambique-cabo-delgado-19-killed-mueda-muidumbe/"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T20:30:00Z"
+}
+]
