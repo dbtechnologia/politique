@@ -461,6 +461,13 @@
 "contexto": "A guerra civil iemenita voltou com força em 2026: a coalizão saudita bombardeou a pista do aeroporto de Sanaa em julho e os Houthis tomaram o porto de Mocha em setembro. Desde então o grupo declarou bloqueio naval à Arábia Saudita e passou a mirar instalações de petróleo. Segundo o WSJ, os Houthis pedem US$ 51 bilhões para encerrar o conflito; a Síria anunciou o envio de 600 soldados à fronteira saudita com o Iêmen.",
 "eventos": [
 {
+"data": "2026-11-12",
+"texto": "Ofensiva Houthi avança cerca de 12 km em Madaribah wa al Arah; forças do governo retomam as posições no dia seguinte.",
+"lat": 12.95,
+"lng": 43.95,
+"local": "Madaribah wa al Arah"
+},
+{
 "data": "2026-11-08",
 "texto": "Míssil Houthi danifica prédio da Aramco.",
 "lat": 24.71,
@@ -544,9 +551,13 @@
 {
 "n": "Maritime Executive",
 "u": "https://maritime-executive.com/article/houthi-forces-hit-saudi-aramco-s-headquarters-building"
+},
+{
+"n": "CTP – Iran Update 13/nov",
+"u": "https://www.criticalthreats.org/analysis/iran-update-november-13-2026"
 }
 ],
-"atualizado": "2026-11-27T19:50:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "sudao",
@@ -637,9 +648,16 @@
 "lat": 14.4,
 "lng": 38.78,
 "local": "Rama, fronteira Tigré–Eritreia",
-"resumo": "Tropas federais empurram as forças do TPLF para a fronteira; a Eritreia mobiliza em larga escala e os dois países romperam relações.",
+"resumo": "Pela primeira vez desde 2000, tropas da Etiópia e da Eritreia combateram diretamente em Badme; no Tigré, o exército empurra o TPLF para a fronteira.",
 "contexto": "A guerra voltou ao Tigré em setembro, quando forças tigrínias tomaram aeroportos; o governo federal retomou Mekelle no início de outubro. Etiópia e Eritreia romperam relações e se acusam mutuamente de agressão na ONU — Adis Abeba acusa Asmara de apoiar o TPLF, enquanto a Eritreia vê ameaça na busca etíope por acesso ao Mar Vermelho. Ministros europeus pediram máxima contenção em 11/nov.",
 "eventos": [
+{
+"data": "2026-11-15",
+"texto": "Forças eritreias retomam Badme após seis dias de combates diretos com o exército etíope, com artilharia e drones.",
+"lat": 14.68,
+"lng": 37.8,
+"local": "Badme"
+},
 {
 "data": "2026-11-07",
 "texto": "Confrontos entre ENDF e forças tigrínias em Rama.",
@@ -690,6 +708,10 @@
 ],
 "fontes": [
 {
+"n": "CTP – 17/nov",
+"u": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-17-2026"
+},
+{
 "n": "CTP – Ethiopia War Security Review 17/nov",
 "u": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-17-2026"
 },
@@ -702,7 +724,7 @@
 "u": "https://aljazeera.com/news/2026/10/11/ethiopia-eritrea-ramp-up-rhetoric-are-they-inching-towards-war"
 }
 ],
-"atualizado": "2026-11-27T19:50:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "rd-congo",
@@ -1990,5 +2012,1383 @@
 }
 ],
 "atualizado": "2026-11-27T19:50:00Z"
+},
+{
+"id": "saara-ocidental",
+"titulo": "Saara Ocidental: fim da missão da ONU e mobilização da Polisário",
+"pais": "Marrocos / Saara Ocidental",
+"regiao": "África",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 27.15,
+"lng": -13.2,
+"local": "Laayoune",
+"resumo": "A MINURSO entrou em liquidação em 1º/nov após 35 anos; dez dias depois a Frente Polisário declarou mobilização geral contra Marrocos.",
+"contexto": "A Rússia vetou um projeto dos EUA que apoiava a soberania marroquina e mantinha a missão até 2027, e o mandato expirou. Marrocos controla cerca de 80% do território e propõe autonomia; a Polisário, apoiada pela Argélia a partir de Tindouf, exige independência. Negociações patrocinadas pelos EUA em Washington e Madri não chegaram a acordo.",
+"eventos": [
+{
+"data": "2026-11-01",
+"texto": "Começa a liquidação da MINURSO.",
+"lat": 27.15,
+"lng": -13.2,
+"local": "Laayoune"
+},
+{
+"data": "2026-11-11",
+"texto": "Polisário declara mobilização geral.",
+"lat": 27.67,
+"lng": -8.15,
+"local": "Tindouf (Argélia)"
+},
+{
+"data": "2026-11-04",
+"texto": "Rei Mohammed VI reúne cúpula de segurança em Rabat.",
+"lat": 34.02,
+"lng": -6.84,
+"local": "Rabat"
+}
+],
+"atores": [
+"Marrocos",
+"Frente Polisário",
+"Argélia",
+"ONU"
+],
+"paises": [
+"W. Sahara",
+"Morocco"
+],
+"fontes": [
+{
+"n": "Brussels Signal",
+"u": "https://brusselssignal.eu/2026/11/polisario-front-declares-general-mobilisation-against-morocco-after-un-mission-ends/"
+},
+{
+"n": "KJZZ / NPR",
+"u": "https://www.kjzz.org/npr-top-stories/2026-11-02/uns-peacekeeping-mission-in-disputed-western-sahara-ends-after-35-years"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "etiopia-amhara",
+"titulo": "Etiópia: insurgência Fano em Amhara",
+"pais": "Etiópia",
+"regiao": "África",
+"categoria": "Insurgência",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 11.63,
+"lng": 39.6,
+"local": "Rodovia A2 Dessie–Woldia",
+"resumo": "O Movimento Nacional Fano disputa a principal rodovia do norte de Amhara e ataca linhas de suprimento do exército, por vezes ao lado do TPLF.",
+"contexto": "As milícias Fano, que combateram ao lado do governo na guerra de 2020–22, rebelaram-se em 2023 e se unificaram em janeiro de 2026 no AFNM. Em novembro, cidades na A2 mudaram de mãos várias vezes.",
+"eventos": [
+{
+"data": "2026-11-02",
+"texto": "AFNM toma Wuchale; exército retoma a cidade e Girana em 3–4/nov.",
+"lat": 11.53,
+"lng": 39.6,
+"local": "Wuchale"
+},
+{
+"data": "2026-11-06",
+"texto": "Exército captura Lipso após dias de combate.",
+"lat": 11.37,
+"lng": 39.62,
+"local": "Lipso"
+},
+{
+"data": "2026-11-10",
+"texto": "Exército retoma Wurgessa.",
+"lat": 11.7,
+"lng": 39.63,
+"local": "Wurgessa"
+},
+{
+"data": "2026-11-16",
+"texto": "Combates em Debre Werq.",
+"lat": 10.65,
+"lng": 38.17,
+"local": "Debre Werq"
+}
+],
+"atores": [
+"AFNM (Fano)",
+"Exército etíope"
+],
+"paises": [
+"Ethiopia"
+],
+"fontes": [
+{
+"n": "CTP – 10/nov",
+"u": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/november-10-2026"
+},
+{
+"n": "GlobalSecurity",
+"u": "https://www.globalsecurity.org/military/world/para/fano.htm"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "chade",
+"titulo": "Chade: combates no norte aurífero e transbordamento do Sudão",
+"pais": "Chade",
+"regiao": "África",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 21.0,
+"lng": 17.5,
+"local": "Tibesti (região aurífera, aproximada)",
+"resumo": "Ao menos 23 soldados morreram em combates com um grupo armado local pelo controle de áreas de ouro no norte.",
+"contexto": "O país recebe centenas de milhares de refugiados sudaneses no leste, enfrenta incursões da RSF, disputas comunitárias por água e jihadismo no Lago Chade.",
+"eventos": [
+{
+"data": "2026-11-11",
+"texto": "Ao menos 23 soldados mortos e 10 feridos em confrontos no norte.",
+"lat": 21.0,
+"lng": 17.5,
+"local": "Norte do Chade"
+},
+{
+"data": "2026-04-27",
+"texto": "Disputa por poço deixa 42 mortos no leste.",
+"lat": 13.0,
+"lng": 21.0,
+"local": "Leste do Chade"
+}
+],
+"atores": [
+"Exército chadiano",
+"Grupos armados do Tibesti",
+"RSF (fronteira)"
+],
+"paises": [
+"Chad"
+],
+"fontes": [
+{
+"n": "Sahara Reporters",
+"u": "https://saharareporters.com/2026/11/11/least-23-chadian-soldiers-killed-10-injured-fighting-local-armed-group-over-gold-rich"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/4/27/chad-clashes-over-water-resources-kill-at-least-42-in-eastern-province"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "camaroes",
+"titulo": "Camarões: conflito anglófono, Boko Haram e tensão pós-eleitoral",
+"pais": "Camarões",
+"regiao": "África",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 5.96,
+"lng": 10.15,
+"local": "Bamenda (Noroeste)",
+"resumo": "O conflito anglófono já matou mais de 7 mil pessoas; no Extremo Norte, os deslocados passam de 510 mil em 2026.",
+"contexto": "Paul Biya, no poder desde 1982, tomou posse para o oitavo mandato após eleição contestada em 2025, com dezenas de mortos em protestos. A ACAPS classifica a crise como de severidade muito alta.",
+"eventos": [
+{
+"data": "2026-03-18",
+"texto": "Deslocados no Extremo Norte passam de 510 mil.",
+"lat": 10.59,
+"lng": 14.32,
+"local": "Maroua"
+},
+{
+"data": "2025-11-06",
+"texto": "Biya toma posse para o oitavo mandato.",
+"lat": 3.87,
+"lng": 11.52,
+"local": "Yaoundé"
+}
+],
+"atores": [
+"Governo Biya",
+"Separatistas anglófonos",
+"Boko Haram/ISWAP",
+"Oposição"
+],
+"paises": [
+"Cameroon"
+],
+"fontes": [
+{
+"n": "ACAPS",
+"u": "https://www.acaps.org/en/countries/cameroon"
+},
+{
+"n": "IRB Canadá / Crisis Group",
+"u": "https://irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=459139"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "libia",
+"titulo": "Líbia: milícias em Trípoli e governos rivais",
+"pais": "Líbia",
+"regiao": "África",
+"categoria": "Conflito armado",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 32.89,
+"lng": 13.19,
+"local": "Trípoli",
+"resumo": "Confrontos recorrentes entre milícias no oeste mantêm o país dividido entre o governo de Dbeibah e a administração do leste.",
+"contexto": "A ONU alerta para combates com armas pesadas em áreas densas; Zawiya e a estrada costeira também registram choques entre facções.",
+"eventos": [
+{
+"data": "2026-02-01",
+"texto": "Choques em Zawiya mudam o controle de posições.",
+"lat": 32.76,
+"lng": 12.73,
+"local": "Zawiya"
+}
+],
+"atores": [
+"Governo de Unidade Nacional",
+"Milícias de Trípoli",
+"Exército Nacional Líbio (leste)"
+],
+"paises": [
+"Libya"
+],
+"fontes": [
+{
+"n": "China Daily / Xinhua",
+"u": "https://www.chinadailyhk.com/hk/article/628203"
+},
+{
+"n": "Anadolu",
+"u": "https://aa.com.tr/en/middle-east/casualties-reported-as-armed-groups-clash-in-western-libya/4018036"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "africa-oriental",
+"titulo": "Tanzânia e Uganda: repressão pós-eleitoral",
+"pais": "Tanzânia / Uganda",
+"regiao": "África",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -6.79,
+"lng": 39.21,
+"local": "Dar es Salaam",
+"resumo": "A repressão às eleições tanzanianas de 2025 é vista como a pior crise de direitos humanos do país; Tundu Lissu e Kizza Besigye seguem presos.",
+"contexto": "Grupos de direitos apontam cooperação entre governos da região para perseguir opositores e uso crescente de militares na política; o Quênia entra em fase pré-eleitoral.",
+"eventos": [
+{
+"data": "2026-01-15",
+"texto": "Eleições em Uganda marcadas por abusos.",
+"lat": 0.35,
+"lng": 32.58,
+"local": "Kampala"
+}
+],
+"atores": [
+"Governo Samia Suluhu",
+"Governo Museveni",
+"Chadema",
+"Oposição ugandense"
+],
+"paises": [
+"Tanzania",
+"Uganda"
+],
+"fontes": [
+{
+"n": "Standard (Quênia)",
+"u": "https://standardmedia.co.ke/business/amp/politics/article/2001537507/east-africa-ushers-in-the-new-year-carrying-unresolved-political-economic-wounds"
+},
+{
+"n": "AllAfrica / ISS",
+"u": "https://allafrica.com/stories/202602120004.html"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "burundi-ruanda",
+"titulo": "Burundi x Ruanda: fronteira fechada e guerra por procuração",
+"pais": "Burundi / Ruanda",
+"regiao": "África",
+"categoria": "Tensão internacional",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -3.38,
+"lng": 29.36,
+"local": "Bujumbura",
+"resumo": "Fronteira fechada desde 2023; Burundi mobiliza tropas contra o M23 no Congo e acusa Kigali de planos de ataque.",
+"contexto": "O presidente Ndayishimiye preside a União Africana em 2026, o que aumenta o peso diplomático da disputa.",
+"eventos": [
+{
+"data": "2026-01-31",
+"texto": "Burundi reforça posições na fronteira com Ruanda e no Kivu do Sul.",
+"lat": -3.0,
+"lng": 29.2,
+"local": "Fronteira"
+}
+],
+"atores": [
+"Burundi",
+"Ruanda",
+"RED-Tabara",
+"M23"
+],
+"paises": [
+"Burundi",
+"Rwanda"
+],
+"fontes": [
+{
+"n": "CTP – The Burundian factor",
+"u": "https://www.criticalthreats.org/analysis/the-burundian-factor-africa-file-special-edition"
+},
+{
+"n": "The EastAfrican",
+"u": "https://theeastafrican.co.ke/tea/news/east-africa/m23-united-congo-and-burundi-trade-and-geography-may-keep-them-together-5562762"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "rca",
+"titulo": "República Centro-Africana: milícias e fronteira com o Sudão",
+"pais": "República Centro-Africana",
+"regiao": "África",
+"categoria": "Conflito armado",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 10.28,
+"lng": 22.79,
+"local": "Birao (fronteira com o Sudão)",
+"resumo": "Combates entre o exército, apoiado pela Rússia, e a milícia Azande Ani Kpi Gbe no sudeste; a guerra sudanesa pressiona o norte.",
+"contexto": "A Rússia substitui o Grupo Wagner pelo Africa Corps; acordos de cessar-fogo com UPC, 3R e MPC foram firmados com mediação do Chade.",
+"eventos": [
+{
+"data": "2025-12-28",
+"texto": "Eleições gerais.",
+"lat": 4.36,
+"lng": 18.56,
+"local": "Bangui"
+},
+{
+"data": "2025-12-02",
+"texto": "Emboscada em Mboki desloca cerca de mil pessoas.",
+"lat": 5.32,
+"lng": 25.95,
+"local": "Mboki"
+}
+],
+"atores": [
+"Governo Touadéra",
+"Africa Corps/Wagner",
+"Azande Ani Kpi Gbe",
+"MINUSCA"
+],
+"paises": [
+"Central African Rep."
+],
+"fontes": [
+{
+"n": "ACAPS",
+"u": "https://www.acaps.org/en/countries/central-african-republic"
+},
+{
+"n": "ONU News",
+"u": "https://news.un.org/en/story/2026/01/1166794"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "mexico",
+"titulo": "México: guerra contra os cartéis",
+"pais": "México",
+"regiao": "Américas",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 20.67,
+"lng": -103.35,
+"local": "Guadalajara, Jalisco",
+"resumo": "Forças federais mataram em 5/nov o chefe criminoso “El General” perto da Cidade do México; o país segue sob pressão dos EUA contra os cartéis.",
+"contexto": "A morte de “El Mencho”, líder do CJNG, em fevereiro provocou bloqueios em 20 estados e matou 25 guardas nacionais. A pressão estatal empurrou os grupos para desaparecimentos forçados, drones e minas improvisadas.",
+"eventos": [
+{
+"data": "2026-11-05",
+"texto": "“El General” morre em tiroteio; 32 presos em 38 operações.",
+"lat": 19.47,
+"lng": -99.24,
+"local": "Naucalpan"
+},
+{
+"data": "2026-02-22",
+"texto": "Exército mata “El Mencho”; onda de bloqueios.",
+"lat": 20.67,
+"lng": -103.35,
+"local": "Jalisco"
+}
+],
+"atores": [
+"Governo Sheinbaum",
+"CJNG",
+"Cartel de Sinaloa",
+"EUA"
+],
+"paises": [
+"Mexico"
+],
+"fontes": [
+{
+"n": "Rio Times",
+"u": "https://www.riotimesonline.com/the-big-read-mexico-6-november-2026/"
+},
+{
+"n": "CTC West Point",
+"u": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "colombia",
+"titulo": "Colômbia: grupos armados em 3/4 do país",
+"pais": "Colômbia",
+"regiao": "Américas",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 7.89,
+"lng": -72.5,
+"local": "Cúcuta / Catatumbo",
+"resumo": "Grupos armados atuam em 24 das 32 províncias; o recrutamento infantil disparou nos primeiros 90 dias do governo De la Espriella.",
+"contexto": "O novo presidente abandonou a “paz total” de Petro por uma política de força. O Crisis Group alerta para o risco dessa virada; dissidências das FARC e o ELN disputam rotas de cocaína na fronteira com a Venezuela.",
+"eventos": [
+{
+"data": "2026-11-10",
+"texto": "De la Espriella acompanha operação militar fardado em Cúcuta.",
+"lat": 7.89,
+"lng": -72.5,
+"local": "Cúcuta"
+}
+],
+"atores": [
+"Governo De la Espriella",
+"ELN",
+"Dissidências das FARC (EMC)",
+"Clã do Golfo"
+],
+"paises": [
+"Colombia"
+],
+"fontes": [
+{
+"n": "Colombia Reports",
+"u": "https://colombiareports.com/?p=217626"
+},
+{
+"n": "Crisis Group",
+"u": "https://crisisgroup.org/sites/default/files/2026-08/b056-colombia-risky-turn%20%281%29.pdf"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "paraguai",
+"titulo": "Paraguai: presidente destituído e preso",
+"pais": "Paraguai",
+"regiao": "Américas",
+"categoria": "Crise política",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": -25.28,
+"lng": -57.64,
+"local": "Assunção",
+"resumo": "O Senado destituiu Santiago Peña em 6/nov e a polícia o deteve pelo colapso do banco digital ueno.",
+"contexto": "O banco central interveio no ueno, com cerca de 3 milhões de clientes, em 3/nov. A dissolução deixou mais de 7 mil funcionários do Grupo Vázquez sem salário em cinco países.",
+"eventos": [
+{
+"data": "2026-11-06",
+"texto": "Senado remove Peña; ex-presidente é detido.",
+"lat": -25.28,
+"lng": -57.64,
+"local": "Assunção"
+},
+{
+"data": "2026-11-03",
+"texto": "Banco central intervém no ueno."
+}
+],
+"atores": [
+"Santiago Peña",
+"Senado",
+"Banco Central do Paraguai"
+],
+"paises": [
+"Paraguay"
+],
+"fontes": [
+{
+"n": "Rio Times – Latin American Pulse",
+"u": "https://www.riotimesonline.com/?p=779476"
+},
+{
+"n": "Latin Times",
+"u": "https://www.latintimes.com/topics/u-s-citizenship"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "chile",
+"titulo": "Chile: crise do combustível e protestos",
+"pais": "Chile",
+"regiao": "Américas",
+"categoria": "Protestos",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -33.45,
+"lng": -70.66,
+"local": "Santiago",
+"resumo": "Bloqueios de caminhoneiros e protestos pressionam o governo ultraconservador após oito meses de mandato; a inflação subiu a 4,5%.",
+"contexto": "Um acordo de alívio no diesel com as grandes transportadoras não encerrou os bloqueios de grupos menores.",
+"eventos": [
+{
+"data": "2026-11-12",
+"texto": "Caminhões parados nos arredores de Santiago contra o preço do combustível.",
+"lat": -33.45,
+"lng": -70.66,
+"local": "Santiago"
+}
+],
+"atores": [
+"Governo",
+"Caminhoneiros",
+"Estudantes"
+],
+"paises": [
+"Chile"
+],
+"fontes": [
+{
+"n": "NPR",
+"u": "https://www.wwno.org/npr-news/2026-11-14/fuel-crisis-and-protests-pressure-chiles-far-right-president"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "america-central",
+"titulo": "América Central: caravanas migrantes e fome",
+"pais": "Honduras / Guatemala",
+"regiao": "Américas",
+"categoria": "Crise humanitária",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 15.5,
+"lng": -88.03,
+"local": "San Pedro Sula",
+"resumo": "A quarta caravana do ano saiu de Honduras em 16/nov rumo aos EUA; 3,2 milhões de guatemaltecos e 1,8 milhão de hondurenhos enfrentam fome aguda.",
+"contexto": "Violência de gangues, seca no Corredor Seco e cortes de ajuda alimentam a migração.",
+"eventos": [
+{
+"data": "2026-11-16",
+"texto": "Caravana tenta cruzar para a Guatemala por Corinto.",
+"lat": 15.65,
+"lng": -88.33,
+"local": "Corinto"
+}
+],
+"atores": [
+"Governos da região",
+"Gangues",
+"EUA"
+],
+"paises": [
+"Honduras",
+"Guatemala"
+],
+"fontes": [
+{
+"n": "Diario de Yucatán / EFE",
+"u": "https://www.yucatan.com.mx/mundo/2026/11/16/cuarta-caravana-de-migrantes-sale-de-honduras-hacia-ee-uu.html"
+},
+{
+"n": "Rio Times",
+"u": "https://www.riotimesonline.com/el-nino-food-crisis-honduras-guatemala-2026/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "groenlandia",
+"titulo": "Groenlândia: pressão dos EUA sobre a Dinamarca",
+"pais": "Groenlândia / Dinamarca",
+"regiao": "Europa",
+"categoria": "Tensão internacional",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 64.18,
+"lng": -51.72,
+"local": "Nuuk",
+"resumo": "Depois da crise de janeiro, quando Trump ameaçou tomar a ilha à força, a tensão baixou com negociações e reforço militar europeu no Ártico.",
+"contexto": "A Dinamarca mantém o exercício Arctic Endurance ao longo de 2026; a OTAN criou o Arctic Sentry.",
+"eventos": [
+{
+"data": "2026-01-14",
+"texto": "Consultas trilaterais em Washington.",
+"lat": 38.9,
+"lng": -77.04,
+"local": "Washington"
+}
+],
+"atores": [
+"EUA",
+"Dinamarca",
+"Governo groenlandês",
+"OTAN"
+],
+"paises": [
+"Greenland"
+],
+"fontes": [
+{
+"n": "NAADSN",
+"u": "https://www.naadsn.ca/recent-developments-of-greenland-us-relations/"
+},
+{
+"n": "OSW",
+"u": "https://www.osw.waw.pl/en/publikacje/analyses/2026-01-16/us-denmark-greenland-current-state-play-and-future-scenarios"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "moldavia",
+"titulo": "Moldávia: Transnístria sob pressão",
+"pais": "Moldávia",
+"regiao": "Europa",
+"categoria": "Tensão internacional",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 46.84,
+"lng": 29.64,
+"local": "Tiraspol",
+"resumo": "O líder separatista Krasnoselsky voltou de Moscou em 15/nov e foi proibido pela Moldávia de deixar o país por cinco anos.",
+"contexto": "Chișinău estende regras alfandegárias à região enquanto avança na adesão à UE; a Transnístria terá “eleição presidencial” em dezembro, vista por Kiev como alvo de operação híbrida russa.",
+"eventos": [
+{
+"data": "2026-11-15",
+"texto": "Krasnoselsky retorna de Moscou sob proibição de viagem.",
+"lat": 46.84,
+"lng": 29.64,
+"local": "Tiraspol"
+}
+],
+"atores": [
+"Governo moldavo",
+"Autoridades de Tiraspol",
+"Rússia",
+"UE"
+],
+"paises": [
+"Moldova"
+],
+"fontes": [
+{
+"n": "Kyiv Independent",
+"u": "https://kyivindependent.com/head-of-russian-occupied-transnistria-returns-from-moscow-as-moldova-bans-him-from-leaving-country/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "bosnia",
+"titulo": "Bósnia: Dodik e a ameaça separatista",
+"pais": "Bósnia e Herzegovina",
+"regiao": "Europa",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 44.77,
+"lng": 17.19,
+"local": "Banja Luka",
+"resumo": "Milorad Dodik declarou vitória nas eleições de outubro apesar da condenação que o tirou da presidência da República Srpska.",
+"contexto": "A crise é a pior desde a guerra de 1992–95: leis da entidade sérvia bloquearam instituições estatais e houve risco de choque entre polícias.",
+"eventos": [
+{
+"data": "2026-10-04",
+"texto": "Eleições gerais; Dodik reivindica vitória.",
+"lat": 44.77,
+"lng": 17.19,
+"local": "Banja Luka"
+}
+],
+"atores": [
+"SNSD (Dodik)",
+"Governo central",
+"Alto Representante"
+],
+"paises": [
+"Bosnia and Herz."
+],
+"fontes": [
+{
+"n": "SCMP",
+"u": "https://www.scmp.com/news/world/europe/article/3369733/serb-separatist-dodik-declares-victory-bosnia-vote-ethnic-tensions-eu-hopes-collide"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "kosovo",
+"titulo": "Kosovo: norte sérvio e redução da KFOR",
+"pais": "Kosovo / Sérvia",
+"regiao": "Europa",
+"categoria": "Tensão internacional",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 42.89,
+"lng": 20.87,
+"local": "Mitrovica",
+"resumo": "A KFOR começou a transferir à polícia kosovar a ponte do Ibar, enquanto Pristina fecha instituições ligadas à Sérvia no norte.",
+"contexto": "A ONU relata prisões de sérvios e restrições a instituições sérvias; a OTAN anunciou reduções calibradas de tropas em junho.",
+"eventos": [
+{
+"data": "2026-08-11",
+"texto": "KFOR inicia transição da ponte principal de Mitrovica.",
+"lat": 42.89,
+"lng": 20.87,
+"local": "Mitrovica"
+}
+],
+"atores": [
+"Governo Kurti",
+"Sérvios do norte",
+"Sérvia",
+"KFOR"
+],
+"paises": [
+"Kosovo"
+],
+"fontes": [
+{
+"n": "Intellinews",
+"u": "https://new.intellinews.com/articles/after-27-years-kfor-begins-shifting-its-role-at-kosovo-flashpoints-460148"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "franca",
+"titulo": "França: governo minoritário e orçamento travado",
+"pais": "França",
+"regiao": "Europa",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 48.85,
+"lng": 2.32,
+"local": "Matignon, Paris",
+"resumo": "O governo Lecornu enfrenta um Parlamento hostil ao orçamento de 2027, depois de dois premiês derrubados desde 2024.",
+"contexto": "Le Pen lidera as pesquisas para 2027; nova queda de governo elevaria o custo da dívida francesa.",
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Votação decisiva do orçamento de 2027.",
+"lat": 48.86,
+"lng": 2.32,
+"local": "Assembleia Nacional"
+}
+],
+"atores": [
+"Macron",
+"Lecornu",
+"RN",
+"LFI"
+],
+"paises": [
+"France"
+],
+"fontes": [
+{
+"n": "Rio Times",
+"u": "https://www.riotimesonline.com/will-france-government-collapse-2026/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "turquia",
+"titulo": "Turquia: ofensiva judicial contra a oposição",
+"pais": "Turquia",
+"regiao": "Europa",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 41.01,
+"lng": 28.98,
+"local": "Istambul",
+"resumo": "Tribunal impôs em 18/nov banimento político ao prefeito preso de Istambul, Ekrem İmamoğlu, principal rival de Erdoğan.",
+"contexto": "Centenas de membros do CHP respondem a processos; a decisão pode permitir ao AKP assumir a maior cidade do país.",
+"eventos": [
+{
+"data": "2026-11-18",
+"texto": "İmamoğlu condenado a 2 anos e 1 mês e banido da política.",
+"lat": 41.01,
+"lng": 28.98,
+"local": "Istambul"
+}
+],
+"atores": [
+"Erdoğan (AKP)",
+"CHP",
+"İmamoğlu"
+],
+"paises": [
+"Turkey"
+],
+"fontes": [
+{
+"n": "The National",
+"u": "https://www.thenationalnews.com/news/mena/2026/11/18/istanbul-mayor-faces-ban-from-politics-in-boost-for-erdogan/"
+},
+{
+"n": "ThePrint / Reuters",
+"u": "https://theprint.in/world/turkish-court-hands-new-sentence-and-political-ban-to-jailed-istanbul-mayor-media-says/3102474/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "flanco-leste",
+"titulo": "Flanco leste da OTAN: guerra híbrida russa",
+"pais": "Polônia / Bálticos / Romênia",
+"regiao": "Europa",
+"categoria": "Tensão internacional",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 52.23,
+"lng": 21.01,
+"local": "Varsóvia",
+"resumo": "Sabotagens, drones e interferência eletrônica atribuídos à Rússia atingem Polônia, Bálticos, Romênia e Bulgária.",
+"contexto": "Um relatório do Congresso dos EUA (ago/2026) documenta o padrão. A Romênia derrubou drones com F-16 em julho; a Polônia frustrou nova provocação na fronteira em 2–3/nov.",
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Polônia diz ter impedido provocação russa na fronteira.",
+"lat": 54.35,
+"lng": 21.5,
+"local": "Fronteira com Kaliningrado"
+},
+{
+"data": "2026-07-15",
+"texto": "F-16 romenos abatem drones invasores.",
+"lat": 45.2,
+"lng": 28.8,
+"local": "Delta do Danúbio"
+}
+],
+"atores": [
+"Rússia",
+"Polônia",
+"Estados bálticos",
+"OTAN"
+],
+"paises": [
+"Poland",
+"Lithuania",
+"Latvia",
+"Estonia"
+],
+"fontes": [
+{
+"n": "UK Defence Journal",
+"u": "https://ukdefencejournal.org.uk/?p=71690"
+},
+{
+"n": "ISW – 3/nov",
+"u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-3-2026"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "armenia-azerbaijao",
+"titulo": "Armênia–Azerbaijão: paz pendente de referendo",
+"pais": "Armênia / Azerbaijão",
+"regiao": "Europa",
+"categoria": "Tensão internacional",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 40.18,
+"lng": 44.51,
+"local": "Yerevan",
+"resumo": "Reeleito, Pashinyan quer assinar o tratado de paz até 2031; Baku exige antes a retirada de Karabakh da Constituição armênia.",
+"contexto": "O acordo foi rubricado na Casa Branca em agosto de 2025; a rota TRIPP e a demarcação de fronteira avançam.",
+"eventos": [
+{
+"data": "2026-10-15",
+"texto": "Pashinyan fixa meta de ratificação antes de 2031.",
+"lat": 40.18,
+"lng": 44.51,
+"local": "Yerevan"
+}
+],
+"atores": [
+"Armênia",
+"Azerbaijão",
+"EUA",
+"Turquia"
+],
+"paises": [
+"Armenia",
+"Azerbaijan"
+],
+"fontes": [
+{
+"n": "Hürriyet Daily News",
+"u": "https://www.hurriyetdailynews.com/armenia-pm-hopes-for-azerbaijan-peace-treaty-within-5-years-228176"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "iraque",
+"titulo": "Iraque: governo contra milícias pró-Irã",
+"pais": "Iraque",
+"regiao": "Oriente Médio",
+"categoria": "Crise política",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 32.88,
+"lng": 44.12,
+"local": "Jurf al-Sakhr",
+"resumo": "O premiê Ali al-Zaidi prepara confronto com o Kataib Hezbollah após relatório de inteligência sobre contrabando de petróleo no reduto da milícia.",
+"contexto": "O desarmamento das milícias está atrasado; os EUA pressionam por responsabilização e as facções trocam acusações de corrupção com o governo.",
+"eventos": [
+{
+"data": "2026-11-09",
+"texto": "Vaza relatório sobre contrabando de petróleo em Jurf al-Sakhr.",
+"lat": 32.88,
+"lng": 44.12,
+"local": "Jurf al-Sakhr"
+},
+{
+"data": "2026-11-17",
+"texto": "Forças iraquianas se preparam para entrar no reduto.",
+"lat": 32.88,
+"lng": 44.12,
+"local": "Jurf al-Sakhr"
+},
+{
+"data": "2026-11-05",
+"texto": "Enviado dos EUA Tom Barrack reúne-se com al-Zaidi.",
+"lat": 33.31,
+"lng": 44.37,
+"local": "Bagdá"
+}
+],
+"atores": [
+"Governo al-Zaidi",
+"Kataib Hezbollah",
+"Asaib Ahl al-Haq",
+"EUA",
+"Irã"
+],
+"paises": [
+"Iraq"
+],
+"fontes": [
+{
+"n": "Al-Monitor / Reuters",
+"u": "https://www.al-monitor.com/originals/2026/11/iraqi-leaders-planned-crackdown-pro-iran-militias-riskiest-move-yet"
+},
+{
+"n": "MEF",
+"u": "https://www.meforum.org/mef-observer/kataib-hezbollah-and-asaib-ahl-al-haq-leak-dirt-on-each-other-and-on-prime-minister-ali-al-zaidi"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "bangladesh",
+"titulo": "Bangladesh: violência antes da volta de Hasina",
+"pais": "Bangladesh",
+"regiao": "Ásia-Pacífico",
+"categoria": "Crise política",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 23.81,
+"lng": 90.41,
+"local": "Daca",
+"resumo": "A Liga Awami, banida, convocou paralisação em 19/nov pela volta de Sheikh Hasina; houve mortes, incêndios e centenas de prisões.",
+"contexto": "O governo do BNP, de Tarique Rahman, eleito em fevereiro, enfrenta também greves trabalhistas. Hasina foi condenada à morte à revelia em 2025.",
+"eventos": [
+{
+"data": "2026-11-19",
+"texto": "Paralisação nacional; casa ligada a Yunus incendiada.",
+"lat": 23.81,
+"lng": 90.41,
+"local": "Daca"
+},
+{
+"data": "2026-11-18",
+"texto": "Dois líderes do BNP mortos em ataque.",
+"lat": 23.17,
+"lng": 89.51,
+"local": "Narail"
+}
+],
+"atores": [
+"Governo BNP",
+"Liga Awami",
+"Sheikh Hasina"
+],
+"paises": [
+"Bangladesh"
+],
+"fontes": [
+{
+"n": "Pakistan Observer",
+"u": "https://pakobserver.net/?p=788593"
+},
+{
+"n": "Khaleej Times / AFP",
+"u": "https://www.khaleejtimes.com/asia/bangladesh-unrest-ex-pm-sheikh-hasina"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "balochistao",
+"titulo": "Paquistão: insurgência no Baluchistão",
+"pais": "Paquistão",
+"regiao": "Ásia-Pacífico",
+"categoria": "Insurgência",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 29.81,
+"lng": 66.85,
+"local": "Mastung",
+"resumo": "O BLA diz ter matado seis soldados em ataques com drones em novembro; o Baluchistão é a província mais violenta do país em 2026.",
+"contexto": "A ofensiva “Herof 2.0” de janeiro matou mais de 30 civis; a violência ameaça projetos de mineração e investimentos chineses.",
+"eventos": [
+{
+"data": "2026-11-14",
+"texto": "Drone do BLA atinge comboio em Kurdgap.",
+"lat": 29.81,
+"lng": 66.85,
+"local": "Mastung"
+},
+{
+"data": "2026-01-31",
+"texto": "Ataques coordenados em mais de 15 cidades.",
+"lat": 30.18,
+"lng": 67.01,
+"local": "Quetta"
+}
+],
+"atores": [
+"BLA",
+"BLF",
+"Exército do Paquistão"
+],
+"paises": [
+"Pakistan"
+],
+"fontes": [
+{
+"n": "Telangana Today / IANS",
+"u": "https://telanganatoday.com/six-pakistani-soldiers-killed-in-4-drone-ops-across-balochistan-bla"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/9/9/pakistan-faces-new-frontier-against-attacks-balochistans-pashtun-areas"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "manipur",
+"titulo": "Índia: violência étnica em Manipur",
+"pais": "Índia",
+"regiao": "Ásia-Pacífico",
+"categoria": "Conflito armado",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 25.27,
+"lng": 93.86,
+"local": "Kangpokpi",
+"resumo": "Cinco pessoas mortas em 1º/nov; grupo kuki-zo anunciou não cooperação com as forças federais.",
+"contexto": "O conflito entre meiteis e kuki-zo, iniciado em 2023, agora envolve também nagas; já matou mais de 250 pessoas.",
+"eventos": [
+{
+"data": "2026-11-01",
+"texto": "Três kukis mortos em Noney e dois corpos achados em Kangpokpi.",
+"lat": 24.86,
+"lng": 93.62,
+"local": "Noney"
+},
+{
+"data": "2026-11-15",
+"texto": "Comitê kuki-zo declara não cooperação.",
+"lat": 25.27,
+"lng": 93.86,
+"local": "Kangpokpi"
+}
+],
+"atores": [
+"Meiteis",
+"Kuki-zo",
+"Grupos nagas",
+"Forças federais"
+],
+"paises": [
+"India"
+],
+"fontes": [
+{
+"n": "The Star / Reuters",
+"u": "https://www.thestar.com.my/news/world/2026/11/01/five-killed-in-fresh-ethnic-violence-in-india039s-manipur-state"
+},
+{
+"n": "UCA News",
+"u": "https://www.ucanews.com/amp/kuki-zo-body-declares-non-cooperation-with-govt-forces-in-indias-manipur/116250"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "indonesia",
+"titulo": "Indonésia: protestos e conflito em Papua",
+"pais": "Indonésia",
+"regiao": "Ásia-Pacífico",
+"categoria": "Protestos",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": -6.21,
+"lng": 106.85,
+"local": "Jacarta",
+"resumo": "A HRW acusa forças de segurança de excesso contra protestos juvenis de 10/nov que pediam a renúncia de Prabowo.",
+"contexto": "Em Papua, operações militares contra o movimento separatista já deslocaram mais de 100 mil pessoas.",
+"eventos": [
+{
+"data": "2026-11-10",
+"texto": "Protestos contra corrupção e custo de vida em várias cidades.",
+"lat": -6.21,
+"lng": 106.85,
+"local": "Jacarta"
+},
+{
+"data": "2026-04-28",
+"texto": "Tiroteio em Puncak deixa 15 civis mortos.",
+"lat": -3.74,
+"lng": 137.47,
+"local": "Puncak, Papua"
+}
+],
+"atores": [
+"Governo Prabowo",
+"Estudantes",
+"TPNPB-OPM"
+],
+"paises": [
+"Indonesia"
+],
+"fontes": [
+{
+"n": "HRW",
+"u": "https://www.hrw.org/news/2026/11/12/indonesia-alleged-excessive-force-against-protesters"
+},
+{
+"n": "Jakarta Post",
+"u": "https://www.thejakartapost.com/indonesia/2026/04/29/deadly-puncak-clash-reignites-calls-for-peace-dialogue-in-papua"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "japao-china",
+"titulo": "Japão x China: um ano de crise diplomática",
+"pais": "Japão / China",
+"regiao": "Ásia-Pacífico",
+"categoria": "Tensão internacional",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 35.68,
+"lng": 139.69,
+"local": "Tóquio",
+"resumo": "Pequim mantém pressão desde que a premiê Takaichi disse que um ataque a Taiwan ameaçaria a sobrevivência do Japão.",
+"contexto": "Em 6/nov a chancelaria chinesa voltou a exigir retratação; as cúpulas regionais de novembro e dezembro abrem chance de reaproximação.",
+"eventos": [
+{
+"data": "2026-11-06",
+"texto": "China reitera exigências ao Japão.",
+"lat": 39.9,
+"lng": 116.4,
+"local": "Pequim"
+}
+],
+"atores": [
+"Japão",
+"China",
+"EUA"
+],
+"paises": [
+"Japan"
+],
+"fontes": [
+{
+"n": "Lowy Institute",
+"u": "https://www.lowyinstitute.org/the-interpreter/when-it-comes-to-japan-china-finds-it-hard-to-think-straight"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "tailandia-camboja",
+"titulo": "Tailândia–Camboja: trégua frágil na fronteira",
+"pais": "Tailândia / Camboja",
+"regiao": "Ásia-Pacífico",
+"categoria": "Tensão internacional",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 14.39,
+"lng": 104.68,
+"local": "Preah Vihear (fronteira)",
+"resumo": "A trégua de dezembro de 2025, após combates que deslocaram cerca de um milhão de pessoas, tem violações pontuais.",
+"contexto": "A disputa por pontos não demarcados da fronteira de 817 km remonta a mapas coloniais de 1907.",
+"eventos": [
+{
+"data": "2026-02-24",
+"texto": "Troca de tiros na fronteira; acusações mútuas.",
+"lat": 14.39,
+"lng": 104.68,
+"local": "Fronteira"
+}
+],
+"atores": [
+"Tailândia",
+"Camboja"
+],
+"paises": [
+"Thailand",
+"Cambodia"
+],
+"fontes": [
+{
+"n": "Dhaka Tribune",
+"u": "https://www.dhakatribune.com/world/asia/404067/thailand-cambodia-dispute-exchange-of-fire-at"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "bougainville",
+"titulo": "Bougainville: independência e mina de Panguna",
+"pais": "Papua-Nova Guiné",
+"regiao": "Ásia-Pacífico",
+"categoria": "Crise política",
+"severidade": 1,
+"tendencia": "estável",
+"lat": -6.22,
+"lng": 155.55,
+"local": "Panguna",
+"resumo": "Sabotagens contra a reabertura da mina de Panguna deixaram feridos a tiros; a independência votada em 2019 ainda não foi ratificada.",
+"contexto": "Fórum das Ilhas do Pacífico acompanha também Nova Caledônia e Papua Ocidental.",
+"eventos": [
+{
+"data": "2026-09-14",
+"texto": "Equipamentos de mineradora incendiados; dois baleados.",
+"lat": -6.31,
+"lng": 155.49,
+"local": "Panguna"
+}
+],
+"atores": [
+"Governo de Bougainville",
+"Papua-Nova Guiné"
+],
+"paises": [
+"Papua New Guinea"
+],
+"fontes": [
+{
+"n": "OCCRP",
+"u": "https://occrp.org/en/news/two-shot-several-arrested-in-clashes-over-papua-new-guinea-mine"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-27T21:10:00Z"
 }
 ]

@@ -10,13 +10,14 @@
 "resumo": "Órgão que autoriza missões de paz e sanções; em 2026 encerra a UNIFIL, mantém a missão na Somália e conduz a escolha do próximo secretário-geral.",
 "papel": "Define mandatos de missões (UNIFIL, MONUSCO, UNMISS), autoriza a força anti-gangues no Haiti e a força de estabilização de Gaza (Res. 2803).",
 "crises": [
+"gaza",
+"haiti",
 "libano",
 "rd-congo",
-"sudao-do-sul",
-"haiti",
+"saara-ocidental",
 "somalia",
-"gaza",
 "sudao",
+"sudao-do-sul",
 "ucrania-russia"
 ],
 "eventos": [
@@ -51,7 +52,7 @@
 "u": "https://www.securitycouncilreport.org/monthly-forecast/2025-12/status-update-since-our-november-forecast-7.php"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "unifil",
@@ -271,6 +272,9 @@
 "resumo": "Sob Mark Rutte, aposta no reforço europeu (“OTAN 3.0”) e no apoio de longo prazo à Ucrânia enquanto lida com ações híbridas russas.",
 "papel": "Defesa coletiva do flanco leste; coordena ajuda militar à Ucrânia e capacidades antidrone.",
 "crises": [
+"flanco-leste",
+"groenlandia",
+"kosovo",
 "ucrania-russia"
 ],
 "eventos": [
@@ -335,7 +339,7 @@
 "u": "https://novayagazeta.eu/en/articles/2026/07/07/nato-announces-new-arms-deals-as-europe-seeks-to-show-trump-and-putin-its-investing-in-defence-en-news"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "ue",
@@ -348,10 +352,13 @@
 "resumo": "Propôs em 18/nov um novo empréstimo de € 45 bilhões à Ucrânia para 2027, a ser pago só quando a Rússia indenizar o país.",
 "papel": "Maior financiador da Ucrânia; sanções à Rússia; financia missões africanas como a AUSSOM.",
 "crises": [
-"ucrania-russia",
-"somalia",
+"bosnia",
 "georgia",
-"servia"
+"kosovo",
+"moldavia",
+"servia",
+"somalia",
+"ucrania-russia"
 ],
 "eventos": [
 {
@@ -374,7 +381,7 @@
 }
 ],
 "presencas": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "ua",
@@ -387,11 +394,13 @@
 "resumo": "Busca saída para a AUSSOM, cobra calendário eleitoral de Madagascar e rejeita o governo paralelo da RSF no Sudão.",
 "papel": "Conselho de Paz e Segurança decide missões e sanções no continente.",
 "crises": [
-"somalia",
-"madagascar",
-"sudao",
+"burundi-ruanda",
+"camaroes",
 "etiopia-eritreia",
-"rd-congo"
+"madagascar",
+"rd-congo",
+"somalia",
+"sudao"
 ],
 "eventos": [
 {
@@ -406,7 +415,7 @@
 }
 ],
 "presencas": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "conselho-paz",
@@ -604,7 +613,8 @@
 "resumo": "Sucessor do Grupo Wagner no Sahel; protege a junta malinesa, mas foi surpreendido pela ofensiva de abril.",
 "papel": "Apoio militar às juntas do Sahel em troca de acordos de segurança e recursos.",
 "crises": [
-"mali"
+"mali",
+"rca"
 ],
 "eventos": [
 {
@@ -630,7 +640,7 @@
 "u": "https://www.pbs.org/newshour/amp/world/malian-defense-minister-killed-in-attack-as-jihadi-and-rebel-forces-seized-towns-and-military-bases"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "irgc",
@@ -643,9 +653,10 @@
 "resumo": "Mantém pressão no Estreito de Ormuz e diz que seus mísseis não estão mais limitados em alcance.",
 "papel": "Braço militar ideológico do regime; apoia Hezbollah e Houthis.",
 "crises": [
+"iemen-arabia",
 "ira",
-"libano",
-"iemen-arabia"
+"iraque",
+"libano"
 ],
 "eventos": [
 {
@@ -671,7 +682,7 @@
 "u": "https://www.iranintl.com/en/202611076011"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T21:10:00Z"
 },
 {
 "id": "saf",
@@ -1150,5 +1161,203 @@
 "presencas": [],
 "eventos": [],
 "atualizado": "2026-11-27T20:30:00Z"
+},
+{
+"id": "minurso",
+"sigla": "MINURSO",
+"nome": "Missão da ONU para o Saara Ocidental (encerrada)",
+"tipo": "Missão de paz",
+"lat": 27.15,
+"lng": -13.2,
+"local": "Laayoune",
+"resumo": "Entrou em liquidação em 1º/nov após 35 anos, depois de um veto russo no Conselho de Segurança.",
+"papel": "Monitorava o cessar-fogo de 1991.",
+"crises": [
+"saara-ocidental"
+],
+"eventos": [
+{
+"data": "2026-11-01",
+"texto": "Início do período de liquidação."
+}
+],
+"fontes": [
+{
+"n": "KJZZ / NPR",
+"u": "https://www.kjzz.org/npr-top-stories/2026-11-02/uns-peacekeeping-mission-in-disputed-western-sahara-ends-after-35-years"
+}
+],
+"presencas": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "polisario",
+"sigla": "Polisário",
+"nome": "Frente Polisário",
+"tipo": "Facção armada",
+"lat": 27.67,
+"lng": -8.15,
+"local": "Campos de Tindouf (Argélia)",
+"resumo": "Declarou mobilização geral contra Marrocos após o fim da missão da ONU.",
+"papel": "Movimento independentista saaráui apoiado pela Argélia.",
+"crises": [
+"saara-ocidental"
+],
+"fontes": [
+{
+"n": "Agenzia Nova",
+"u": "https://www.agenzianova.com/en/news/Western-Sahara%3A-The-Polisario-Front-proclaims-general-mobilization--Lonu-attempts-mediation./"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "kataib-hezbollah",
+"sigla": "KH",
+"nome": "Kataib Hezbollah",
+"tipo": "Facção armada",
+"lat": 32.88,
+"lng": 44.12,
+"local": "Jurf al-Sakhr",
+"resumo": "Milícia pró-Irã que recusa entregar armas ao Estado e é alvo de operação planejada pelo governo iraquiano.",
+"papel": "Principal parceira da Guarda Revolucionária no Iraque.",
+"crises": [
+"iraque",
+"ira"
+],
+"fontes": [
+{
+"n": "Al-Monitor",
+"u": "https://www.al-monitor.com/originals/2026/11/whats-behind-iraqs-standoff-kataib-hezbollah-militia"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "bla",
+"sigla": "BLA",
+"nome": "Exército de Libertação do Baluchistão",
+"tipo": "Facção armada",
+"lat": 29.81,
+"lng": 66.85,
+"local": "Mastung (área de atuação aproximada)",
+"resumo": "Usa drones e ataques coordenados contra o exército paquistanês e projetos chineses.",
+"papel": "Maior grupo separatista baluche.",
+"crises": [
+"balochistao"
+],
+"fontes": [
+{
+"n": "Telangana Today / IANS",
+"u": "https://telanganatoday.com/six-pakistani-soldiers-killed-in-4-drone-ops-across-balochistan-bla"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "fano",
+"sigla": "AFNM",
+"nome": "Movimento Nacional Fano de Amhara",
+"tipo": "Facção armada",
+"lat": 11.53,
+"lng": 39.6,
+"local": "Norte de Amhara (área aproximada)",
+"resumo": "Unificado em janeiro de 2026, disputa a rodovia A2 e coopera ocasionalmente com o TPLF.",
+"papel": "Milícias nacionalistas amharas em rebelião desde 2023.",
+"crises": [
+"etiopia-amhara",
+"etiopia-eritreia"
+],
+"fontes": [
+{
+"n": "GlobalSecurity",
+"u": "https://www.globalsecurity.org/military/world/para/fano.htm"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "cjng",
+"sigla": "CJNG",
+"nome": "Cartel Jalisco Nova Geração",
+"tipo": "Crime organizado",
+"lat": 20.67,
+"lng": -103.35,
+"local": "Jalisco",
+"resumo": "Perdeu o líder “El Mencho” em fevereiro e reagiu com bloqueios em 20 estados.",
+"papel": "Um dos cartéis mais poderosos do México.",
+"crises": [
+"mexico"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://aljazeera.com/news/2026/2/24/with-el-mencho-killed-whats-next-for-mexico-and-the-jalisco-cartel"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "kfor",
+"sigla": "KFOR",
+"nome": "Força da OTAN no Kosovo",
+"tipo": "Missão de paz",
+"lat": 42.66,
+"lng": 21.15,
+"local": "Pristina",
+"resumo": "Reduz efetivo e transfere à polícia kosovar a ponte do Ibar em Mitrovica.",
+"papel": "Força de segurança da OTAN desde 1999.",
+"crises": [
+"kosovo"
+],
+"presencas": [
+{
+"lat": 42.89,
+"lng": 20.87,
+"local": "Mitrovica",
+"texto": "Ponte do Ibar"
+}
+],
+"fontes": [
+{
+"n": "Intellinews",
+"u": "https://new.intellinews.com/articles/after-27-years-kfor-begins-shifting-its-role-at-kosovo-flashpoints-460148"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "emc",
+"sigla": "EMC",
+"nome": "Dissidências das FARC (Estado-Maior Central)",
+"tipo": "Facção armada",
+"lat": 2.57,
+"lng": -72.64,
+"local": "Guaviare (área aproximada)",
+"resumo": "Alvo de bombardeios do governo; disputa rotas e economias ilícitas com o ELN.",
+"papel": "Grupo que rejeitou o acordo de paz de 2016.",
+"crises": [
+"colombia"
+],
+"fontes": [
+{
+"n": "HRW",
+"u": "https://www.hrw.org/world-report/2026/country-chapters/colombia"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-27T21:10:00Z"
 }
 ]

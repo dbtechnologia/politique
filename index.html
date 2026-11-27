@@ -681,7 +681,7 @@ Promise.all([fetch('crises.json',{cache:'no-store'}).then(r=>r.json()),fetch('en
   .then(([c,e])=>{if(!live.e)reconcile('e',e,false);if(!live.c)reconcile('c',c,false);log(`${K.c.store.size} crises e ${K.e.store.size} organizações e facções carregadas`)})
   .catch(()=>st('warn','Falha ao carregar o instantâneo'));
 function pollFiles(){setInterval(()=>{if(!live.c)fetch('crises.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(l=>reconcile('c',l,true)).catch(()=>{});
-  if(!live.e)fetch('entidades.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(l=>reconcile('e',l,true)).catch(()=>{})},300000)}
+  if(!live.e)fetch('entidades.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(l=>reconcile('e',l,true)).catch(()=>{})},120000)}
 (async()=>{
   try{SAMPLE=await window.claude?.use?.('sample')}catch(e){}if(SAMPLE)$('#bbrief').hidden=false;
   let db=null;try{db=await window.claude?.use?.('db')}catch(e){}
