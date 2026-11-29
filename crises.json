@@ -4533,5 +4533,1045 @@
 "arcos": [],
 "numeros": [],
 "atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "russia-repressao",
+"titulo": "Rússia: expurgo das elites e desgaste da economia de guerra",
+"pais": "Rússia",
+"regiao": "Europa",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 55.75,
+"lng": 37.62,
+"local": "Moscou",
+"resumo": "Prisões de altos funcionários se multiplicam; a rede dos irmãos Rotenberg virou alvo, e governadores e deputados perderam 366 bilhões de rublos em bens só no 1º semestre.",
+"contexto": "A inteligência estoniana avalia que encerrar ou continuar a guerra traz riscos internos ao regime. O déficit de 2026 já superou a meta anual em 50%; em novembro o Kremlin avançou contra alas regionais do Partido Comunista.",
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Repressão a deputados regionais do KPRF se intensifica."
+},
+{
+"data": "2026-07-16",
+"texto": "Forças de segurança miram a rede de patronagem dos Rotenberg.",
+"lat": 55.75,
+"lng": 37.62,
+"local": "Moscou"
+}
+],
+"atores": [
+"Kremlin",
+"FSB",
+"Elites regionais",
+"KPRF"
+],
+"paises": [
+"Russia"
+],
+"fontes": [
+{
+"n": "Carnegie – Rotenberg",
+"u": "https://carnegieendowment.org/russia-eurasia/politika/2026/07/russia-putin-rotenberg-arrest"
+},
+{
+"n": "Novaya Gazeta Europe",
+"u": "https://novayagazeta.eu/en/articles/2026/07/17/squeezing-the-elites-en"
+},
+{
+"n": "Inteligência estoniana 2026",
+"u": "https://raport.valisluureamet.ee/2026/en/3-russian-domestic-politics-2026/3-1-war-is-exhausting-russia/"
+},
+{
+"n": "Jamestown – KPRF",
+"u": "https://jamestown.org/then-they-came-for-the-communists-putin-regime-moves-against-the-kprf/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "caucaso-norte",
+"titulo": "Cáucaso do Norte: jihadismo no Daguestão e sucessão de Kadyrov",
+"pais": "Rússia (Daguestão, Chechênia)",
+"regiao": "Europa",
+"categoria": "Insurgência",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 42.98,
+"lng": 47.5,
+"local": "Makhachkala",
+"resumo": "O FSB segue relatando complôs no Daguestão, enquanto a saúde de Ramzan Kadyrov alimenta a disputa pela sucessão na Chechênia.",
+"contexto": "Kadyrov teria insuficiência renal e nomeou o filho Akhmat, de 20 anos, vice-premiê; pela lei o líder precisa ter 30 anos. A decisão final cabe ao Kremlin.",
+"eventos": [
+{
+"data": "2026-01-28",
+"texto": "FSB mata dois suspeitos de planejar ataques a um local religioso e à ferrovia Makhachkala–Derbent.",
+"lat": 42.7,
+"lng": 47.55,
+"local": "Karabudakhkent"
+},
+{
+"data": "2026-01-05",
+"texto": "Kadyrov nomeia o filho Akhmat vice-primeiro-ministro.",
+"lat": 43.32,
+"lng": 45.69,
+"local": "Grózni"
+}
+],
+"atores": [
+"Kadyrov",
+"FSB",
+"Estado Islâmico (células)",
+"Kremlin"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Caucasian Knot",
+"u": "https://www.eng.kavkaz-uzel.eu/articles/72372"
+},
+{
+"n": "Jamestown – Kadyrov",
+"u": "https://jamestown.org/kadyrovs-declining-health-spurs-succession-speculation"
+},
+{
+"n": "OSW",
+"u": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-03-19/more-life-stake-uncertain-future-kadyrov-regime-chechnya?page=0"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "belarus",
+"titulo": "Belarus: presos políticos como moeda de troca",
+"pais": "Belarus",
+"regiao": "Europa",
+"categoria": "Repressão",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 53.9,
+"lng": 27.56,
+"local": "Minsk",
+"resumo": "Lukashenko libertou levas de presos em troca do alívio de sanções dos EUA; mais de 800 continuam detidos.",
+"contexto": "Muitos libertados são deportados sem documentos para a Lituânia. Belarus segue integrada ao dispositivo militar russo.",
+"eventos": [
+{
+"data": "2026-09-16",
+"texto": "25 presos políticos libertados; EUA retiram sanções de duas empresas.",
+"lat": 54.69,
+"lng": 25.28,
+"local": "Vilnius"
+},
+{
+"data": "2026-03-19",
+"texto": "250 presos políticos libertados em acordo com Washington.",
+"lat": 53.9,
+"lng": 27.56,
+"local": "Minsk"
+}
+],
+"atores": [
+"Lukashenko",
+"Oposição no exílio",
+"EUA"
+],
+"paises": [
+"Belarus"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief"
+},
+{
+"n": "AP / Yahoo",
+"u": "https://www.yahoo.com/news/articles/belarus-leader-hosts-us-envoy-093947675.html"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "asia-central",
+"titulo": "Ásia Central: ruptura no Quirguistão e transições de poder",
+"pais": "Quirguistão / Cazaquistão",
+"regiao": "Ásia-Pacífico",
+"categoria": "Crise política",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 42.87,
+"lng": 74.59,
+"local": "Bishkek",
+"resumo": "O presidente Japarov demitiu em fevereiro seu aliado Tashiyev, chefe da segurança, desfazendo a dupla que governava o Quirguistão; o Cazaquistão aprovou nova Constituição.",
+"contexto": "O Quirguistão terá eleição presidencial em janeiro de 2027 em clima de perseguição a jornalistas. No Cazaquistão, o Tribunal Constitucional abriu caminho a novo mandato de Tokayev.",
+"eventos": [
+{
+"data": "2026-02-10",
+"texto": "Japarov demite Kamchybek Tashiyev.",
+"lat": 42.87,
+"lng": 74.59,
+"local": "Bishkek"
+},
+{
+"data": "2026-03-15",
+"texto": "Referendo aprova nova Constituição cazaque.",
+"lat": 51.17,
+"lng": 71.45,
+"local": "Astana"
+}
+],
+"atores": [
+"Japarov",
+"Tashiyev",
+"Tokayev"
+],
+"paises": [
+"Kyrgyzstan",
+"Kazakhstan"
+],
+"fontes": [
+{
+"n": "East Asia Forum",
+"u": "https://eastasiaforum.org/2026/05/07/kyrgyzstans-political-stability-blown-over-by-a-bishkek-breakup/"
+},
+{
+"n": "New Lines – março",
+"u": "https://newlinesinstitute.org/central-asia-center/central-asia-roundup-march-2026/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "artico",
+"titulo": "Ártico: militarização russa e Svalbard",
+"pais": "Ártico (Noruega / Rússia)",
+"regiao": "Europa",
+"categoria": "Tensão internacional",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 78.22,
+"lng": 15.65,
+"local": "Longyearbyen, Svalbard",
+"resumo": "A inteligência norueguesa diz que Rússia e China buscam ampliar presença em Svalbard; a OTAN mantém a missão Arctic Sentry e estuda cenários de conflito.",
+"contexto": "A Frota do Norte, na península de Kola, abriga metade dos submarinos nucleares russos. Moscou acusa Oslo de militarizar o arquipélago, protegido pelo Tratado de 1920.",
+"eventos": [
+{
+"data": "2026-09-28",
+"texto": "Noruega reforça o flanco norte diante da atividade russa.",
+"lat": 69.65,
+"lng": 18.96,
+"local": "Tromsø"
+},
+{
+"data": "2026-03-15",
+"texto": "Exercício Cold Response reúne 14 países da OTAN.",
+"lat": 68.44,
+"lng": 17.43,
+"local": "Narvik"
+}
+],
+"atores": [
+"Rússia",
+"Noruega",
+"OTAN",
+"China"
+],
+"paises": [
+"Norway"
+],
+"fontes": [
+{
+"n": "Arab News – inteligência norueguesa",
+"u": "https://www.arabnews.com/node/2631995/amp"
+},
+{
+"n": "Caliber",
+"u": "https://caliber.az/en/post/norway-reinforces-northern-flank-as-russia-steps-up-arctic-activity"
+},
+{
+"n": "ERR",
+"u": "https://news.err.ee/1610016922/harri-tiido-from-a-cold-region-that-could-turn-hot"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "antartida",
+"titulo": "Antártida: Tratado sob pressão de China e Rússia",
+"pais": "Antártida",
+"regiao": "Ásia-Pacífico",
+"categoria": "Tensão internacional",
+"severidade": 1,
+"tendencia": "escalando",
+"lat": -77.0,
+"lng": -120.0,
+"local": "Terra de Marie Byrd",
+"resumo": "China e Rússia constroem bases vizinhas e bloquearam decisões na reunião do Tratado em Hiroshima, onde travaram o pedido de status consultivo do Canadá.",
+"contexto": "A mineração é proibida até 2048, mas ambos declaram ambições sobre recursos; Rússia e China reduziram a participação formal no sistema do Tratado.",
+"eventos": [
+{
+"data": "2026-05-21",
+"texto": "Reunião consultiva de Hiroshima termina em impasse sobre novos membros.",
+"lat": 34.39,
+"lng": 132.45,
+"local": "Hiroshima"
+}
+],
+"atores": [
+"China",
+"Rússia",
+"Estados do Tratado"
+],
+"paises": [
+"Antarctica"
+],
+"fontes": [
+{
+"n": "Opinio Juris",
+"u": "https://opiniojuris.org/2026/08/20/the-2026-deadlock-over-consultative-status-under-the-antarctic-treaty/"
+},
+{
+"n": "ASPI Strategist",
+"u": "https://www.aspistrategist.org.au/amid-discord-and-disagreement-the-antarctic-treaty-system-is-failing/"
+},
+{
+"n": "CSIS",
+"u": "https://www.csis.org/analysis/what-can-united-states-do-counter-growing-chinese-and-russian-influence-antarctica"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "china-expurgo",
+"titulo": "China: expurgo sem precedentes no Exército",
+"pais": "China",
+"regiao": "Ásia-Pacífico",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 39.9,
+"lng": 116.4,
+"local": "Pequim",
+"resumo": "O general mais graduado, Zhang Youxia, e o chefe do Estado-Maior, Liu Zhenli, foram investigados em janeiro; mais de 100 oficiais superiores caíram desde 2022.",
+"contexto": "Restou apenas um general na Comissão Militar Central ao lado de Xi. O jornal do ELP declarou 2026 o “ano da batalha decisiva” contra a corrupção.",
+"eventos": [
+{
+"data": "2026-01-24",
+"texto": "Ministério da Defesa anuncia investigação de Zhang Youxia e Liu Zhenli.",
+"lat": 39.9,
+"lng": 116.4,
+"local": "Pequim"
+},
+{
+"data": "2026-07-03",
+"texto": "Dois novos generais promovidos para estabilizar o comando."
+}
+],
+"atores": [
+"Xi Jinping",
+"Comissão Militar Central",
+"ELP"
+],
+"paises": [
+"China"
+],
+"fontes": [
+{
+"n": "CSIS",
+"u": "https://www.csis.org/analysis/assessing-xis-unprecedented-purges-chinas-military-key-developments-and-potential"
+},
+{
+"n": "Jamestown",
+"u": "https://jamestown.org/xi-purges-six-more-pla-generals/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "golpes-sudeste",
+"titulo": "Sudeste Asiático: complexos de golpes e tráfico humano",
+"pais": "Camboja / Mianmar / Laos",
+"regiao": "Ásia-Pacífico",
+"categoria": "Crime organizado",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 16.7,
+"lng": 98.55,
+"local": "KK Park, fronteira Mianmar–Tailândia",
+"resumo": "O Camboja declarou ter acabado com os complexos, mas especialistas duvidam; as redes migram para Laos, Mianmar e pequenos imóveis.",
+"contexto": "A ONU estima 120 mil pessoas presas em operações em Mianmar e 100 mil no Camboja. O Camboja fez 663 batidas e congelou US$ 300 milhões; os EUA miram o Prince Group.",
+"eventos": [
+{
+"data": "2026-08-28",
+"texto": "Camboja diz não ter mais complexos de golpes.",
+"lat": 11.56,
+"lng": 104.92,
+"local": "Phnom Penh"
+},
+{
+"data": "2026-09-22",
+"texto": "Redes se mudam para casas e apartamentos."
+}
+],
+"atores": [
+"Sindicatos chineses",
+"BGF (Karen)",
+"Governo cambojano",
+"Junta de Mianmar"
+],
+"paises": [
+"Cambodia",
+"Laos"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://aljazeera.com/news/2026/8/28/cambodias-claim-to-have-ended-scam-compounds-met-with-scepticism"
+},
+{
+"n": "AGBrief",
+"u": "https://agbrief.com/news/23/09/2026/cambodia-scam-networks-shift-to-smaller-sites/"
+},
+{
+"n": "TechPolicy",
+"u": "https://techpolicy.press/as-authorities-crack-down-on-scam-compounds-victims-are-getting-left-behind"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "crime-asia-leste",
+"titulo": "Japão e Hong Kong: yakuza, tríades e grupos tokuryū",
+"pais": "Japão / Hong Kong",
+"regiao": "Ásia-Pacífico",
+"categoria": "Crime organizado",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 35.69,
+"lng": 139.7,
+"local": "Tóquio",
+"resumo": "A yakuza caiu ao menor número já registrado, 17.600 membros e associados, enquanto grupos fluidos tokuryū crescem e surgem sinais de aliança com a tríade 14K.",
+"contexto": "A polícia de Tóquio apreendeu vídeo de ritual entre membros do Sumiyoshi-kai e da 14K, de Hong Kong.",
+"eventos": [
+{
+"data": "2026-03-01",
+"texto": "Polícia japonesa registra o 21º ano seguido de queda da yakuza."
+}
+],
+"atores": [
+"Yamaguchi-gumi",
+"Sumiyoshi-kai",
+"14K",
+"Tokuryū"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Nippon.com",
+"u": "https://www.nippon.com/en/japan-data/h02765/as-japan%E2%80%99s-organized-crime-gangs-decline-fast-moving-tokuryu-groups-increase-presence.html"
+},
+{
+"n": "SCMP",
+"u": "https://www.scmp.com/week-asia/politics/article/3313746/concern-japan-police-investigation-uncovers-possible-yakuza-triad-alliance"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "israel-politica",
+"titulo": "Israel: impasse após a eleição de 27 de outubro",
+"pais": "Israel",
+"regiao": "Oriente Médio",
+"categoria": "Crise política",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 31.78,
+"lng": 35.22,
+"local": "Jerusalém",
+"resumo": "O bloco de Netanyahu ficou com 53 cadeiras, oito a menos que a maioria; o bloco de Gadi Eisenkot obteve 48 e partidos árabes viraram fiel da balança.",
+"contexto": "Foi a primeira eleição desde 7 de outubro de 2023 e a primeira no prazo regular desde 1988. Netanyahu alegou fraude durante a apuração.",
+"eventos": [
+{
+"data": "2026-11-04",
+"texto": "Resultados oficiais entregues ao presidente Herzog.",
+"lat": 31.78,
+"lng": 35.22,
+"local": "Jerusalém"
+},
+{
+"data": "2026-10-27",
+"texto": "Eleição com participação recorde."
+}
+],
+"atores": [
+"Netanyahu (Likud)",
+"Eisenkot",
+"Bennett",
+"Partidos árabes"
+],
+"paises": [
+"Israel"
+],
+"fontes": [
+{
+"n": "Latin Times",
+"u": "https://www.latintimes.com/israel-election-netanyahu-coalition-talks-600895"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/10/29/israel-election-result-shows-no-overall-majority-as-vote-count-complete"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "turquia-pkk",
+"titulo": "Turquia–PKK: desarmamento e processo de paz",
+"pais": "Turquia / Iraque",
+"regiao": "Oriente Médio",
+"categoria": "Processo de paz",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 36.4,
+"lng": 44.9,
+"local": "Montanhas de Qandil",
+"resumo": "O Parlamento aprovou em agosto a lei do processo “Turquia sem Terror”; o Conselho de Segurança Nacional avaliaria o desarmamento do PKK em 27/nov.",
+"contexto": "As medidas legais dependem da verificação do desarmamento; o PKK acusa Ancara de lentidão e disputas persistem sobre a Síria e o papel de Öcalan.",
+"eventos": [
+{
+"data": "2026-11-27",
+"texto": "Reunião do Conselho de Segurança Nacional sobre o desarmamento.",
+"lat": 39.93,
+"lng": 32.86,
+"local": "Ancara"
+},
+{
+"data": "2026-08-10",
+"texto": "Lei aprovada por 467 votos."
+}
+],
+"atores": [
+"PKK",
+"Governo Erdoğan",
+"DEM",
+"Öcalan"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Rudaw",
+"u": "https://rudaw.net/english/categories/turkey/1080147"
+},
+{
+"n": "Jerusalem Post",
+"u": "https://www.jpost.com/opinion/article-911396"
+},
+{
+"n": "Asharq Al-Awsat",
+"u": "https://english.aawsat.com/node/5342209"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "mafias-italia",
+"titulo": "Máfias italianas: ’Ndrangheta, Camorra e Cosa Nostra",
+"pais": "Itália / Europa",
+"regiao": "Europa",
+"categoria": "Crime organizado",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 38.11,
+"lng": 15.65,
+"local": "Reggio Calabria",
+"resumo": "A ’Ndrangheta controla grande parte da cocaína que chega à Europa, em aliança com o PCC e o Clã do Golfo; em fevereiro a Europol desmontou uma rede de lavagem a serviço da Camorra e da ’Ndrangheta.",
+"contexto": "Segundo a DIA italiana, Cosa Nostra e Camorra deixaram rivalidades para cooperar, e as máfias usam bancos clandestinos chineses e tecnologia digital.",
+"eventos": [
+{
+"data": "2026-02-26",
+"texto": "Europol desmonta rede de lavagem de cocaína na França, Itália e Suíça.",
+"lat": 52.08,
+"lng": 4.3,
+"local": "Haia"
+}
+],
+"atores": [
+"’Ndrangheta",
+"Camorra",
+"Cosa Nostra",
+"Europol"
+],
+"paises": [
+"Italy"
+],
+"fontes": [
+{
+"n": "Brussels Times",
+"u": "https://www.brusselstimes.com/1993038/cocaine-cartels-european-money-laundering-network-dismantled"
+},
+{
+"n": "Interpol – I-CAN",
+"u": "https://www.interpol.int/Crimes/Organized-crime/Projects/INTERPOL-cooperation-against-Ndrangheta-I-CAN-Phase-2"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "suecia-gangues",
+"titulo": "Suécia: gangues, bombas e crianças recrutadas",
+"pais": "Suécia",
+"regiao": "Europa",
+"categoria": "Crime organizado",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 59.33,
+"lng": 18.07,
+"local": "Estocolmo",
+"resumo": "Os tiroteios caíram com leis mais duras e a caça a chefes no exterior, mas as explosões não diminuíram no mesmo ritmo.",
+"contexto": "Gangues recrutam adolescentes pelas redes sociais para assassinatos e atentados; Ildar Galiyev foi acusado em outubro por uma série de crimes.",
+"eventos": [
+{
+"data": "2026-10-21",
+"texto": "Chefe de gangue extraditado é acusado de orquestrar assassinatos.",
+"lat": 59.33,
+"lng": 18.07,
+"local": "Estocolmo"
+}
+],
+"atores": [
+"Foxtrot",
+"Rumba",
+"Polícia sueca"
+],
+"paises": [
+"Sweden"
+],
+"fontes": [
+{
+"n": "The Local",
+"u": "https://www.thelocal.se/20261021/sweden-charges-gang-kingpin-over-slew-of-violent-crimes"
+},
+{
+"n": "Sveriges Radio",
+"u": "https://www.sverigesradio.se/artikel/9248998"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "hungria",
+"titulo": "Hungria: transição pós-Orbán",
+"pais": "Hungria",
+"regiao": "Europa",
+"categoria": "Transição política",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 47.5,
+"lng": 19.04,
+"local": "Budapeste",
+"resumo": "Péter Magyar e o Tisza conquistaram quase 70% das cadeiras em abril, encerrando 16 anos de Orbán, e prometem desmontar o sistema anterior.",
+"contexto": "O novo governo busca recuperar fundos da UE congelados e reaproximar o país da OTAN, enfrentando instituições moldadas pelo Fidesz.",
+"eventos": [
+{
+"data": "2026-04-12",
+"texto": "Orbán reconhece a derrota.",
+"lat": 47.5,
+"lng": 19.04,
+"local": "Budapeste"
+}
+],
+"atores": [
+"Magyar (Tisza)",
+"Fidesz",
+"UE"
+],
+"paises": [
+"Hungary"
+],
+"fontes": [
+{
+"n": "Chatham House",
+"u": "https://www.chathamhouse.org/2026/04/hungary-election-orban-has-been-defeated-will-orbanism-survive"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "golpes-africa",
+"titulo": "África Ocidental: golpes e tentativas de golpe",
+"pais": "Benin / Nigéria / região",
+"regiao": "África",
+"categoria": "Golpe de Estado",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 6.37,
+"lng": 2.43,
+"local": "Cotonou",
+"resumo": "Onze tomadas militares desde 2020; uma tentativa em Benin foi contida com apoio nigeriano e a Nigéria admitiu ter frustrado um complô em outubro de 2025.",
+"contexto": "Guiné-Bissau e Madagascar sofreram golpes no fim de 2025. Analistas falam em “epidemia de golpes” ligada à insegurança econômica e ao avanço jihadista.",
+"eventos": [
+{
+"data": "2026-02-04",
+"texto": "Nigéria admite complô militar contra Tinubu.",
+"lat": 9.06,
+"lng": 7.49,
+"local": "Abuja"
+},
+{
+"data": "2025-12-07",
+"texto": "Militares tomam a TV estatal em Benin e são derrotados.",
+"lat": 6.37,
+"lng": 2.43,
+"local": "Cotonou"
+}
+],
+"atores": [
+"Militares",
+"CEDEAO",
+"Nigéria"
+],
+"paises": [
+"Benin"
+],
+"fontes": [
+{
+"n": "AllAfrica",
+"u": "https://allafrica.com/stories/202602050015.html"
+},
+{
+"n": "ADF Magazine",
+"u": "https://adf-magazine.com/2026/01/coup-plotters-succeed-amid-indifference-local-support-analysts-say/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "magreb-repressao",
+"titulo": "Egito e Magreb: repressão a opositores e imprensa",
+"pais": "Egito / Tunísia / Argélia",
+"regiao": "África",
+"categoria": "Repressão",
+"severidade": 1,
+"tendencia": "escalando",
+"lat": 36.81,
+"lng": 10.18,
+"local": "Túnis",
+"resumo": "A Anistia denunciou em novembro aumento de mortes de presos na Tunísia; o Egito mandou fechar o site Mada Masr e a Argélia ameaça retomar execuções.",
+"contexto": "Rached Ghannouchi segue preso na Tunísia; o Egito realizou eleições parlamentares sem competição real.",
+"eventos": [
+{
+"data": "2026-11-12",
+"texto": "Anistia pede investigação de mortes em prisões tunisianas.",
+"lat": 36.81,
+"lng": 10.18,
+"local": "Túnis"
+},
+{
+"data": "2026-10-27",
+"texto": "Tribunal egípcio ordena fechamento do Mada Masr.",
+"lat": 30.04,
+"lng": 31.24,
+"local": "Cairo"
+}
+],
+"atores": [
+"Governo Saied",
+"Governo Sisi",
+"Governo argelino"
+],
+"paises": [
+"Tunisia",
+"Egypt",
+"Algeria"
+],
+"fontes": [
+{
+"n": "Anistia Internacional",
+"u": "https://www.amnesty.org/en/location/middle-east-and-north-africa/north-africa/"
+},
+{
+"n": "HRW – Tunísia",
+"u": "https://www.hrw.org/report/2026/09/02/we-are-living-on-borrowed-time/repression-of-civil-society-in-tunisia"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "eua-domestico",
+"titulo": "EUA: Guarda Nacional nas ruas e polarização",
+"pais": "Estados Unidos",
+"regiao": "Américas",
+"categoria": "Crise política",
+"severidade": 1,
+"tendencia": "escalando",
+"lat": 38.9,
+"lng": -77.04,
+"local": "Washington",
+"resumo": "A presença da Guarda Nacional em Washington foi estendida até 2029 e o uso de guardas à paisana perto de urnas nas eleições de novembro gerou polêmica.",
+"contexto": "O Pentágono criou forças de reação rápida em todos os estados; tribunais bloquearam envios a Portland e Los Angeles.",
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Controvérsia sobre guardas à paisana monitorando urnas."
+}
+],
+"atores": [
+"Governo Trump",
+"Governadores",
+"Tribunais federais"
+],
+"paises": [
+"United States of America"
+],
+"fontes": [
+{
+"n": "SBS News",
+"u": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008828008"
+},
+{
+"n": "Cato Institute",
+"u": "https://www.cato.org/blog/northcom-conplan-3900-prelude-insurrection-act-invocation"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "essequibo",
+"titulo": "Guiana x Venezuela: disputa do Essequibo",
+"pais": "Guiana / Venezuela",
+"regiao": "Américas",
+"categoria": "Tensão internacional",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 6.5,
+"lng": -59.5,
+"local": "Essequibo",
+"resumo": "A Corte Internacional de Justiça encerrou as audiências em maio sem data para sentença; tiroteios na fronteira feriram soldados guianenses.",
+"contexto": "O território equivale a dois terços da Guiana e fica junto ao bloco petrolífero Stabroek. A Guiana assinou acordo de segurança com os EUA em agosto.",
+"eventos": [
+{
+"data": "2026-05-30",
+"texto": "Soldado guianense ferido em tiroteio na fronteira.",
+"lat": 6.8,
+"lng": -61.1,
+"local": "Fronteira"
+}
+],
+"atores": [
+"Guiana",
+"Venezuela",
+"EUA",
+"CIJ"
+],
+"paises": [
+"Guyana"
+],
+"fontes": [
+{
+"n": "Washington Times / AP",
+"u": "https://m.washingtontimes.com/news/2026/may/30/guyanese-soldier-wounded-border-gunfight-armed-men-venezuela/"
+},
+{
+"n": "Rio Times",
+"u": "https://www.riotimesonline.com/guyana-geopolitics-explained-2026/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "nicaragua",
+"titulo": "Nicarágua: ditadura Ortega-Murillo",
+"pais": "Nicarágua",
+"regiao": "Américas",
+"categoria": "Repressão",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 12.11,
+"lng": -86.24,
+"local": "Manágua",
+"resumo": "A Assembleia aprovou em primeira leitura a extensão de mandatos para sete anos; especialistas veem possíveis crimes contra a humanidade.",
+"contexto": "Ortega e a copresidente Murillo controlam todos os poderes; opositores são expulsos e privados da nacionalidade, e mais de 200 religiosos foram exilados.",
+"eventos": [
+{
+"data": "2026-09-01",
+"texto": "Emenda estende mandatos para sete anos.",
+"lat": 12.11,
+"lng": -86.24,
+"local": "Manágua"
+}
+],
+"atores": [
+"Ortega",
+"Murillo",
+"Oposição no exílio",
+"Igreja Católica"
+],
+"paises": [
+"Nicaragua"
+],
+"fontes": [
+{
+"n": "GCR2P",
+"u": "https://globalr2p.org/countries/nicaragua"
+},
+{
+"n": "HRW – Nicarágua",
+"u": "https://www.hrw.org/world-report/2026/country-chapters/nicaragua"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "png-tribal",
+"titulo": "Papua-Nova Guiné: guerras tribais nas Terras Altas",
+"pais": "Papua-Nova Guiné",
+"regiao": "Ásia-Pacífico",
+"categoria": "Conflito armado",
+"severidade": 1,
+"tendencia": "estável",
+"lat": -5.45,
+"lng": 143.5,
+"local": "Enga",
+"resumo": "A violência tribal caiu em 2025, mas o confronto Yakuman x Yangukim deixou 31 mortos; armas ilegais e disputas por terra alimentam o ciclo.",
+"contexto": "Enga e Hela, ricas em ouro, são os principais focos; moradores acusam forças de segurança de suborno por senhores da guerra.",
+"eventos": [
+{
+"data": "2025-12-31",
+"texto": "UCDP registra um único conflito tribal ativo em 2025."
+}
+],
+"atores": [
+"Clãs das Terras Altas",
+"Polícia de PNG"
+],
+"paises": [
+"Papua New Guinea"
+],
+"fontes": [
+{
+"n": "UCDP – PNG",
+"u": "https://ucdp.uu.se/country/910"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "nova-caledonia",
+"titulo": "Nova Caledônia: autodeterminação sob tutela francesa",
+"pais": "Nova Caledônia (França)",
+"regiao": "Ásia-Pacífico",
+"categoria": "Crise política",
+"severidade": 1,
+"tendencia": "estável",
+"lat": -22.27,
+"lng": 166.44,
+"local": "Nouméa",
+"resumo": "Após os motins de 2024, o Fórum das Ilhas do Pacífico reafirmou apoio ao processo de autodeterminação e países pedem missão da ONU.",
+"contexto": "O território enfrenta incerteza política e crise socioeconômica; a FLNKS lidera o campo independentista.",
+"eventos": [
+{
+"data": "2026-09-04",
+"texto": "Fórum do Pacífico reafirma monitoramento do processo."
+}
+],
+"atores": [
+"França",
+"FLNKS",
+"Fórum das Ilhas do Pacífico"
+],
+"paises": [
+"New Caledonia"
+],
+"fontes": [
+{
+"n": "Te Ao Māori News",
+"u": "https://www.teaonews.co.nz/2026/09/04/pacific-leaders-urged-to-act-on-kanaky-and-west-papua/"
+},
+{
+"n": "PINA",
+"u": "https://pina.com.fj/?p=76124"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "chipre",
+"titulo": "Chipre: ilha dividida e missão da ONU",
+"pais": "Chipre",
+"regiao": "Europa",
+"categoria": "Conflito congelado",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 35.17,
+"lng": 33.36,
+"local": "Nicósia (zona-tampão)",
+"resumo": "A UNFICYP mantém a zona-tampão entre as comunidades grega e turca, sob cortes no orçamento das missões de paz da ONU.",
+"contexto": "As missões de paz enfrentam déficit de US$ 2 bilhões e reduções de cerca de 25% nas operações.",
+"eventos": [
+{
+"data": "2025-10-15",
+"texto": "Missões da ONU anunciam cortes por falta de recursos."
+}
+],
+"atores": [
+"Chipre",
+"Turquia",
+"Comunidade turco-cipriota",
+"ONU"
+],
+"paises": [
+"Cyprus",
+"N. Cyprus"
+],
+"fontes": [
+{
+"n": "ONU News",
+"u": "https://news.un.org/en/story/2025/10/1166122"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T10:30:00Z"
 }
 ]

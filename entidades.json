@@ -3041,5 +3041,485 @@
 "presencas": [],
 "eventos": [],
 "atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "unficyp",
+"sigla": "UNFICYP",
+"nome": "Força da ONU em Chipre",
+"tipo": "Missão de paz",
+"lat": 35.17,
+"lng": 33.36,
+"local": "Nicósia",
+"resumo": "Patrulha a zona-tampão desde 1964.",
+"papel": "Separar as comunidades e manter o cessar-fogo.",
+"crises": [
+"chipre"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ONU – Peacekeeping",
+"u": "https://peacekeeping.un.org/en/mission/unficyp"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "undof",
+"sigla": "UNDOF",
+"nome": "Força da ONU de Observação da Separação",
+"tipo": "Missão de paz",
+"lat": 33.1,
+"lng": 35.85,
+"local": "Colinas de Golã",
+"resumo": "Monitora a separação entre forças israelenses e sírias no Golã.",
+"papel": "Supervisão do acordo de 1974.",
+"crises": [
+"siria"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ONU – Peacekeeping",
+"u": "https://peacekeeping.un.org/en/mission/undof"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "untso",
+"sigla": "UNTSO",
+"nome": "Organismo da ONU de Supervisão da Trégua",
+"tipo": "Missão de paz",
+"lat": 31.77,
+"lng": 35.21,
+"local": "Jerusalém",
+"resumo": "Mais antiga missão da ONU, com observadores no Oriente Médio.",
+"papel": "Apoio a UNIFIL e UNDOF.",
+"crises": [
+"libano",
+"siria"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ONU – Peacekeeping",
+"u": "https://peacekeeping.un.org/en/mission/untso"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "unmogip",
+"sigla": "UNMOGIP",
+"nome": "Grupo de Observadores da ONU na Índia e no Paquistão",
+"tipo": "Missão de paz",
+"lat": 34.08,
+"lng": 74.8,
+"local": "Srinagar / Islamabad",
+"resumo": "Observa a Linha de Controle na Caxemira.",
+"papel": "Monitorar o cessar-fogo.",
+"crises": [
+"caxemira"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ONU – Peacekeeping",
+"u": "https://peacekeeping.un.org/en/mission/unmogip"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "unisfa",
+"sigla": "UNISFA",
+"nome": "Força de Segurança da ONU para Abyei",
+"tipo": "Missão de paz",
+"lat": 9.6,
+"lng": 28.44,
+"local": "Abyei",
+"resumo": "Mantém estabilidade “precária” na área disputada entre Sudão e Sudão do Sul.",
+"papel": "Proteção de civis e desmilitarização.",
+"crises": [
+"sudao-do-sul",
+"sudao"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ONU – Peacekeeping",
+"u": "https://peacekeeping.un.org/en/mission/unisfa"
+},
+{
+"n": "ONU News – abr/2026",
+"u": "https://news.un.org/en/story/2026/04/1167312"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "minusca",
+"sigla": "MINUSCA",
+"nome": "Missão da ONU na República Centro-Africana",
+"tipo": "Missão de paz",
+"lat": 4.36,
+"lng": 18.56,
+"local": "Bangui",
+"resumo": "Uma das duas maiores operações de paz; enfrenta falta de recursos na fase pós-eleitoral.",
+"papel": "Proteção de civis e apoio ao Estado.",
+"crises": [
+"rca"
+],
+"fontes": [
+{
+"n": "ONU – Peacekeeping",
+"u": "https://peacekeeping.un.org/en/mission/minusca"
+},
+{
+"n": "ONU News – abr/2026",
+"u": "https://news.un.org/en/story/2026/04/1167312"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "unmik",
+"sigla": "UNMIK",
+"nome": "Missão de Administração Interina da ONU no Kosovo",
+"tipo": "Missão de paz",
+"lat": 42.66,
+"lng": 21.16,
+"local": "Pristina",
+"resumo": "Missão política da ONU no Kosovo desde 1999.",
+"papel": "Monitoramento e direitos das comunidades.",
+"crises": [
+"kosovo"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ONU – Peacekeeping",
+"u": "https://peacekeeping.un.org/en/mission/unmik"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "eufor",
+"sigla": "EUFOR",
+"nome": "EUFOR Althea (UE na Bósnia)",
+"tipo": "Missão de paz",
+"lat": 43.86,
+"lng": 18.41,
+"local": "Sarajevo",
+"resumo": "Força europeia que garante o acordo de Dayton.",
+"papel": "Dissuasão e apoio às forças bósnias.",
+"crises": [
+"bosnia"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "EUFOR",
+"u": "https://www.euforbih.org/"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "arctic-sentry",
+"sigla": "ArcSentry",
+"nome": "Arctic Sentry (OTAN)",
+"tipo": "Aliança militar",
+"lat": 69.65,
+"lng": 18.96,
+"local": "Tromsø (aprox.)",
+"resumo": "Missão da OTAN lançada em fevereiro para reforçar a presença no Ártico.",
+"papel": "Vigilância e exercícios no Alto Norte.",
+"crises": [
+"artico",
+"groenlandia"
+],
+"fontes": [
+{
+"n": "Yahoo / Defense News",
+"u": "https://www.yahoo.com/news/articles/nato-study-scenarios-could-cause-165426403.html"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "frota-norte",
+"sigla": "Fr.Norte",
+"nome": "Frota do Norte da Rússia",
+"tipo": "Força estatal",
+"lat": 69.07,
+"lng": 33.42,
+"local": "Severomorsk, Kola",
+"resumo": "Abriga metade dos submarinos nucleares russos e projeta poder sobre Svalbard.",
+"papel": "Dissuasão nuclear e controle do Ártico.",
+"crises": [
+"artico"
+],
+"fontes": [
+{
+"n": "ARA",
+"u": "https://en.ara.cat/international/the-svalbard-islands-the-other-strategic-point-in-the-fight-for-control-of-the-arctic_1_5648656.amp.html"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "ndrangheta",
+"sigla": "’Ndrang.",
+"nome": "’Ndrangheta",
+"tipo": "Crime organizado",
+"lat": 38.11,
+"lng": 15.65,
+"local": "Calábria",
+"resumo": "Máfia calabresa dominante no tráfico de cocaína para a Europa, aliada ao PCC e ao Clã do Golfo.",
+"papel": "Narcotráfico, lavagem e obras públicas.",
+"crises": [
+"mafias-italia",
+"brasil-faccoes"
+],
+"prio": 1,
+"presencas": [
+{
+"lat": 52.52,
+"lng": 13.4,
+"local": "Alemanha",
+"texto": ""
+},
+{
+"lat": 4.71,
+"lng": -74.07,
+"local": "Bogotá",
+"texto": "chefe na América Latina preso em 2025"
+},
+{
+"lat": 51.92,
+"lng": 4.48,
+"local": "Roterdã",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "Interpol – I-CAN",
+"u": "https://www.interpol.int/Crimes/Organized-crime/Projects/INTERPOL-cooperation-against-Ndrangheta-I-CAN-Phase-2"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "camorra",
+"sigla": "Camorra",
+"nome": "Camorra",
+"tipo": "Crime organizado",
+"lat": 40.85,
+"lng": 14.27,
+"local": "Nápoles",
+"resumo": "Máfia napolitana que coopera com a Cosa Nostra e lava dinheiro pela Europa.",
+"papel": "Narcotráfico e lavagem.",
+"crises": [
+"mafias-italia"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "Brussels Times",
+"u": "https://www.brusselstimes.com/1993038/cocaine-cartels-european-money-laundering-network-dismantled"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "cosa-nostra",
+"sigla": "C.Nostra",
+"nome": "Cosa Nostra",
+"tipo": "Crime organizado",
+"lat": 38.12,
+"lng": 13.36,
+"local": "Palermo",
+"resumo": "Máfia siciliana em aliança crescente com a Camorra.",
+"papel": "Extorsão e contratos públicos.",
+"crises": [
+"mafias-italia"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "Yahoo / Telegraph – DIA",
+"u": "https://www.yahoo.com/news/italian-mafia-chinese-underground-banks-160944006.html"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "yakuza",
+"sigla": "Yakuza",
+"nome": "Yakuza (Yamaguchi-gumi, Sumiyoshi-kai)",
+"tipo": "Crime organizado",
+"lat": 34.69,
+"lng": 135.2,
+"local": "Kobe",
+"resumo": "Sindicatos japoneses em declínio, com 17.600 membros e associados.",
+"papel": "Extorsão, jogo e fraudes.",
+"crises": [
+"crime-asia-leste"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "Nippon.com",
+"u": "https://www.nippon.com/en/japan-data/h02765/as-japan%E2%80%99s-organized-crime-gangs-decline-fast-moving-tokuryu-groups-increase-presence.html"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "triades",
+"sigla": "Tríades",
+"nome": "Tríades chinesas (14K, Sun Yee On)",
+"tipo": "Crime organizado",
+"lat": 22.32,
+"lng": 114.17,
+"local": "Hong Kong",
+"resumo": "Redes transnacionais com sinais de aliança com a yakuza.",
+"papel": "Tráfico, jogo e lavagem.",
+"crises": [
+"crime-asia-leste",
+"golpes-sudeste"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "SCMP",
+"u": "https://www.scmp.com/week-asia/politics/article/3313746/concern-japan-police-investigation-uncovers-possible-yakuza-triad-alliance"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "scam-sind",
+"sigla": "Golpes",
+"nome": "Sindicatos de golpes online",
+"tipo": "Crime organizado",
+"lat": 16.7,
+"lng": 98.55,
+"local": "KK Park / Myawaddy",
+"resumo": "Redes, em grande parte chinesas, que mantêm trabalhadores traficados em complexos de fraude.",
+"papel": "Golpes online e tráfico humano.",
+"crises": [
+"golpes-sudeste",
+"mianmar"
+],
+"presencas": [
+{
+"lat": 11.56,
+"lng": 104.92,
+"local": "Phnom Penh",
+"texto": ""
+},
+{
+"lat": 20.27,
+"lng": 100.08,
+"local": "Zona Econômica do Triângulo Dourado (Laos)",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "TechPolicy",
+"u": "https://techpolicy.press/as-authorities-crack-down-on-scam-compounds-victims-are-getting-left-behind"
+}
+],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "pkk",
+"sigla": "PKK",
+"nome": "Partido dos Trabalhadores do Curdistão",
+"tipo": "Facção armada",
+"lat": 36.4,
+"lng": 44.9,
+"local": "Qandil",
+"resumo": "Guerrilha curda em processo de desarmamento e dissolução.",
+"papel": "Negocia a integração de combatentes e reformas legais.",
+"crises": [
+"turquia-pkk",
+"iraque"
+],
+"fontes": [
+{
+"n": "Al-Monitor",
+"u": "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "kadyrovtsy",
+"sigla": "Akhmat",
+"nome": "Forças de Kadyrov (Akhmat)",
+"tipo": "Força estatal",
+"lat": 43.32,
+"lng": 45.69,
+"local": "Grózni",
+"resumo": "Unidades leais ao clã Kadyrov, com papel policial na Ucrânia ocupada.",
+"papel": "Base de poder do regime checheno.",
+"crises": [
+"caucaso-norte",
+"ucrania-russia"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "OSW",
+"u": "https://www.osw.waw.pl/sites/default/files/OSW_Commentary_718.pdf"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T10:30:00Z"
 }
 ]

@@ -216,6 +216,14 @@ summary:hover{color:var(--ink)}
  #balloon{left:8px!important;right:8px;top:auto!important;bottom:8px;width:auto;max-height:50vh}
  #balloon::after{display:none}
 }
+.mk[data-s="1"] b,.mk[data-s="2"] b{animation:none}
+.mk.far{opacity:0;pointer-events:none}
+body.lo #grain{display:none}
+body.lo .glass,body.lo #balloon{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(8,12,20,.96)}
+body.lo .mk b{animation:none}body.lo #balloon.open{animation:none}
+.grp{padding:9px 14px 5px;font:700 11px/1 Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);position:sticky;top:0;background:rgba(8,12,20,.94);z-index:1;list-style:none}
+.sw.none{background:#3a4458!important}
+.tab{padding:0 4px;white-space:nowrap;font-size:12.5px}
 @media(prefers-reduced-motion:reduce){.mk b,.dot.on,#grain{animation:none}.bar{transition:none}}
 </style>
 </head>
@@ -238,6 +246,7 @@ summary:hover{color:var(--ink)}
     <button class="ibtn" id="barm" type="button" aria-pressed="true" title="Facções e forças armadas (F)">ARM</button>
     <button class="ibtn" id="breset" type="button" title="Voltar à visão geral (R)">⟲</button>
     <button class="ibtn" id="bbrief" type="button" hidden title="Briefing global por IA">IA</button>
+    <button class="ibtn" id="bq" type="button" aria-pressed="false" title="Modo leve para computadores simples (Q)">⚡</button>
     <button class="ibtn" id="bleg" type="button" aria-expanded="false" aria-controls="legpop" title="Legenda e atalhos">?</button>
   </div>
   <div class="hdet" id="hdet" hidden>
@@ -248,7 +257,7 @@ summary:hover{color:var(--ink)}
 <div id="legpop" class="glass" hidden>
   <div class="legend" id="legend"></div>
   <dl><dt><kbd>/</kbd></dt><dd>buscar</dd><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>crise anterior / próxima</dd><dt><kbd>Enter</kbd></dt><dd>abrir o 1º resultado da busca</dd>
-  <dt><kbd>T</kbd> <kbd>O</kbd> <kbd>F</kbd></dt><dd>tour · organizações · facções</dd><dt><kbd>R</kbd> <kbd>L</kbd></dt><dd>visão geral · recolher painel</dd><dt><kbd>Esc</kbd></dt><dd>fechar balão</dd></dl>
+  <dt><kbd>T</kbd> <kbd>O</kbd> <kbd>F</kbd></dt><dd>tour · organizações · facções</dd><dt><kbd>R</kbd> <kbd>L</kbd></dt><dd>visão geral · recolher painel</dd><dt><kbd>Q</kbd></dt><dd>modo leve</dd><dt>clique no país</dt><dd>ficha do Estado</dd><dt><kbd>Esc</kbd></dt><dd>fechar balão</dd></dl>
 </div>
 
 <aside id="side" class="glass ui" aria-label="Painel de crises e entidades">
@@ -256,6 +265,7 @@ summary:hover{color:var(--ink)}
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" id="tabC" aria-selected="true" aria-controls="paneC">Crises <span id="nC"></span></button>
       <button class="tab" role="tab" id="tabE" aria-selected="false" aria-controls="paneE">Atores <span id="nE"></span></button>
+      <button class="tab" role="tab" id="tabS" aria-selected="false" aria-controls="paneS">Estados <span id="nS"></span></button>
     </div>
     <button class="ibtn" id="bcol" type="button" aria-expanded="true" aria-controls="sbody" title="Recolher painel (L)">–</button>
   </div>
@@ -264,10 +274,12 @@ summary:hover{color:var(--ink)}
       <input id="q" class="search" type="search" placeholder="Buscar  ( / )" aria-label="Buscar país, ator ou organização">
       <div class="frow"><div class="chips" id="sevchips" role="group" aria-label="Filtrar por gravidade"></div></div>
       <select id="reg" aria-label="Filtrar por região"><option value="">Todas as regiões</option><option value="__BR">Brasil (estados)</option></select>
+      <select id="pcont" aria-label="Filtrar Estados" hidden><option value="">Todos os Estados e regiões</option><option value="__crise">Só com crise ativa</option></select>
       <select id="etipo" aria-label="Filtrar atores por tipo" hidden><option value="">Todos os tipos de ator</option></select>
     </div>
     <ol class="list" id="paneC" role="tabpanel" aria-labelledby="tabC"></ol>
     <ol class="list" id="paneE" role="tabpanel" aria-labelledby="tabE" hidden></ol>
+    <ol class="list" id="paneS" role="tabpanel" aria-labelledby="tabS" hidden></ol>
   </div>
 </aside>
 <button id="toggle" aria-controls="side" aria-expanded="false">Painel</button>
@@ -288,6 +300,9 @@ const SEV={4:{n:'Crítica',c:'#ff4d3d'},3:{n:'Alta',c:'#ff9a2e'},2:{n:'Moderada'
 const TYP={'Organização internacional':{c:'#6cb8ff',g:'org'},'Missão de paz':{c:'#7fe0c7',g:'org'},'Aliança militar':{c:'#a7b8ff',g:'org'},
  'Força estatal':{c:'#dcbb82',g:'arm'},'Facção armada':{c:'#e58ad6',g:'arm'},'Grupo jihadista':{c:'#b98cf0',g:'arm'},'Crime organizado':{c:'#e9c7a4',g:'arm'},'Movimento político':{c:'#9fd4a6',g:'arm'}};
 const typ=t=>TYP[t]||{c:'#c0c8d8',g:'arm'};
+const QSAVED=(()=>{try{return localStorage.getItem('gc-q')}catch(e){return null}})();
+let LO=QSAVED?QSAVED==='lo':((navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=4||(innerWidth<720&&devicePixelRatio>2));
+document.body.classList.toggle('lo',LO);
 const TEND={'escalando':'▲ Escalando','estável':'■ Estável','desescalando':'▼ Em desescalada'};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -302,10 +317,10 @@ const hexA=(h,a)=>`rgba(${parseInt(h.slice(1,3),16)},${parseInt(h.slice(3,5),16)
 const arr=a=>Array.isArray(a)?a:[];
 
 /* ================= estado ================= */
-const K={c:{store:new Map(),sig:new Map(),marks:new Map(),items:new Map()},e:{store:new Map(),sig:new Map(),marks:new Map(),items:new Map()}};
+const K={c:{store:new Map(),sig:new Map(),marks:new Map(),items:new Map()},e:{store:new Map(),sig:new Map(),marks:new Map(),items:new Map()},p:{store:new Map(),items:new Map()}};
 const evObjs=new Map(),arcObjs=new Map(),changes=new Map();
 let focus=null,hlIdx=-1,lastMeta=null,tab='c';
-const filt={q:'',reg:'',tipo:'',sev:new Set([1,2,3,4]),org:true,arm:true};
+const filt={q:'',reg:'',tipo:'',pc:'',sev:new Set([1,2,3,4]),org:true,arm:true};
 let zb=1;const zbucket=a=>a>2.3?1:a>1.35?2:3;
 
 function normC(r){
@@ -330,17 +345,18 @@ function normE(r){
 const blob=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>URL.createObjectURL(b));
 const globe=Globe({animateIn:false})($('#globe'))
   .backgroundColor('#03050a').showAtmosphere(true).atmosphereColor('#5aa8ff').atmosphereAltitude(0.16)
-  .htmlAltitude(d=>d.alt).htmlTransitionDuration(800).htmlElement(d=>d.el)
+  .htmlAltitude(d=>d.alt).htmlTransitionDuration(LO?0:800).htmlElement(d=>d.el)
   .htmlElementVisibilityModifier((e,v)=>e.classList.toggle('hid',!v))
-  .pointAltitude(p=>p.alt).pointRadius(p=>p.r).pointColor(p=>p.col).pointResolution(16).pointsTransitionDuration(900)
+  .pointAltitude(p=>p.alt).pointRadius(p=>p.r).pointColor(p=>p.col).pointResolution(LO?6:16).pointsTransitionDuration(LO?0:900)
   .pointLabel(p=>p.lab?`<div style="font:13px Archivo,sans-serif;max-width:270px;background:rgba(5,8,14,.94);padding:7px 10px;border-radius:8px;border:1px solid rgba(160,180,220,.2);color:#e9edf5">${p.lab}</div>`:'')
   .onPointClick(p=>{if(p.kind==='ev')openFocus('c',p.cid,p.idx);else if(p.kind==='pil')openFocus('c',p.cid);else if(p.kind==='pre')openFocus('e',p.eid)})
   .arcColor(a=>a.cols).arcStroke(a=>a.w).arcAltitudeAutoScale(a=>a.auto)
-  .arcDashLength(a=>a.dl).arcDashGap(a=>a.dg).arcDashInitialGap(()=>Math.random()).arcDashAnimateTime(a=>a.t).arcsTransitionDuration(600)
+  .arcDashLength(a=>a.dl).arcDashGap(a=>a.dg).arcDashInitialGap(()=>Math.random()).arcDashAnimateTime(a=>LO?0:a.t).arcsTransitionDuration(LO?0:600)
   .arcLabel(a=>`<div style="font:13px Archivo,sans-serif;background:rgba(5,8,14,.94);padding:6px 9px;border-radius:8px;color:#e9edf5">${esc(a.r)}</div>`)
   .ringColor(r=>t=>hexA(r.c,(1-t)*.75)).ringMaxRadius(r=>r.max).ringPropagationSpeed(1.4).ringRepeatPeriod(r=>r.per).ringAltitude(0.003)
   .polygonAltitude(0.0035).polygonSideColor(()=>'rgba(0,0,0,0)').polygonStrokeColor(()=>'rgba(220,230,255,.16)').polygonCapColor(()=>'rgba(0,0,0,0)')
   .onGlobeClick(()=>closeFocus());
+try{globe.renderer().setPixelRatio(Math.min(devicePixelRatio||1,LO?1:2))}catch(e){}
 const ctrl=globe.controls();ctrl.autoRotate=true;ctrl.autoRotateSpeed=0.22;
 const stopAuto=()=>{ctrl.autoRotate=false};ctrl.addEventListener('start',()=>{stopAuto();stopTour()});
 const size=()=>globe.width(innerWidth).height(innerHeight);addEventListener('resize',size);size();
@@ -359,30 +375,30 @@ function placeSun(){
 }
 let started=false;
 function start(){if(started)return;started=true;document.body.classList.add('go');
-  globe.pointOfView({lat:22,lng:30,altitude:2.35},4200);setTimeout(()=>{if(!focus)ctrl.autoRotate=true},4300)}
+  globe.pointOfView({lat:22,lng:30,altitude:2.35},4200);setTimeout(()=>{if(!focus&&!LO)ctrl.autoRotate=true},4300);setTimeout(fpsProbe,6000)}
 setTimeout(start,9000);
 (async()=>{
   try{
-    const [day,bump,water,night,sky]=await Promise.all(['img/earth-blue-marble.jpg','img/earth-topology.png','img/earth-water.png','img/earth-night.jpg','img/night-sky.jpg'].map(blob));
-    globe.globeImageUrl(day).bumpImageUrl(bump).backgroundImageUrl(sky);
+    const T=LO?['img/lite/earth-blue-marble.jpg',null,null,'img/lite/earth-night.jpg','img/lite/night-sky.jpg']:['img/earth-blue-marble.jpg','img/earth-topology.png','img/earth-water.png','img/earth-night.jpg','img/night-sky.jpg'];
+    const [day,bump,water,night,sky]=await Promise.all(T.map(u=>u?blob(u):null));
+    globe.globeImageUrl(day).backgroundImageUrl(sky);if(bump)globe.bumpImageUrl(bump);
     const lights=globe.lights();
     lights.forEach(l=>{if(l.isDirectionalLight){dirLight=l;l.intensity=3.1}else if(l.isAmbientLight){l.intensity=0.11*Math.PI}});
     globe.lights(lights);placeSun();setInterval(placeSun,60000);
     const mat=globe.globeMaterial();
     await new Promise(r=>{const t=setInterval(()=>{if(mat.map&&mat.map.image){clearInterval(t);r()}},100)});
     const Tex=mat.map.constructor,img=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});
-    const [ni,wi]=await Promise.all([img(night),img(water)]);
-    const nt=new Tex(ni);nt.colorSpace=mat.map.colorSpace;nt.anisotropy=8;nt.needsUpdate=true;
-    const wt=new Tex(wi);wt.needsUpdate=true;mat.map.anisotropy=8;
+    const [ni,wi]=await Promise.all([img(night),water?img(water):null]);
+    const nt=new Tex(ni);nt.colorSpace=mat.map.colorSpace;nt.anisotropy=LO?2:8;nt.needsUpdate=true;mat.map.anisotropy=LO?2:8;
     mat.emissiveMap=nt;mat.emissive.set('#ffcf8f');mat.emissiveIntensity=1.7;
-    mat.specularMap=wt;mat.specular.set('#7a8ea6');mat.shininess=28;mat.bumpScale=5;
+    if(wi){const wt=new Tex(wi);wt.needsUpdate=true;mat.specularMap=wt;mat.specular.set('#7a8ea6');mat.shininess=28;mat.bumpScale=5}else{mat.specular.set('#2a3442');mat.shininess=12}
     mat.onBeforeCompile=sh=>{sh.fragmentShader=sh.fragmentShader.replace('#include <lights_fragment_end>',
       '#include <lights_fragment_end>\n#if NUM_DIR_LIGHTS > 0\n float sd=dot(normal,directionalLights[0].direction);\n totalEmissiveRadiance*=smoothstep(0.06,-0.2,sd);\n#endif')};
     mat.needsUpdate=true;
     start();
     /* nuvens: esfera translúcida que gira devagar, iluminada pelo mesmo sol */
     let gm=null;globe.scene().traverse(o=>{if(o.material===mat)gm=o});
-    if(gm){
+    if(gm&&!LO){
       const ci=await img(await blob('img/clouds.jpg'));const ct=new Tex(ci);ct.needsUpdate=true;
       const geo=new gm.geometry.constructor(globe.getGlobeRadius()*1.007,96,96);
       const cm=new mat.constructor({color:0xffffff,alphaMap:ct,transparent:true,opacity:.82,depthWrite:false,shininess:4});
@@ -392,12 +408,30 @@ setTimeout(start,9000);
   }catch(e){console.log('texturas indisponíveis',e);start()}
 })();
 let countries=[],tintSig='';
-fetch('countries-110m.json').then(r=>r.json()).then(t=>{countries=topojson.feature(t,t.objects.countries).features.filter(f=>f.properties.name!=='Antarctica');globe.polygonsData(countries);tint(true)}).catch(()=>{});
+fetch('countries-110m.json').then(r=>r.json()).then(t=>{countries=topojson.feature(t,t.objects.countries).features;globe.polygonsData(countries);tint(true)}).catch(()=>{});
+globe.polygonLabel(f=>{const n=f.properties.name,p=K.p.store.get(n),cs=crisesOfP(n),r=cs.reduce((m,c)=>Math.max(m,c.severidade),0);
+  return `<div style="font:13px Archivo,sans-serif;background:rgba(5,8,14,.94);padding:6px 9px;border-radius:8px;border:1px solid rgba(160,180,220,.2);color:#e9edf5"><b>${esc(p?p.label:n)}</b><br>${r?`${SEV[r].n} · ${cs.length} crise${cs.length>1?'s':''}`:'Sem crise ativa no monitoramento'}<br><small style="opacity:.7">clique para abrir a ficha</small></div>`})
+  .onPolygonClick(f=>{if(K.p.store.has(f.properties.name))openFocus('p',f.properties.name)});
+/* ================= Estados ================= */
+const DN=(()=>{try{return new Intl.DisplayNames(['pt-BR'],{type:'region'})}catch(e){return null}})();
+const PTFIX={CD:'RD Congo',CG:'Congo-Brazzaville',MM:'Mianmar',BF:'Burkina Faso',CZ:'Tchéquia',PS:'Palestina',TL:'Timor-Leste',CI:'Costa do Marfim'};
+const pname=p=>{if(p.pt)return p.pt;if(PTFIX[p.a2])return PTFIX[p.a2];if(p.a2&&DN){try{const n=DN.of(p.a2);if(n&&n!==p.a2)return n}catch(e){}}return p.n};
+const CONT=['América do Sul','América do Norte','Europa','Oriente Médio','África','Ásia','Oceania','Antártida','Ártico'];
+let cIdx=new Map(),idxDirty=true;
+function rebuildIdx(){cIdx=new Map();const ps=[...K.p.store.values()].map(p=>{const nm=p.label.replace(/\s*\(.*\)/,'').trim();
+    return{p,nm,re:new RegExp('(^|[^\\p{L}-])'+nm.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^\\p{L}-])','u')}});
+  for(const c of K.c.store.values()){const txt=c.pais+' | '+c.local;let hit=ps.filter(x=>c.paises.includes(x.p.n)||x.re.test(txt));
+    hit=hit.filter(x=>c.paises.includes(x.p.n)||!hit.some(y=>y!==x&&y.nm.length>x.nm.length&&y.nm.includes(x.nm)));
+    for(const x of hit){const l=cIdx.get(x.p.n)||[];l.push(c.id);cIdx.set(x.p.n,l)}}
+  idxDirty=false}
+const crisesOfP=n=>(cIdx.get(n)||[]).map(id=>K.c.store.get(id)).filter(Boolean);
+const riskOf=n=>crisesOfP(n).reduce((m,c)=>Math.max(m,c.severidade),0);
+fetch('paises.json').then(r=>r.json()).then(l=>{for(const p of arr(l)){if(!p||!p.n||!Number.isFinite(+p.lat))continue;p.label=pname(p);p.id=p.n;K.p.store.set(p.n,p)}idxDirty=true;flush()}).catch(()=>{});
 function tint(force){
-  const m={};for(const c of K.c.store.values())if(visC(c))for(const p of c.paises)m[p]=Math.max(m[p]||0,c.severidade);
-  const s=JSON.stringify(m);if(!force&&s===tintSig)return;tintSig=s;
-  globe.polygonCapColor(f=>{const v=m[f.properties.name];return v?hexA(SEV[v].c,.17):'rgba(0,0,0,0)'})
-       .polygonStrokeColor(f=>m[f.properties.name]?hexA(SEV[m[f.properties.name]].c,.75):'rgba(220,230,255,.15)');
+  const m={};for(const [n,ids] of cIdx){let v=0;for(const id of ids){const c=K.c.store.get(id);if(c&&visC(c))v=Math.max(v,c.severidade)}if(v)m[n]=v}
+  const fp=focus&&focus.k==='p'?focus.id:'';const s=JSON.stringify(m)+fp;if(!force&&s===tintSig)return;tintSig=s;
+  globe.polygonCapColor(f=>{const n=f.properties.name,v=m[n];if(n===fp)return'rgba(255,255,255,.14)';return v?hexA(SEV[v].c,.17):'rgba(0,0,0,0)'})
+       .polygonStrokeColor(f=>{const n=f.properties.name;if(n===fp)return'rgba(255,255,255,.95)';return m[n]?hexA(SEV[m[n]].c,.75):'rgba(220,230,255,.15)'});
 }
 
 /* ================= visibilidade e camadas ================= */
@@ -410,6 +444,7 @@ const entsOf=cid=>[...K.e.store.values()].filter(e=>e.crises.includes(cid));
 function related(){ // ids em destaque quando algo está aberto
   if(!focus)return null;const s={c:new Set(),e:new Set()};
   if(focus.k==='c'){s.c.add(focus.id);entsOf(focus.id).forEach(e=>s.e.add(e.id))}
+  else if(focus.k==='p'){crisesOfP(focus.id).forEach(c=>{s.c.add(c.id);entsOf(c.id).forEach(e=>s.e.add(e.id))})}
   else{s.e.add(focus.id);(K.e.store.get(focus.id)?.crises||[]).forEach(id=>s.c.add(id))}
   return s;
 }
@@ -421,7 +456,7 @@ function paint(){
   const R=related();
   for(const [id,m] of K.c.marks){const c=K.c.store.get(id);const el=m.el;
     el.dataset.s=c.severidade;el.style.setProperty('--c',SEV[c.severidade].c);el.querySelector('.tip').textContent=c.titulo;
-    el.setAttribute('aria-label',`${c.titulo} — gravidade ${SEV[c.severidade].n}`);el.classList.toggle('off',!visC(c));el.classList.toggle('dim',!!R&&!R.c.has(id))}
+    el.setAttribute('aria-label',`${c.titulo} — gravidade ${SEV[c.severidade].n}`);el.classList.toggle('off',!visC(c));el.classList.toggle('dim',!!R&&!R.c.has(id));el.classList.toggle('far',LO&&zb===1&&c.severidade<=2&&!(R&&R.c.has(id))&&!filt.q&&!filt.reg)}
   for(const [id,m] of K.e.marks){const e=K.e.store.get(id);const el=m.el,t=typ(e.tipo);
     el.dataset.g=t.g;el.style.setProperty('--t',t.c);el.querySelector('.sg').textContent=e.sigla;el.querySelector('.tip').textContent=`${e.nome} · ${e.tipo}`;
     el.setAttribute('aria-label',`${e.nome} (${e.tipo})`);
@@ -435,6 +470,7 @@ function buildSub(c){
 }
 let pending={html:false,sub:false};
 function flush(){
+  wake();if(idxDirty&&K.p.store.size)rebuildIdx();
   const R=related();
   if(pending.html)globe.htmlElementsData([...K.c.marks.values(),...K.e.marks.values()].map(m=>m.datum));
   const visCs=[...K.c.store.values()].filter(visC);
@@ -453,7 +489,7 @@ function flush(){
   }
   globe.pointsData([...pillars,...evs,...pres]);
   globe.arcsData([...visCs.flatMap(c=>!R||R.c.has(c.id)?(arcObjs.get(c.id)||[]):[]),...links]);
-  globe.ringsData(visCs.filter(c=>c.severidade>=4||(focus&&focus.k==='c'&&focus.id===c.id)).map(c=>({lat:c.lat,lng:c.lng,c:SEV[c.severidade].c,max:focus&&focus.id===c.id?5:3,per:focus&&focus.id===c.id?900:1800})));
+  globe.ringsData(visCs.filter(c=>(!LO&&c.severidade>=4)||(focus&&focus.k==='c'&&focus.id===c.id)).map(c=>({lat:c.lat,lng:c.lng,c:SEV[c.severidade].c,max:focus&&focus.id===c.id?5:3,per:focus&&focus.id===c.id?900:1800})));
   pending={html:false,sub:false};paint();tint();renderIndex();renderLists();
 }
 
@@ -472,7 +508,7 @@ function diff(o,n){
 function upsert(k,raw,announce){
   const S=K[k],v=k==='c'?normC(raw):normE(raw);if(!v)return null;
   const s=JSON.stringify(v),old=S.store.get(v.id);if(old&&S.sig.get(v.id)===s)return v.id;
-  S.store.set(v.id,v);S.sig.set(v.id,s);
+  S.store.set(v.id,v);S.sig.set(v.id,s);if(k==='c')idxDirty=true;
   let m=S.marks.get(v.id);
   if(!m){const el=k==='c'?mkCrisis(v):mkEnt(v);m={el,datum:{lat:v.lat,lng:v.lng,alt:k==='c'?0.016:0.02,el}};S.marks.set(v.id,m);pending.html=true;
     if(announce)log(k==='c'?`Nova crise no mapa: ${v.titulo}`:`Nova entidade: ${v.nome}`,k,v.id)}
@@ -490,7 +526,7 @@ function upsert(k,raw,announce){
 }
 function remove(k,id,announce){
   const S=K[k],v=S.store.get(id);if(!v)return;
-  S.store.delete(id);S.sig.delete(id);S.marks.delete(id);const li=S.items.get(id);if(li){li.remove();S.items.delete(id)}
+  S.store.delete(id);S.sig.delete(id);S.marks.delete(id);if(k==='c')idxDirty=true;const li=S.items.get(id);if(li){li.remove();S.items.delete(id)}
   evObjs.delete(id);arcObjs.delete(id);pending.html=pending.sub=true;
   if(announce)log(`Retirado do mapa: ${v.titulo||v.nome}`);if(focus&&focus.k===k&&focus.id===id)closeFocus();
 }
@@ -500,7 +536,8 @@ function reconcile(k,list,announce){
 }
 
 /* ================= painel ================= */
-let ordC='',ordE='';
+let ordC='',ordE='',ordS='';const grpEl=new Map();
+const visP=(p,r)=>{if(filt.pc==='__crise'&&!r)return false;if(filt.pc&&filt.pc!=='__crise'&&p.cont!==filt.pc)return false;return qhit(p.label+' '+p.n+' '+p.cont)};
 function renderLists(){
   const ulC=$('#paneC'),ulE=$('#paneE');
   const cs=[...K.c.store.values()].sort((a,b)=>b.severidade-a.severidade||String(b.atualizado).localeCompare(String(a.atualizado)));
@@ -521,6 +558,18 @@ function renderLists(){
     const tm=b.querySelector('time');tm.textContent=rel(cur.atualizado);tm.dataset.t=cur.atualizado;
     b.classList.toggle('sel',!!focus&&focus.k==='e'&&focus.id===e.id);li.hidden=!visE(cur);if(!li.hidden)nE++}
   const oe=es.map(e=>e.id).join();if(oe!==ordE){ordE=oe;for(const e of es)ulE.appendChild(K.e.items.get(e.id))}
+  const ulS=$('#paneS');let nS=0;
+  if(K.p.store.size){const ps=[...K.p.store.values()].map(p=>({p,r:riskOf(p.n),k:(cIdx.get(p.n)||[]).length})).sort((a,b)=>CONT.indexOf(a.p.cont)-CONT.indexOf(b.p.cont)||b.r-a.r||a.p.label.localeCompare(b.p.label,'pt'));
+    const grpN={};
+    for(const {p,r,k} of ps){let li=K.p.items.get(p.n);
+      if(!li){li=document.createElement('li');li.innerHTML='<button class="item" type="button"><span class="sw"></span><span><h3></h3><p></p></span><time></time></button>';
+        li.firstChild.addEventListener('click',()=>{openFocus('p',p.n);if(innerWidth<=720)toggleSide(false)});K.p.items.set(p.n,li)}
+      const b=li.firstChild,sw=b.querySelector('.sw');sw.style.background=r?SEV[r].c:'';sw.classList.toggle('none',!r);b.querySelector('h3').textContent=p.label;
+      b.querySelector('p').textContent=r?`${k} crise${k>1?'s':''} · risco ${SEV[r].n.toLowerCase()}`:'sem crise ativa no monitoramento';b.querySelector('time').textContent=r?'':'';
+      b.classList.toggle('sel',!!focus&&focus.k==='p'&&focus.id===p.n);li.hidden=!visP(p,r);if(!li.hidden){nS++;grpN[p.cont]=(grpN[p.cont]||0)+1}}
+    const os=ps.map(x=>x.p.n).join();if(os!==ordS){ordS=os;let g='';for(const {p} of ps){if(p.cont!==g){g=p.cont;let h=grpEl.get(g);if(!h){h=document.createElement('li');h.className='grp';grpEl.set(g,h)}ulS.appendChild(h)}ulS.appendChild(K.p.items.get(p.n))}}
+    for(const [g,h] of grpEl){const n=grpN[g]||0;h.textContent=`${g} · ${n}`;h.hidden=!n}}
+  $('#nS').textContent=nS;
   $('#nC').textContent=nC;$('#nE').textContent=nE;
   for(const [ul,n] of [[ulC,nC],[ulE,nE]]){let em=ul.querySelector('.empty');if(!n&&!em){em=document.createElement('li');em.className='empty';em.textContent='Nada com esses filtros.';ul.appendChild(em)}else if(n&&em)em.remove();else if(em)ul.appendChild(em)}
   const regs=[...new Set(cs.map(c=>c.regiao))].sort(),sel=$('#reg'),have=[...sel.options].map(o=>o.value);
@@ -543,11 +592,13 @@ $('#sevchips').addEventListener('click',e=>{const b=e.target.closest('.chip');if
   if(filt.sev.has(s)&&filt.sev.size>1){filt.sev.delete(s);b.setAttribute('aria-pressed','false')}else{filt.sev.add(s);b.setAttribute('aria-pressed','true')}flush()});
 $('#reg').addEventListener('change',e=>{filt.reg=e.target.value;flush()});
 $('#etipo').addEventListener('change',e=>{filt.tipo=e.target.value;flush()});
+$('#pcont').insertAdjacentHTML('beforeend',CONT.map(c=>`<option value="${c}">${c}</option>`).join(''));
+$('#pcont').addEventListener('change',e=>{filt.pc=e.target.value;flush()});
 globe.onZoom(p=>{const b=zbucket(p.altitude);if(b!==zb){zb=b;paint()}});
 let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{filt.q=e.target.value.trim().toLowerCase();flush()},180)});
 for(const [id,key] of [['#borg','org'],['#barm','arm']])$(id).addEventListener('click',e=>{filt[key]=!filt[key];e.currentTarget.setAttribute('aria-pressed',filt[key]);flush()});
-function setTab(t){tab=t;$('#tabC').setAttribute('aria-selected',t==='c');$('#tabE').setAttribute('aria-selected',t==='e');$('#paneC').hidden=t!=='c';$('#paneE').hidden=t!=='e';$('#sevchips').hidden=t!=='c';$('#etipo').hidden=t!=='e'}
-$('#tabC').addEventListener('click',()=>setTab('c'));$('#tabE').addEventListener('click',()=>setTab('e'));
+function setTab(t){tab=t;for(const [x,id] of [['c','C'],['e','E'],['s','S']]){$('#tab'+id).setAttribute('aria-selected',t===x);$('#pane'+id).hidden=t!==x}$('#sevchips').hidden=t!=='c';$('#etipo').hidden=t!=='e';$('#pcont').hidden=t!=='s';$('#reg').hidden=t==='s'}
+$('#tabC').addEventListener('click',()=>setTab('c'));$('#tabE').addEventListener('click',()=>setTab('e'));$('#tabS').addEventListener('click',()=>setTab('s'));
 function toggleSide(v){const s=$('#side'),on=v??!s.classList.contains('show');s.classList.toggle('show',on);$('#toggle').setAttribute('aria-expanded',on)}
 $('#toggle').addEventListener('click',()=>toggleSide());
 
@@ -563,23 +614,34 @@ $('.tabs').addEventListener('click',()=>{if($('#side').classList.contains('min')
 function resetView(){closeFocus();stopTour();globe.pointOfView({lat:22,lng:30,altitude:2.35},1600)}
 $('#breset').addEventListener('click',resetView);
 globe.onGlobeRightClick(()=>resetView());
-function visibleList(){return tab==='c'?[...K.c.store.values()].filter(visC).sort((a,b)=>b.severidade-a.severidade||String(b.atualizado).localeCompare(String(a.atualizado))).map(v=>['c',v.id])
+function visibleList(){if(tab==='s')return [...K.p.store.values()].map(p=>({p,r:riskOf(p.n)})).filter(x=>visP(x.p,x.r)).sort((a,b)=>CONT.indexOf(a.p.cont)-CONT.indexOf(b.p.cont)||b.r-a.r||a.p.label.localeCompare(b.p.label,'pt')).map(x=>['p',x.p.n]);
+  return tab==='c'?[...K.c.store.values()].filter(visC).sort((a,b)=>b.severidade-a.severidade||String(b.atualizado).localeCompare(String(a.atualizado))).map(v=>['c',v.id])
   :[...K.e.store.values()].filter(visE).sort((a,b)=>typ(b.tipo).g.localeCompare(typ(a.tipo).g)||a.tipo.localeCompare(b.tipo)||a.nome.localeCompare(b.nome)).map(v=>['e',v.id])}
 function step(d){const L=visibleList();if(!L.length)return;let i=focus?L.findIndex(([k,id])=>k===focus.k&&id===focus.id):-1;i=(i+d+L.length)%L.length;openFocus(L[i][0],L[i][1]);
   const li=K[L[i][0]].items.get(L[i][1]);if(li&&!$('#side').classList.contains('min'))li.scrollIntoView({block:'nearest'})}
 addEventListener('keydown',e=>{
   const typing=/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||'');
-  if(typing){if(e.key==='Enter'&&document.activeElement.id==='q'){clearTimeout(qt);filt.q=document.activeElement.value.trim().toLowerCase();flush();let L=visibleList();if(!L.length){setTab(tab==='c'?'e':'c');L=visibleList()}if(L.length){openFocus(L[0][0],L[0][1]);document.activeElement.blur()}}return}
+  if(typing){if(e.key==='Enter'&&document.activeElement.id==='q'){clearTimeout(qt);filt.q=document.activeElement.value.trim().toLowerCase();flush();let L=visibleList();for(let i=0;i<2&&!L.length;i++){setTab(tab==='c'?'e':tab==='e'?'s':'c');L=visibleList()}if(L.length){openFocus(L[0][0],L[0][1]);document.activeElement.blur()}}return}
   if(e.metaKey||e.ctrlKey||e.altKey)return;
   const k=e.key.toLowerCase();
   if(e.key==='/'){e.preventDefault();collapse(false);$('#q').focus()}
   else if(e.key==='ArrowRight'){e.preventDefault();step(1)}else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
   else if(k==='t')$('#btour').click();else if(k==='o')$('#borg').click();else if(k==='f')$('#barm').click();
-  else if(k==='r')resetView();else if(k==='l')collapse();
+  else if(k==='r')resetView();else if(k==='l')collapse();else if(k==='q')$('#bq').click();
 });
-let idleT=null;const idle=()=>{clearTimeout(idleT);idleT=setTimeout(()=>{if(!focus&&!tourT)ctrl.autoRotate=true},30000)};
+let idleT=null;const idle=()=>{clearTimeout(idleT);idleT=setTimeout(()=>{if(!focus&&!tourT&&!LO)ctrl.autoRotate=true},30000)};
+let lastAct=performance.now(),paused=false;
+function wake(){lastAct=performance.now();if(paused&&!document.hidden){paused=false;globe.resumeAnimation()}}
+for(const ev of ['pointerdown','pointermove','wheel','keydown','touchstart'])addEventListener(ev,wake,{passive:true});
+setInterval(()=>{if(!paused&&!document.hidden&&!ctrl.autoRotate&&!tourT&&performance.now()-lastAct>(LO?4000:15000)){paused=true;globe.pauseAnimation()}},1000);
+function goLite(auto){if(LO)return;LO=true;document.body.classList.add('lo');try{globe.renderer().setPixelRatio(1)}catch(e){}
+  globe.pointResolution(6).htmlTransitionDuration(0).pointsTransitionDuration(0).arcsTransitionDuration(0);if(clouds)clouds.visible=false;ctrl.autoRotate=false;
+  $('#bq').setAttribute('aria-pressed','true');flush();if(auto)log('Modo leve ativado automaticamente para manter a navegação fluida')}
+function fpsProbe(){if(LO||QSAVED||document.hidden)return;let n=0;const t0=performance.now();(function f(){n++;const dt=performance.now()-t0;if(dt<4000)requestAnimationFrame(f);else if(n/(dt/1000)<28)goLite(true)})()}
+$('#bq').setAttribute('aria-pressed',LO);
+$('#bq').addEventListener('click',()=>{try{localStorage.setItem('gc-q',LO?'hi':'lo')}catch(e){}if(LO)location.reload();else goLite(false)});
 ctrl.addEventListener('end',idle);
-document.addEventListener('visibilitychange',()=>{if(document.hidden)globe.pauseAnimation();else globe.resumeAnimation()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){globe.pauseAnimation();paused=true}else wake()});
 
 /* ================= novidades ================= */
 function log(t,k,id){
@@ -610,6 +672,20 @@ function renderBalloon(){
      ${c.atores.length?`<details><summary>Atores (${c.atores.length})</summary><p>${c.atores.map(esc).join(' · ')}</p></details>`:''}
      ${aiBox('c'+c.id)}${srcList(c.fontes)}</div>`;
     bal.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{const e=c.eventos[+b.dataset.go];hlIdx=+b.dataset.go;globe.pointOfView({lat:e.lat,lng:e.lng,altitude:1.05},1100);renderBalloon()}));
+  }else if(k==='p'){const p=K.p.store.get(focus.id);if(!p)return;const cs=crisesOfP(p.n).sort((a,b)=>b.severidade-a.severidade);const r=cs.reduce((m,c)=>Math.max(m,c.severidade),0);
+    bal.style.setProperty('--c',r?SEV[r].c:'#8a95ad');const em=new Map();cs.forEach(c=>entsOf(c.id).forEach(e=>em.set(e.id,e)));const ents=[...em.values()];
+    const org=ents.filter(e=>typ(e.tipo).g==='org'),arm=ents.filter(e=>typ(e.tipo).g!=='org');
+    const evs=cs.flatMap(c=>c.eventos.map(e=>({...e,c}))).sort((a,b)=>String(b.data).localeCompare(String(a.data)));const up=cs.reduce((m,c)=>c.atualizado>m?c.atualizado:m,'');
+    const chip=e=>`<button class="ent" type="button" data-ent="${esc(e.id)}" style="--t:${typ(e.tipo).c}" title="${esc(e.nome)} · ${esc(e.tipo)}"><i></i>${esc(e.sigla)}</button>`;
+    bal.innerHTML=`<div class="bh"><h2 id="bt">${esc(p.label)}</h2><div class="where">${esc(p.cont)} · ficha do Estado</div><button class="mn" type="button" aria-label="Minimizar">–</button><button class="x" type="button" aria-label="Fechar">×</button>
+     <div class="tags"><span class="tag sev">${r?'Risco '+SEV[r].n.toLowerCase():'Sem crise ativa'}</span><span class="tag">${cs.length} crise${cs.length===1?'':'s'}</span><span class="tag">${arm.length} grupo${arm.length===1?'':'s'} armado${arm.length===1?'':'s'}</span><span class="tag">${org.length} org./missão</span></div></div>
+     <div class="bb">${up?`<div class="stamp">Última atualização ligada a este Estado · <span data-t="${esc(up)}">${esc(rel(up))}</span></div>`:''}
+     ${cs.length?`<h4>Crises monitoradas</h4><div class="ents">${cs.map(c=>`<button class="ent" type="button" data-cri="${esc(c.id)}" style="--t:${SEV[c.severidade].c}"><i style="border-radius:50%"></i>${esc(c.titulo)}</button>`).join('')}</div>`
+       :`<p class="lead">Nenhuma crise deste Estado está no monitoramento atual.</p><p>O globo só marca situações verificadas com fontes; a ausência aqui não garante estabilidade.</p>`}
+     ${arm.length?`<h4>Facções, forças e grupos</h4><div class="ents">${arm.map(chip).join('')}</div>`:''}
+     ${org.length?`<h4>Organizações e missões</h4><div class="ents">${org.map(chip).join('')}</div>`:''}
+     ${evs.length?`<h4>Linha do tempo</h4><ol class="tl">${evs.slice(0,tlAll?99:5).map(e=>`<li><time>${esc(fmtD(e.data))}</time><span>${esc(e.texto)} <button class="lnk" type="button" data-cri="${esc(e.c.id)}">${esc(e.c.titulo)}</button></span></li>`).join('')}</ol>${evs.length>5?`<button class="lnk" type="button" data-all="1">${tlAll?'mostrar menos':`mostrar todos (${evs.length})`}</button>`:''}`:''}
+     </div>`;
   }else{const e=K.e.store.get(focus.id);if(!e)return;const t=typ(e.tipo);bal.style.setProperty('--c',t.c);
     const cs=e.crises.map(id=>K.c.store.get(id)).filter(Boolean).sort((a,b)=>b.severidade-a.severidade);
     const evs=[...e.eventos].sort((a,b)=>String(b.data).localeCompare(String(a.data)));
@@ -634,7 +710,7 @@ function openFocus(k,id,idx=-1){
   const v=K[k].store.get(id);if(!v)return;const same=focus&&focus.k===k&&focus.id===id;focus={k,id};hlIdx=idx;stopAuto();if(!same)tlAll=false;bal.classList.remove('mini');
   bal.classList.remove('fresh','open');void bal.offsetWidth;renderBalloon();bal.classList.add('open');
   const e=k==='c'&&idx>=0?v.eventos[idx]:null;
-  globe.pointOfView({lat:e&&e.lat!==null?e.lat:v.lat,lng:e&&e.lng!==null?e.lng:v.lng,altitude:idx>=0?1.05:(k==='e'?1.9:1.5)},1400);
+  globe.pointOfView({lat:e&&e.lat!==null?e.lat:v.lat,lng:e&&e.lng!==null?e.lng:v.lng,altitude:idx>=0?1.05:(k==='e'?1.9:k==='p'?2.1:1.5)},LO?900:1400);
   flush();
 }
 function closeFocus(){if(!focus)return;focus=null;bal.classList.remove('open');flush();idle()}
