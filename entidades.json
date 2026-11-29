@@ -52,7 +52,8 @@
 "u": "https://www.securitycouncilreport.org/monthly-forecast/2025-12/status-update-since-our-november-forecast-7.php"
 }
 ],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 1
 },
 {
 "id": "unifil",
@@ -95,7 +96,8 @@
 "u": "https://www.newarab.com/news/un-force-withdraw-most-troops-lebanon-mid-2027?amp=1"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "monusco",
@@ -136,7 +138,8 @@
 "u": "https://www.africanews.com/amp/2026/11/03/un-peacekeeping-head-meets-leaders-of-rebel-coalition-in-eastern-drc/"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "unmiss",
@@ -166,7 +169,8 @@
 "u": "https://www.startribune.com/treason-trial-of-south-sudans-suspended-vp-is-further-eroding-peace-deal-un-experts-say/601545056"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "gsf-haiti",
@@ -206,7 +210,8 @@
 }
 ],
 "presencas": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "aussom",
@@ -259,7 +264,8 @@
 "u": "https://www.dawn.com/news/2012844"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "otan",
@@ -339,7 +345,8 @@
 "u": "https://novayagazeta.eu/en/articles/2026/07/07/nato-announces-new-arms-deals-as-europe-seeks-to-show-trump-and-putin-its-investing-in-defence-en-news"
 }
 ],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 1
 },
 {
 "id": "ue",
@@ -381,7 +388,8 @@
 }
 ],
 "presencas": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 1
 },
 {
 "id": "ua",
@@ -415,7 +423,8 @@
 }
 ],
 "presencas": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 1
 },
 {
 "id": "conselho-paz",
@@ -458,7 +467,8 @@
 "u": "https://www.longwarjournal.org/archives/2026/07/israel-approves-entry-of-international-stabilization-force-into-gaza.php"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "aiea",
@@ -493,7 +503,8 @@
 "u": "https://www.aljazeera.com/amp/news/liveblog/2026/11/13/iran-war-live-riyadh-china-discuss-houthis-as-group-claims-aramco-attacks"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "aes",
@@ -535,7 +546,8 @@
 "u": "https://www.dhakatribune.com/amp/world/409114/mali-jihadists-call-for-unified-front-begin"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "cedeao",
@@ -560,7 +572,8 @@
 }
 ],
 "presencas": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "centcom",
@@ -600,7 +613,8 @@
 "u": "https://www.iranintl.com/en/202611070633"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 1
 },
 {
 "id": "africa-corps",
@@ -640,7 +654,8 @@
 "u": "https://www.pbs.org/newshour/amp/world/malian-defense-minister-killed-in-attack-as-jihadi-and-rebel-forces-seized-towns-and-military-bases"
 }
 ],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 1
 },
 {
 "id": "irgc",
@@ -655,8 +670,10 @@
 "crises": [
 "iemen-arabia",
 "ira",
+"ira-baluchistao",
 "iraque",
-"libano"
+"libano",
+"triplice-fronteira"
 ],
 "eventos": [
 {
@@ -682,7 +699,8 @@
 "u": "https://www.iranintl.com/en/202611076011"
 }
 ],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-29T09:40:00Z",
+"prio": 1
 },
 {
 "id": "saf",
@@ -717,7 +735,8 @@
 "u": "https://sudantribune.com/?p=321257"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "hamas",
@@ -740,7 +759,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 1
 },
 {
 "id": "hezbollah",
@@ -753,7 +773,8 @@
 "resumo": "Rejeitou o quadro trilateral EUA–Israel–Líbano e resiste à pressão do presidente Aoun para entregar as armas.",
 "papel": "Milícia e partido xiita apoiado pelo Irã.",
 "crises": [
-"libano"
+"libano",
+"triplice-fronteira"
 ],
 "eventos": [
 {
@@ -775,7 +796,8 @@
 "u": "https://www.stimson.org/unifils-drawdown-and-the-future-of-security-in-southern-lebanon/"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-29T09:40:00Z",
+"prio": 1
 },
 {
 "id": "houthis",
@@ -805,7 +827,8 @@
 }
 ],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 1
 },
 {
 "id": "rsf",
@@ -854,7 +877,8 @@
 "u": "https://sudantribune.com/?p=309152"
 }
 ],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 1
 },
 {
 "id": "tplf",
@@ -877,7 +901,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "m23",
@@ -907,7 +932,8 @@
 }
 ],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 1
 },
 {
 "id": "jnim",
@@ -945,7 +971,8 @@
 }
 ],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 1
 },
 {
 "id": "fla",
@@ -968,7 +995,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "ei-sahel",
@@ -992,7 +1020,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "iswap",
@@ -1015,7 +1044,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "al-shabaab",
@@ -1038,7 +1068,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 1
 },
 {
 "id": "ttp",
@@ -1061,7 +1092,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "arakan",
@@ -1091,7 +1123,8 @@
 }
 ],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "viv-ansanm",
@@ -1114,7 +1147,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "sdf",
@@ -1127,6 +1161,7 @@
 "resumo": "Em processo de integração ao Estado sírio pelo acordo de 14 pontos de janeiro.",
 "papel": "Força de maioria curda no nordeste.",
 "crises": [
+"ei-siria-iraque",
 "siria"
 ],
 "fontes": [
@@ -1137,7 +1172,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-29T09:40:00Z",
+"prio": 2
 },
 {
 "id": "ei-mocambique",
@@ -1160,7 +1196,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T20:30:00Z"
+"atualizado": "2026-11-27T20:30:00Z",
+"prio": 2
 },
 {
 "id": "minurso",
@@ -1188,7 +1225,8 @@
 }
 ],
 "presencas": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 2
 },
 {
 "id": "polisario",
@@ -1211,7 +1249,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 2
 },
 {
 "id": "kataib-hezbollah",
@@ -1235,7 +1274,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 2
 },
 {
 "id": "bla",
@@ -1258,7 +1298,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 2
 },
 {
 "id": "fano",
@@ -1282,7 +1323,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 2
 },
 {
 "id": "cjng",
@@ -1295,7 +1337,8 @@
 "resumo": "Perdeu o líder “El Mencho” em fevereiro e reagiu com bloqueios em 20 estados.",
 "papel": "Um dos cartéis mais poderosos do México.",
 "crises": [
-"mexico"
+"mexico",
+"mexico-sinaloa"
 ],
 "fontes": [
 {
@@ -1305,7 +1348,8 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-29T09:40:00Z",
+"prio": 1
 },
 {
 "id": "kfor",
@@ -1335,7 +1379,8 @@
 }
 ],
 "eventos": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-27T21:10:00Z",
+"prio": 2
 },
 {
 "id": "emc",
@@ -1348,6 +1393,7 @@
 "resumo": "Alvo de bombardeios do governo; disputa rotas e economias ilícitas com o ELN.",
 "papel": "Grupo que rejeitou o acordo de paz de 2016.",
 "crises": [
+"brasil-amazonia",
 "colombia"
 ],
 "fontes": [
@@ -1358,6 +1404,1642 @@
 ],
 "presencas": [],
 "eventos": [],
-"atualizado": "2026-11-27T21:10:00Z"
+"atualizado": "2026-11-29T09:40:00Z",
+"prio": 2
+},
+{
+"id": "pcc",
+"sigla": "PCC",
+"nome": "Primeiro Comando da Capital",
+"tipo": "Crime organizado",
+"lat": -23.55,
+"lng": -46.63,
+"local": "São Paulo",
+"prio": 1,
+"resumo": "Maior facção do Brasil, presente em 25 unidades da federação e em vários países; designada organização terrorista pelos EUA em jun/2026.",
+"papel": "Domina o tráfico internacional de cocaína via portos e a fronteira com Paraguai e Bolívia.",
+"crises": [
+"brasil-faccoes",
+"fronteira-pcc",
+"brasil-amazonia",
+"brasil-bahia",
+"brasil-nordeste"
+],
+"presencas": [
+{
+"lat": -22.54,
+"lng": -55.73,
+"local": "Ponta Porã (MS)",
+"texto": "fronteira com o Paraguai"
+},
+{
+"lat": -17.78,
+"lng": -63.18,
+"local": "Santa Cruz de la Sierra",
+"texto": "base na Bolívia"
+},
+{
+"lat": -25.52,
+"lng": -48.51,
+"local": "Paranaguá (PR)",
+"texto": ""
+},
+{
+"lat": -23.96,
+"lng": -46.33,
+"local": "Porto de Santos",
+"texto": ""
+},
+{
+"lat": -3.1,
+"lng": -60.02,
+"local": "Manaus (AM)",
+"texto": "Coari e Manaus"
+},
+{
+"lat": -12.97,
+"lng": -38.5,
+"local": "Salvador (BA)",
+"texto": "aliança com o BDM"
+},
+{
+"lat": -33.45,
+"lng": -70.66,
+"local": "Santiago (Chile)",
+"texto": "primeira célula identificada em 2026"
+}
+],
+"eventos": [
+{
+"data": "2026-09-28",
+"texto": "Chile prende sete suspeitos do PCC."
+}
+],
+"fontes": [
+{
+"n": "InSight Crime – PCC",
+"u": "https://insightcrime.org/noticias-sobre-crimen-organizado-en-brasil/primer-comando-capital-pcc"
+},
+{
+"n": "Wikipédia",
+"u": "https://pt.wikipedia.org/wiki/Primeiro_Comando_da_Capital"
+}
+],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "cv",
+"sigla": "CV",
+"nome": "Comando Vermelho",
+"tipo": "Crime organizado",
+"lat": -22.86,
+"lng": -43.27,
+"local": "Complexo do Alemão, Rio",
+"prio": 1,
+"resumo": "Facção carioca em expansão acelerada: hegemônica no Norte, no Ceará e em boa parte do Rio; a Abin diz que não há confronto de facções no país sem o CV.",
+"papel": "Rede descentralizada que oferece armas e drogas a grupos locais em troca de lealdade.",
+"crises": [
+"brasil-faccoes",
+"brasil-rio",
+"brasil-bahia",
+"brasil-ceara",
+"brasil-amazonia",
+"brasil-nordeste",
+"fronteira-pcc"
+],
+"presencas": [
+{
+"lat": -3.73,
+"lng": -38.52,
+"local": "Fortaleza (CE)",
+"texto": ""
+},
+{
+"lat": -12.97,
+"lng": -38.5,
+"local": "Salvador (BA)",
+"texto": "com o Comando da Paz"
+},
+{
+"lat": -3.1,
+"lng": -60.02,
+"local": "Manaus (AM)",
+"texto": "Rota do Solimões"
+},
+{
+"lat": -1.46,
+"lng": -48.49,
+"local": "Belém (PA)",
+"texto": ""
+},
+{
+"lat": -9.97,
+"lng": -67.81,
+"local": "Rio Branco (AC)",
+"texto": ""
+},
+{
+"lat": -15.6,
+"lng": -56.1,
+"local": "Cuiabá (MT)",
+"texto": ""
+},
+{
+"lat": -5.79,
+"lng": -35.21,
+"local": "Natal (RN)",
+"texto": ""
+},
+{
+"lat": -20.32,
+"lng": -40.34,
+"local": "Vitória (ES)",
+"texto": "aliado do PCV"
+},
+{
+"lat": -25.3,
+"lng": -57.63,
+"local": "Paraguai",
+"texto": "único domínio territorial no exterior"
+}
+],
+"eventos": [
+{
+"data": "2026-11-13",
+"texto": "Operação Conexão Baixada contra o CV em Duque de Caxias."
+}
+],
+"fontes": [
+{
+"n": "Folha PE – Abin: 3 facções nacionais",
+"u": "https://www.folhape.com.br/noticias/brasil-tem-tres-faccoes-nacionais-e-31-com-impacto-na-seguranca-dos/448883/"
+},
+{
+"n": "Agência Brasil – Abin e as UPPs",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-11/abin-diz-que-projeto-das-upps-resultaram-na-expansao-nacional-do-cv"
+}
+],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "tcp",
+"sigla": "TCP",
+"nome": "Terceiro Comando Puro",
+"tipo": "Crime organizado",
+"lat": -22.83,
+"lng": -43.28,
+"local": "Complexo da Maré (aprox.), Rio",
+"resumo": "Terceira facção nacional segundo a Abin, presente em nove estados; cresce como aliada de grupos que enfrentam o CV.",
+"papel": "Rival histórico do CV, com apoio do PCC.",
+"crises": [
+"brasil-faccoes",
+"brasil-rio",
+"brasil-bahia",
+"brasil-ceara"
+],
+"fontes": [
+{
+"n": "Jornal de Brasília – alianças em 17 estados",
+"u": "https://jornaldebrasilia.com.br/noticias/brasil/aliancas-entre-faccoes-criminosas-ja-atingem-17-estados-tcp-se-expande-com-apoio-do-pcc/"
+},
+{
+"n": "Tribuna do Sertão – Abin",
+"u": "https://www.tribunadosertao.com.br/poder-e-governo/2025/11/07/814346-brasil-tem-tres-faccoes-nacionais-e-31-com-potencial-de-impactar-estados-inteiros-aponta-abin"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ada",
+"sigla": "ADA",
+"nome": "Amigos dos Amigos",
+"tipo": "Crime organizado",
+"lat": -22.99,
+"lng": -43.25,
+"local": "Rio de Janeiro (aprox.)",
+"prio": 3,
+"resumo": "Facção carioca com atuação interestadual, menor que CV e TCP.",
+"papel": "Disputa territórios residuais no Rio.",
+"crises": [
+"brasil-rio"
+],
+"fontes": [
+{
+"n": "Diario de Pernambuco – 64 facções",
+"u": "https://diariodepernambuco.com.br/dpmais/existem-64-faccoes-criminosas-em-volta-do-brasil/"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "milicias-rj",
+"sigla": "Milícias",
+"nome": "Milícias do Rio de Janeiro",
+"tipo": "Crime organizado",
+"lat": -22.92,
+"lng": -43.56,
+"local": "Zona Oeste do Rio (aprox.)",
+"resumo": "Grupos paramilitares que perderam áreas para o CV, mas também tomaram territórios da facção.",
+"papel": "Controle de serviços, extorsão e terras.",
+"crises": [
+"brasil-rio"
+],
+"fontes": [
+{
+"n": "O Antagonista – Mapa dos Grupos Armados",
+"u": "https://oantagonista.com.br/brasil/comando-vermelho-lidera-expansao-territorial-no-rj/"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "bdm",
+"sigla": "BDM",
+"nome": "Bonde do Maluco",
+"tipo": "Crime organizado",
+"lat": -12.93,
+"lng": -38.45,
+"local": "Salvador (aprox.)",
+"resumo": "Maior facção baiana, aliada do PCC e do TCP, em guerra com o CV.",
+"papel": "Domina boa parte do interior da Bahia.",
+"crises": [
+"brasil-bahia"
+],
+"fontes": [
+{
+"n": "Bahia Notícias – facções na Bahia",
+"u": "https://www.bahianoticias.com.br/noticia/306484-faccoes-criminosas-remodelam-violencia-na-bahia-em-meio-a-disputas-territoriais-aliancas-e-transformacoes-internas"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "cp-ba",
+"sigla": "CP",
+"nome": "Comando da Paz",
+"tipo": "Crime organizado",
+"lat": -13.0,
+"lng": -38.48,
+"local": "Salvador (aprox.)",
+"resumo": "Facção soteropolitana considerada braço do CV na Bahia.",
+"papel": "Disputa bairros com o BDM.",
+"crises": [
+"brasil-bahia"
+],
+"fontes": [
+{
+"n": "Bahia Notícias – facções na Bahia",
+"u": "https://www.bahianoticias.com.br/noticia/306484-faccoes-criminosas-remodelam-violencia-na-bahia-em-meio-a-disputas-territoriais-aliancas-e-transformacoes-internas"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "katiara",
+"sigla": "Katiara",
+"nome": "Katiara",
+"tipo": "Crime organizado",
+"lat": -12.25,
+"lng": -38.97,
+"local": "Feira de Santana (aprox.)",
+"resumo": "Facção baiana emergente.",
+"papel": "Divide território com grupos nacionais.",
+"crises": [
+"brasil-bahia"
+],
+"fontes": [
+{
+"n": "Bahia Notícias – facções na Bahia",
+"u": "https://www.bahianoticias.com.br/noticia/306484-faccoes-criminosas-remodelam-violencia-na-bahia-em-meio-a-disputas-territoriais-aliancas-e-transformacoes-internas"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "honda34",
+"sigla": "Honda 34",
+"nome": "Honda 34 (dissidência do BDM)",
+"tipo": "Crime organizado",
+"lat": -9.41,
+"lng": -40.5,
+"local": "Juazeiro (BA)",
+"resumo": "Dissidência do BDM com forte presença em Juazeiro.",
+"papel": "Atua no norte baiano.",
+"crises": [
+"brasil-bahia"
+],
+"fontes": [
+{
+"n": "Correio Braziliense – nov/2025",
+"u": "https://edicao.correiobraziliense.com.br/correiobraziliense/2025/11/02/195101/pdf/A02-POL-0211-DIG.pdf"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "massa-tdn",
+"sigla": "TDN",
+"nome": "Massa Carcerária / Tudo Neutro",
+"tipo": "Crime organizado",
+"lat": -3.74,
+"lng": -38.65,
+"local": "Caucaia (CE)",
+"resumo": "Facção cearense que perde terreno para o CV em Caucaia.",
+"papel": "Aliou-se a remanescentes da GDE e do TCP.",
+"crises": [
+"brasil-ceara"
+],
+"fontes": [
+{
+"n": "Diário do Nordeste",
+"u": "https://diariodonordeste.verdesmares.com.br/seguranca/mapa-das-faccoes-onde-a-massa-ainda-enfrenta-o-cv-no-ceara-1.3773230"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "sdc-rn",
+"sigla": "SDC",
+"nome": "Sindicato do Crime do RN",
+"tipo": "Crime organizado",
+"lat": -5.79,
+"lng": -35.21,
+"local": "Natal",
+"resumo": "Facção potiguar nascida de dissidência do PCC, hoje em declínio diante do CV.",
+"papel": "Historicamente comandou rebeliões e ataques no RN.",
+"crises": [
+"brasil-nordeste"
+],
+"fontes": [
+{
+"n": "Agora RN",
+"u": "https://agorarn.com.br/policia/sindicato-perde-forca-ecv-ocupa-espaco-no-rn/"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "okaida",
+"sigla": "Okaida",
+"nome": "Okaida",
+"tipo": "Crime organizado",
+"lat": -7.12,
+"lng": -34.86,
+"local": "João Pessoa (aprox.)",
+"resumo": "Facção paraibana, com núcleo também em Mato Grosso do Sul.",
+"papel": "Rival da facção Estados Unidos na Paraíba.",
+"crises": [
+"brasil-nordeste"
+],
+"fontes": [
+{
+"n": "Correio do Estado – facções em MS",
+"u": "https://correiodoestado.com.br/cidades/em-terceiro-no-ranking-ms-tem-10-das-64-faccoes-criminosas-em-atuacao/452612/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "pcm",
+"sigla": "PCM",
+"nome": "Primeiro Comando do Maranhão",
+"tipo": "Crime organizado",
+"lat": -2.53,
+"lng": -44.3,
+"local": "São Luís",
+"resumo": "Facção maranhense presente em seis municípios amazônicos.",
+"papel": "Disputa o estado com o CV e o Bonde dos 40.",
+"crises": [
+"brasil-nordeste",
+"brasil-amazonia"
+],
+"fontes": [
+{
+"n": "InfoMoney – 17 facções na Amazônia",
+"u": "https://www.infomoney.com.br/?p=3110226"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "b40",
+"sigla": "B40",
+"nome": "Bonde dos 40",
+"tipo": "Crime organizado",
+"lat": -2.55,
+"lng": -44.25,
+"local": "São Luís (aprox.)",
+"resumo": "Grupo regional maranhense.",
+"papel": "Atua na Amazônia Legal.",
+"crises": [
+"brasil-nordeste",
+"brasil-amazonia"
+],
+"fontes": [
+{
+"n": "Folha PE – facções na Amazônia +32%",
+"u": "https://www.folhape.com.br/noticias/presenca-de-faccoes-criminosas-na-amazonia-cresce-32-em-um-ano/451266/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "cca",
+"sigla": "CCA",
+"nome": "Comando Classe A",
+"tipo": "Crime organizado",
+"lat": -3.2,
+"lng": -52.21,
+"local": "Altamira (PA)",
+"resumo": "Facção paraense rival do CV; protagonizou o massacre de Altamira.",
+"papel": "Atua em quatro municípios do Pará.",
+"crises": [
+"brasil-amazonia"
+],
+"fontes": [
+{
+"n": "O Liberal – Gaeco",
+"u": "https://www.oliberal.com/politica/para-virou-hub-logistico-do-trafico-de-drogas-na-amazonia-com-comando-vermelho-afirma-gaeco-1.1136313"
+},
+{
+"n": "InfoMoney – 17 facções na Amazônia",
+"u": "https://www.infomoney.com.br/?p=3110226"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "fta",
+"sigla": "FTA",
+"nome": "Família Terror do Amapá",
+"tipo": "Crime organizado",
+"lat": 0.03,
+"lng": -51.07,
+"local": "Macapá",
+"resumo": "Facção amapaense; o Amapá lidera a taxa de mortes violentas do país.",
+"papel": "Disputa o estado com a UCA.",
+"crises": [
+"brasil-amazonia"
+],
+"fontes": [
+{
+"n": "InfoMoney – 17 facções na Amazônia",
+"u": "https://www.infomoney.com.br/?p=3110226"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "uca",
+"sigla": "UCA",
+"nome": "União Criminosa do Amapá",
+"tipo": "Crime organizado",
+"lat": 0.05,
+"lng": -51.1,
+"local": "Macapá (aprox.)",
+"resumo": "Facção amapaense presente em três municípios.",
+"papel": "Rival da FTA.",
+"crises": [
+"brasil-amazonia"
+],
+"fontes": [
+{
+"n": "InfoMoney – 17 facções na Amazônia",
+"u": "https://www.infomoney.com.br/?p=3110226"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "b13",
+"sigla": "B13",
+"nome": "Bonde dos 13",
+"tipo": "Crime organizado",
+"lat": -9.97,
+"lng": -67.81,
+"local": "Rio Branco",
+"resumo": "Facção acreana que disputa espaço com CV, PCC e Ifara.",
+"papel": "Atua na fronteira com Peru e Bolívia.",
+"crises": [
+"brasil-amazonia"
+],
+"fontes": [
+{
+"n": "Brasil Paralelo – mapa das facções",
+"u": "https://www.brasilparalelo.com.br/noticias/mapa-das-faccoes-veja-todos-os-grupos-que-atuam-no-brasil"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "castelar",
+"sigla": "Castelar",
+"nome": "Tropa do Castelar",
+"tipo": "Crime organizado",
+"lat": -15.6,
+"lng": -56.1,
+"local": "Cuiabá (aprox.)",
+"resumo": "Dissidência do CV aliada ao PCC, em guerra com o CV desde 2023.",
+"papel": "Garante o transporte de maconha em MS e atua em cinco cidades de MT.",
+"crises": [
+"brasil-amazonia",
+"fronteira-pcc"
+],
+"fontes": [
+{
+"n": "Folha PE – facções na Amazônia +32%",
+"u": "https://www.folhape.com.br/noticias/presenca-de-faccoes-criminosas-na-amazonia-cresce-32-em-um-ano/451266/"
+},
+{
+"n": "Correio Braziliense – avanço de facções (jan/2026)",
+"u": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/01/19/1407bd/pdf/A02-POL-1901-DIG.pdf"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "piratas",
+"sigla": "Piratas",
+"nome": "Piratas do Solimões",
+"tipo": "Crime organizado",
+"lat": -3.35,
+"lng": -64.72,
+"local": "Tefé (aprox.)",
+"resumo": "Quadrilhas que roubam carregamentos de droga nos rios amazônicos.",
+"papel": "Atuam na Rota do Solimões.",
+"crises": [
+"brasil-amazonia"
+],
+"fontes": [
+{
+"n": "SBT News – 344 cidades",
+"u": "https://sbtnews.sbt.com.br/noticia/brasil/faccoes-crescem-na-amazonia-e-colocam-344-cidades-sob-influencia-do-crime-organizado-revela-relatorio"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ade",
+"sigla": "ADE",
+"nome": "Amigos do Estado",
+"tipo": "Crime organizado",
+"lat": -16.68,
+"lng": -49.25,
+"local": "Goiás (aprox.)",
+"resumo": "Facção regional do Centro-Oeste presente na Amazônia Legal e em MS.",
+"papel": "Aliada de grupos locais.",
+"crises": [
+"brasil-amazonia",
+"fronteira-pcc"
+],
+"fontes": [
+{
+"n": "Folha PE – facções na Amazônia +32%",
+"u": "https://www.folhape.com.br/noticias/presenca-de-faccoes-criminosas-na-amazonia-cresce-32-em-um-ano/451266/"
+},
+{
+"n": "Correio do Estado – facções em MS",
+"u": "https://correiodoestado.com.br/cidades/em-terceiro-no-ranking-ms-tem-10-das-64-faccoes-criminosas-em-atuacao/452612/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "pcv",
+"sigla": "PCV",
+"nome": "Primeiro Comando de Vitória",
+"tipo": "Crime organizado",
+"lat": -20.32,
+"lng": -40.34,
+"local": "Vitória (ES)",
+"resumo": "Principal facção capixaba, aliada do CV.",
+"papel": "Disputa o estado com o TCP.",
+"crises": [
+"brasil-faccoes"
+],
+"fontes": [
+{
+"n": "Jornal de Brasília – alianças em 17 estados",
+"u": "https://jornaldebrasilia.com.br/noticias/brasil/aliancas-entre-faccoes-criminosas-ja-atingem-17-estados-tcp-se-expande-com-apoio-do-pcc/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "cdc",
+"sigla": "CDC",
+"nome": "Comboio do Cão",
+"tipo": "Crime organizado",
+"lat": -15.79,
+"lng": -47.88,
+"local": "Distrito Federal",
+"resumo": "Facção do Distrito Federal que convive com CV e PCC.",
+"papel": "Atua no entorno de Brasília.",
+"crises": [
+"brasil-faccoes"
+],
+"fontes": [
+{
+"n": "Brasil Paralelo – mapa das facções",
+"u": "https://www.brasilparalelo.com.br/noticias/mapa-das-faccoes-veja-todos-os-grupos-que-atuam-no-brasil"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "os-manos",
+"sigla": "Manos",
+"nome": "Os Manos (Falange Gaúcha)",
+"tipo": "Crime organizado",
+"lat": -30.03,
+"lng": -51.23,
+"local": "Porto Alegre",
+"resumo": "Facção mais antiga e organizada do RS, nascida no Presídio Central nos anos 1980.",
+"papel": "Recebe drogas e armas do PCC.",
+"crises": [
+"brasil-sul"
+],
+"fontes": [
+{
+"n": "InSight Crime – Rio Grande do Sul",
+"u": "https://insightcrime.org/es/noticias-crimen-organizado-brasil/rio-grande-do-sul-brasil/"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "bnc",
+"sigla": "BNC",
+"nome": "Bala na Cara",
+"tipo": "Crime organizado",
+"lat": -30.06,
+"lng": -51.15,
+"local": "Bom Jesus, Porto Alegre",
+"resumo": "Segunda facção gaúcha, conhecida pela extrema violência; atua também no Uruguai, no Paraguai e na Argentina.",
+"papel": "Controla parte do varejo em Porto Alegre.",
+"crises": [
+"brasil-sul"
+],
+"fontes": [
+{
+"n": "InSight Crime – Bala na Cara",
+"u": "https://insightcrime.org/noticias-crimen-organizado-brasil/bala-na-cara/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "antibala",
+"sigla": "Antibala",
+"nome": "Antibala",
+"tipo": "Crime organizado",
+"lat": -30.0,
+"lng": -51.18,
+"local": "Porto Alegre (aprox.)",
+"resumo": "Coalizão de quadrilhas formada contra a Bala na Cara.",
+"papel": "Pontos de venda em Porto Alegre.",
+"crises": [
+"brasil-sul"
+],
+"fontes": [
+{
+"n": "InSight Crime – Rio Grande do Sul",
+"u": "https://insightcrime.org/es/noticias-crimen-organizado-brasil/rio-grande-do-sul-brasil/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "pgc",
+"sigla": "PGC",
+"nome": "Primeiro Grupo Catarinense",
+"tipo": "Crime organizado",
+"lat": -27.6,
+"lng": -48.55,
+"local": "Florianópolis (aprox.)",
+"resumo": "Facção catarinense rival do PCC e aliada do CV.",
+"papel": "Alvo de operação em 12 municípios.",
+"crises": [
+"brasil-sul"
+],
+"fontes": [
+{
+"n": "CNN Brasil",
+"u": "https://www.cnnbrasil.com.br/nacional/sul/sc/faccao-aliada-ao-cv-e-rival-do-pcc-e-alvo-de-operacao-em-sc/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "tren-aragua",
+"sigla": "TdA",
+"nome": "Tren de Aragua",
+"tipo": "Crime organizado",
+"lat": 10.25,
+"lng": -67.45,
+"local": "Tocorón, Aragua (origem)",
+"prio": 1,
+"resumo": "Megabanda venezuelana espalhada por Colômbia, Peru e Chile; em 2026 líderes foram presos ou extraditados.",
+"papel": "Exploração de migrantes, extorsão, tráfico de pessoas e drogas; colabora com o PCC no Brasil.",
+"crises": [
+"venezuela",
+"chile",
+"peru",
+"colombia",
+"brasil-amazonia"
+],
+"presencas": [
+{
+"lat": 7.82,
+"lng": -72.48,
+"local": "La Parada (Colômbia)",
+"texto": ""
+},
+{
+"lat": -12.05,
+"lng": -77.04,
+"local": "Lima",
+"texto": ""
+},
+{
+"lat": -33.04,
+"lng": -71.62,
+"local": "Valparaíso (Chile)",
+"texto": "11 condenados em jul/2026"
+},
+{
+"lat": -18.48,
+"lng": -70.31,
+"local": "Arica (Chile)",
+"texto": ""
+}
+],
+"eventos": [
+{
+"data": "2026-08-28",
+"texto": "Colômbia captura suposto líder da expansão no Peru."
+}
+],
+"fontes": [
+{
+"n": "InSight Crime – Tren de Aragua",
+"u": "https://insightcrime.org/venezuela-organized-crime/tren-de-aragua/"
+},
+{
+"n": "ABC News / AP",
+"u": "https://abcnews.com/US/wireStory/colombia-captures-suspected-tren-de-aragua-gang-leader-136047484"
+}
+],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "los-lobos",
+"sigla": "Lobos",
+"nome": "Los Lobos",
+"tipo": "Crime organizado",
+"lat": -2.2,
+"lng": -79.89,
+"local": "Guayaquil (aprox.)",
+"resumo": "Maior grupo criminal do Equador, designado terrorista pelos EUA; expande guerras territoriais pela costa.",
+"papel": "Narcotráfico, mineração ilegal e extorsão.",
+"crises": [
+"equador"
+],
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/report/pressure-rises-ecuadors-government-rein-escalating-gang-violence"
+},
+{
+"n": "CBS News",
+"u": "https://www.cbsnews.com/news/bodies-found-bags-note-ecuador-narco-trafficking/"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "los-choneros",
+"sigla": "Choneros",
+"nome": "Los Choneros",
+"tipo": "Crime organizado",
+"lat": -0.7,
+"lng": -80.1,
+"local": "Chone, Manabí",
+"resumo": "Antiga maior organização do Equador, enfraquecida pela extradição de seu líder aos EUA em 2025; mantém força em Manabí.",
+"papel": "Rival de Los Lobos.",
+"crises": [
+"equador"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/report/pressure-rises-ecuadors-government-rein-escalating-gang-violence"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "chapitos",
+"sigla": "Chapitos",
+"nome": "Los Chapitos (Cártel de Sinaloa)",
+"tipo": "Crime organizado",
+"lat": 24.8,
+"lng": -107.39,
+"local": "Culiacán",
+"resumo": "Facção dos filhos de “El Chapo”, perdendo terreno para La Mayiza; aliou-se ao CJNG no sul de Sinaloa.",
+"papel": "Disputa Culiacán e Mazatlán.",
+"crises": [
+"mexico-sinaloa",
+"mexico"
+],
+"fontes": [
+{
+"n": "InSight Crime – dois anos de guerra",
+"u": "https://insightcrime.org/es/noticias/the-insight-take-dos-anos-guerra-cartel-sinaloa/"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "mayiza",
+"sigla": "Mayiza",
+"nome": "La Mayiza (Cártel de Sinaloa)",
+"tipo": "Crime organizado",
+"lat": 24.6,
+"lng": -107.3,
+"local": "Sul de Culiacán (aprox.)",
+"prio": 3,
+"resumo": "Facção ligada a “El Mayo” Zambada, em guerra com Los Chapitos desde set/2024.",
+"papel": "Avança posições no sul de Sinaloa.",
+"crises": [
+"mexico-sinaloa"
+],
+"fontes": [
+{
+"n": "Milenio",
+"u": "https://amp.milenio.com/policia/narcotrafico/escuinapa-el-municipio-de-sinaloa-por-donde-entro-el-cjng"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ms13",
+"sigla": "MS-13",
+"nome": "Mara Salvatrucha",
+"tipo": "Crime organizado",
+"lat": 15.5,
+"lng": -88.03,
+"local": "San Pedro Sula (aprox.)",
+"resumo": "Gangue transnacional designada terrorista pelos EUA e pela Guatemala.",
+"papel": "Extorsão e tráfico no norte da América Central.",
+"crises": [
+"pandillas-ca"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://aljazeera.com/news/2026/1/19/guatemalas-president-declares-30-day-state-of-emergency-after-prison-riots"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "barrio18",
+"sigla": "B-18",
+"nome": "Barrio 18",
+"tipo": "Crime organizado",
+"lat": 14.59,
+"lng": -90.47,
+"local": "Zona 18, Cidade da Guatemala",
+"resumo": "Gangue que tomou três presídios e matou dez policiais em janeiro.",
+"papel": "Rival da MS-13.",
+"crises": [
+"pandillas-ca"
+],
+"fontes": [
+{
+"n": "InSight Crime",
+"u": "https://insightcrime.org/es/noticias/como-crisis-pandillera-guatemala-alcanzo-punto-algido/"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "eln",
+"sigla": "ELN",
+"nome": "Exército de Libertação Nacional",
+"tipo": "Facção armada",
+"lat": 7.89,
+"lng": -72.5,
+"local": "Catatumbo (aprox.)",
+"resumo": "Guerrilha colombiana que disputa a fronteira com a Venezuela.",
+"papel": "Controle de rotas e economias ilícitas.",
+"crises": [
+"colombia",
+"venezuela"
+],
+"fontes": [
+{
+"n": "HRW – Colômbia",
+"u": "https://www.hrw.org/world-report/2026/country-chapters/colombia"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "clan-golfo",
+"sigla": "EGC",
+"nome": "Clã do Golfo (Exército Gaitanista)",
+"tipo": "Crime organizado",
+"lat": 8.1,
+"lng": -76.7,
+"local": "Urabá (aprox.)",
+"resumo": "Maior grupo narcotraficante da Colômbia.",
+"papel": "Domina rotas de cocaína no Caribe colombiano.",
+"crises": [
+"colombia"
+],
+"fontes": [
+{
+"n": "HRW – Colômbia",
+"u": "https://www.hrw.org/world-report/2026/country-chapters/colombia"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "los-monos",
+"sigla": "Monos",
+"nome": "Los Monos",
+"tipo": "Crime organizado",
+"lat": -32.98,
+"lng": -60.66,
+"local": "Las Flores, Rosario",
+"prio": 3,
+"resumo": "Organização narco de Rosario que sobrevive como franquia apesar das prisões de seus chefes.",
+"papel": "Varejo de drogas e extorsão.",
+"crises": [
+"rosario"
+],
+"fontes": [
+{
+"n": "UCDP – Los Monos",
+"u": "https://ucdp.uu.se/actor/9630"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ei-central",
+"sigla": "EI",
+"nome": "Estado Islâmico (núcleo)",
+"tipo": "Grupo jihadista",
+"lat": 34.9,
+"lng": 39.0,
+"local": "Deserto da Badia (aprox.)",
+"resumo": "Organização jihadista que lançou “nova fase” contra o governo sírio e inspira ataques no Ocidente.",
+"papel": "Coordena províncias na África e na Ásia.",
+"crises": [
+"ei-siria-iraque",
+"siria",
+"europa-jihadismo",
+"eua-jihadismo"
+],
+"fontes": [
+{
+"n": "EUAA",
+"u": "https://www.euaa.europa.eu/syria-security-situation/125-isil"
+}
+],
+"prio": 1,
+"presencas": [
+{
+"lat": 35.33,
+"lng": 40.14,
+"local": "Deir ez-Zor",
+"texto": ""
+},
+{
+"lat": 34.73,
+"lng": 36.71,
+"local": "Homs",
+"texto": ""
+},
+{
+"lat": 52.52,
+"lng": 13.4,
+"local": "Berlim",
+"texto": "ataque inspirado em jul/2026"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "iskp",
+"sigla": "ISKP",
+"nome": "Estado Islâmico – Província de Khorasan",
+"tipo": "Grupo jihadista",
+"lat": 34.43,
+"lng": 70.45,
+"local": "Nangarhar (aprox.)",
+"resumo": "Afiliado do EI no Afeganistão e no Paquistão; reivindicou o atentado à mesquita xiita de Islamabad em fev/2026.",
+"papel": "Ataca o Talibã, xiitas e cidadãos chineses.",
+"crises": [
+"paquistao-afeganistao"
+],
+"fontes": [
+{
+"n": "HSToday",
+"u": "https://www.hstoday.us/subject-matter-areas/counterterrorism/the-afghan-taliban-pakistan-confrontation-and-the-resurgence-of-iskp/"
+}
+],
+"prio": 2,
+"presencas": [
+{
+"lat": 33.68,
+"lng": 73.05,
+"local": "Islamabad",
+"texto": "mesquita atacada em 6/fev"
+},
+{
+"lat": 34.53,
+"lng": 69.17,
+"local": "Cabul",
+"texto": "restaurante chinês em jan/2026"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ispp",
+"sigla": "ISPP",
+"nome": "Estado Islâmico – Província do Paquistão",
+"tipo": "Grupo jihadista",
+"lat": 31.55,
+"lng": 74.35,
+"local": "Punjab (aprox.)",
+"resumo": "Ramo do EI focado no Paquistão, ampliando sua geografia.",
+"papel": "Assassinatos seletivos e ataques sectários.",
+"crises": [
+"paquistao-afeganistao"
+],
+"fontes": [
+{
+"n": "Jamestown",
+"u": "https://jamestown.org/ispps-expanding-operational-geography-in-pakistan/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "taleban",
+"sigla": "Talibã",
+"nome": "Talibã (Emirado Islâmico do Afeganistão)",
+"tipo": "Força estatal",
+"lat": 31.61,
+"lng": 65.71,
+"local": "Kandahar",
+"resumo": "Governo de fato do Afeganistão, em choques de fronteira com o Paquistão desde 29/out.",
+"papel": "Acusado de abrigar o TTP.",
+"crises": [
+"paquistao-afeganistao"
+],
+"fontes": [
+{
+"n": "FDD Long War Journal",
+"u": "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
+}
+],
+"prio": 1,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "aqap",
+"sigla": "AQAP",
+"nome": "Al-Qaeda na Península Arábica",
+"tipo": "Grupo jihadista",
+"lat": 13.58,
+"lng": 46.12,
+"local": "Abyan (aprox.)",
+"resumo": "Afiliado iemenita da al-Qaeda; a ONU o chama de vanguarda da organização.",
+"papel": "Insurgência contra forças do sul e propaganda global.",
+"crises": [
+"iemen-arabia"
+],
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/report/al-qaedas-new-normal-yemen-strategic-continuity-despite-leadership-change"
+},
+{
+"n": "The National – ONU",
+"u": "https://www.thenationalnews.com/news/2026/02/05/un-terror-monitor-warns-on-aqap-resurgence-in-yemen"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "al-qaeda",
+"sigla": "AQ",
+"nome": "Al-Qaeda (comando central)",
+"tipo": "Grupo jihadista",
+"lat": 35.69,
+"lng": 51.39,
+"local": "Irã (segundo a ONU)",
+"resumo": "A ONU estima 25 mil membros e diz que o líder Sayf al-Adl é abrigado pelo Irã, o que Teerã nega.",
+"papel": "Coordena afiliados como JNIM, al-Shabaab e AQAP.",
+"crises": [
+"iemen-arabia",
+"mali",
+"somalia",
+"europa-jihadismo"
+],
+"fontes": [
+{
+"n": "The National – ONU",
+"u": "https://www.thenationalnews.com/news/2026/02/05/un-terror-monitor-warns-on-aqap-resurgence-in-yemen"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "adf",
+"sigla": "ADF",
+"nome": "Forças Democráticas Aliadas (EI-África Central)",
+"tipo": "Grupo jihadista",
+"lat": 0.49,
+"lng": 29.47,
+"local": "Beni (aprox.)",
+"resumo": "Afiliado do EI que mais mata civis no Congo; ao menos 33 mortos em Cantine em 6/nov.",
+"papel": "Massacres no Kivu do Norte e em Ituri.",
+"crises": [
+"rd-congo"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://aljazeera.com/news/2026/11/6/armed-men-kill-at-least-33-in-village-in-ebola-hit-eastern-drc"
+}
+],
+"prio": 1,
+"presencas": [
+{
+"lat": 1.45,
+"lng": 30.05,
+"local": "Ituri",
+"texto": ""
+},
+{
+"lat": -0.15,
+"lng": 29.24,
+"local": "Lubero",
+"texto": ""
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "boko-haram",
+"sigla": "JAS",
+"nome": "Boko Haram (JAS)",
+"tipo": "Grupo jihadista",
+"lat": 11.25,
+"lng": 13.7,
+"local": "Floresta de Sambisa",
+"resumo": "Facção original do jihadismo nigeriano, ativa em Borno e Adamawa.",
+"papel": "Ataques a mercados e aldeias.",
+"crises": [
+"nigeria",
+"camaroes"
+],
+"fontes": [
+{
+"n": "Ahram / AFP",
+"u": "https://english.ahram.org.eg/News/563032.aspx"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "lakurawa",
+"sigla": "Lakurawa",
+"nome": "Lakurawa",
+"tipo": "Grupo jihadista",
+"lat": 12.45,
+"lng": 4.2,
+"local": "Kebbi/Sokoto (aprox.)",
+"resumo": "Grupo ligado ao EI no noroeste da Nigéria, alvo de ataques americanos em dez/2025.",
+"papel": "Raids, sequestros e roubo de gado.",
+"crises": [
+"nigeria"
+],
+"fontes": [
+{
+"n": "Jerusalem Post / Reuters",
+"u": "https://www.jpost.com/international/article-887285"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ei-somalia",
+"sigla": "EI-Som",
+"nome": "Estado Islâmico na Somália",
+"tipo": "Grupo jihadista",
+"lat": 10.9,
+"lng": 49.8,
+"local": "Montanhas Cal Miskaad",
+"resumo": "Nó financeiro e logístico do EI; alvo de ofensiva de Puntland e de ataques americanos.",
+"papel": "Movimenta dinheiro e combatentes entre afiliados africanos.",
+"crises": [
+"somalia"
+],
+"fontes": [
+{
+"n": "Caasimada",
+"u": "https://www.caasimada.net/?p=672873"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "let",
+"sigla": "LeT",
+"nome": "Lashkar-e-Taiba / TRF",
+"tipo": "Grupo jihadista",
+"lat": 31.7,
+"lng": 74.05,
+"local": "Muridke, Punjab (aprox.)",
+"resumo": "Grupo salafista baseado no Paquistão; sua fachada TRF reivindicou Pahalgam.",
+"papel": "Foco na Caxemira e na Índia.",
+"crises": [
+"caxemira"
+],
+"fontes": [
+{
+"n": "EUAA – LeT",
+"u": "https://www.euaa.europa.eu/pakistan-country-focus/322-lashkar-e-taiba-let"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "jem",
+"sigla": "JeM",
+"nome": "Jaish-e-Mohammed",
+"tipo": "Grupo jihadista",
+"lat": 29.4,
+"lng": 71.68,
+"local": "Bahawalpur (aprox.)",
+"resumo": "Grupo de Masood Azhar responsável por Pulwama (2019); alvo da Operação Sindoor.",
+"papel": "Ataques suicidas na Caxemira.",
+"crises": [
+"caxemira"
+],
+"fontes": [
+{
+"n": "ThePrint",
+"u": "https://theprint.in/defence/decades-long-terror-trail-of-lashkar-jaish-the-bullseye-of-indias-operation-sindoor/2618704"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "jmm-adl",
+"sigla": "JMM",
+"nome": "Jaish al-Adl / coalizão JMM",
+"tipo": "Grupo jihadista",
+"lat": 27.2,
+"lng": 62.33,
+"local": "Saravan (aprox.)",
+"resumo": "Coalizão baluche sunita formada em dez/2025 em torno do Jaish al-Adl.",
+"papel": "Ataques a polícia e IRGC no sudeste do Irã.",
+"crises": [
+"ira-baluchistao"
+],
+"fontes": [
+{
+"n": "Long War Journal",
+"u": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"
+}
+],
+"prio": 2,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "pij",
+"sigla": "PIJ",
+"nome": "Jihad Islâmica Palestina (Saraya al-Quds)",
+"tipo": "Grupo jihadista",
+"lat": 32.46,
+"lng": 35.3,
+"local": "Jenin",
+"resumo": "Segundo grupo armado de Gaza, com batalhões em Jenin, Nablus e Tulkarem.",
+"papel": "Aliado do Hamas e do Irã.",
+"crises": [
+"gaza",
+"cisjordania"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://aljazeera.com/news/2026/8/28/israeli-strike-kills-three-palestinians-in-west-banks-jenin"
+}
+],
+"prio": 2,
+"presencas": [
+{
+"lat": 31.5,
+"lng": 34.47,
+"local": "Gaza",
+"texto": ""
+},
+{
+"lat": 32.22,
+"lng": 35.26,
+"local": "Nablus",
+"texto": ""
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "aah",
+"sigla": "AAH",
+"nome": "Asaib Ahl al-Haq",
+"tipo": "Facção armada",
+"lat": 33.31,
+"lng": 44.37,
+"local": "Bagdá",
+"resumo": "Milícia pró-Irã integrada à política iraquiana que anunciou em jun/2026 intenção de desarmar.",
+"papel": "Rival do Kataib Hezbollah.",
+"crises": [
+"iraque"
+],
+"fontes": [
+{
+"n": "CTC Sentinel",
+"u": "https://ctc.westpoint.edu/wp-content/uploads/2026/06/CTC-SENTINEL-062026_cover-article.pdf"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "nujaba",
+"sigla": "Nujaba",
+"nome": "Harakat al-Nujaba",
+"tipo": "Facção armada",
+"lat": 32.6,
+"lng": 44.02,
+"local": "Karbala (aprox.)",
+"resumo": "Uma das milícias mais radicais do eixo iraniano no Iraque.",
+"papel": "Ataques a forças americanas.",
+"crises": [
+"iraque",
+"ira"
+],
+"fontes": [
+{
+"n": "KTLA / AP",
+"u": "https://ktla.com/news/nationworld/ap-international/ap-driven-by-the-pressures-of-war-iran-gives-its-field-commanders-more-power-over-militias-in-iraq/amp/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "irmandade",
+"sigla": "IM",
+"nome": "Irmandade Muçulmana",
+"tipo": "Movimento político",
+"lat": 30.04,
+"lng": 31.24,
+"local": "Cairo",
+"resumo": "Movimento islamista cujos ramos do Egito, da Jordânia e do Líbano foram designados terroristas pelos EUA em jan/2026.",
+"papel": "Rejeita a designação e promete contestá-la.",
+"crises": [
+"libano",
+"gaza"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/1/13/us-labels-muslim-brotherhood-orgs-in-egypt-lebanon-jordan-as-terrorist"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "dawlah",
+"sigla": "DI",
+"nome": "Dawlah Islamiyah",
+"tipo": "Grupo jihadista",
+"lat": 6.86,
+"lng": 124.43,
+"local": "Maguindanao del Sur",
+"resumo": "Remanescente filipino do EI, com poucas dezenas de membros.",
+"papel": "Emboscadas contra polícia e militares.",
+"crises": [
+"filipinas-mindanao"
+],
+"fontes": [
+{
+"n": "Daily Tribune",
+"u": "https://tribune.net.ph/2026/11/08/two-dawlah-islamiyah-hassan-group-members-killed-in-maguindanao-del-sur-operation"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "arsa",
+"sigla": "ARSA",
+"nome": "Exército de Salvação Rohingya de Arakan",
+"tipo": "Grupo jihadista",
+"lat": 21.2,
+"lng": 92.15,
+"local": "Campos de Cox's Bazar (aprox.)",
+"resumo": "Grupo armado rohingya que, com RSO e ARA, combate o Arakan Army.",
+"papel": "Recruta nos campos de refugiados.",
+"crises": [
+"rohingya-fronteira",
+"mianmar"
+],
+"fontes": [
+{
+"n": "The Irrawaddy",
+"u": "https://www.irrawaddy.com/opinion/guest-column/arakan-army-faces-second-front-at-bangladesh-border.html"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "hezbollah-tba",
+"sigla": "Hzb-TBA",
+"nome": "Rede do Hezbollah na Tríplice Fronteira",
+"tipo": "Facção armada",
+"lat": -25.52,
+"lng": -54.61,
+"local": "Ciudad del Este / Foz do Iguaçu",
+"resumo": "Estrutura de financiamento do Hezbollah na América do Sul.",
+"papel": "Lavagem, contrabando e falsificação.",
+"crises": [
+"triplice-fronteira",
+"libano"
+],
+"fontes": [
+{
+"n": "Air University",
+"u": "https://www.airuniversity.af.edu/Strategic-Horizons/Article-Display/Article/4314361/jihad-in-the-jungle-an-examination-of-hezbollahs-financial-network-in-the-tri-b/"
+}
+],
+"prio": 3,
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T09:40:00Z"
 }
 ]

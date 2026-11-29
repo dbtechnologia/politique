@@ -97,7 +97,7 @@ select{min-height:38px;padding:6px 10px;border-radius:10px;border:1px solid var(
 .ek .st{width:1px;height:9px;background:var(--t)}
 .ek .ft{width:5px;height:5px;border-radius:50%;background:var(--t);margin-top:-1px}
 .ek .tip{bottom:calc(100% + 4px)}
-.ek.hid,.ek.off{opacity:0;pointer-events:none}.ek.dim{opacity:.3}
+.ek.hid,.ek.off,.ek.far{opacity:0;pointer-events:none}.ek.dim{opacity:.3}
 .ek.on .sg{background:var(--t);color:#05080e}
 /* balão */
 #balloon{position:fixed;z-index:8;width:min(430px,calc(100vw - 24px));max-height:min(72vh,660px);display:none;flex-direction:column;box-shadow:0 22px 60px rgba(0,0,0,.6);border-radius:14px;background:rgba(8,12,20,.95);border:1px solid var(--line);transition:opacity .2s;backdrop-filter:blur(10px)}
@@ -263,7 +263,8 @@ summary:hover{color:var(--ink)}
     <div class="tools">
       <input id="q" class="search" type="search" placeholder="Buscar  ( / )" aria-label="Buscar país, ator ou organização">
       <div class="frow"><div class="chips" id="sevchips" role="group" aria-label="Filtrar por gravidade"></div></div>
-      <select id="reg" aria-label="Filtrar por região"><option value="">Todas as regiões</option></select>
+      <select id="reg" aria-label="Filtrar por região"><option value="">Todas as regiões</option><option value="__BR">Brasil (estados)</option></select>
+      <select id="etipo" aria-label="Filtrar atores por tipo" hidden><option value="">Todos os tipos de ator</option></select>
     </div>
     <ol class="list" id="paneC" role="tabpanel" aria-labelledby="tabC"></ol>
     <ol class="list" id="paneE" role="tabpanel" aria-labelledby="tabE" hidden></ol>
@@ -285,7 +286,7 @@ summary:hover{color:var(--ink)}
 {
 const SEV={4:{n:'Crítica',c:'#ff4d3d'},3:{n:'Alta',c:'#ff9a2e'},2:{n:'Moderada',c:'#f2cf4a'},1:{n:'Baixa',c:'#7cc8ff'}};
 const TYP={'Organização internacional':{c:'#6cb8ff',g:'org'},'Missão de paz':{c:'#7fe0c7',g:'org'},'Aliança militar':{c:'#a7b8ff',g:'org'},
- 'Força estatal':{c:'#dcbb82',g:'arm'},'Facção armada':{c:'#e58ad6',g:'arm'},'Grupo jihadista':{c:'#b98cf0',g:'arm'},'Crime organizado':{c:'#e9c7a4',g:'arm'}};
+ 'Força estatal':{c:'#dcbb82',g:'arm'},'Facção armada':{c:'#e58ad6',g:'arm'},'Grupo jihadista':{c:'#b98cf0',g:'arm'},'Crime organizado':{c:'#e9c7a4',g:'arm'},'Movimento político':{c:'#9fd4a6',g:'arm'}};
 const typ=t=>TYP[t]||{c:'#c0c8d8',g:'arm'};
 const TEND={'escalando':'▲ Escalando','estável':'■ Estável','desescalando':'▼ Em desescalada'};
 const $=s=>document.querySelector(s);
@@ -304,7 +305,8 @@ const arr=a=>Array.isArray(a)?a:[];
 const K={c:{store:new Map(),sig:new Map(),marks:new Map(),items:new Map()},e:{store:new Map(),sig:new Map(),marks:new Map(),items:new Map()}};
 const evObjs=new Map(),arcObjs=new Map(),changes=new Map();
 let focus=null,hlIdx=-1,lastMeta=null,tab='c';
-const filt={q:'',reg:'',sev:new Set([1,2,3,4]),org:true,arm:true};
+const filt={q:'',reg:'',tipo:'',sev:new Set([1,2,3,4]),org:true,arm:true};
+let zb=1;const zbucket=a=>a>2.3?1:a>1.35?2:3;
 
 function normC(r){
   if(!r||typeof r!=='object'||!r.id)return null;const lat=coord(r.lat),lng=coord(r.lng);if(lat===null||lng===null)return null;
@@ -320,7 +322,7 @@ function normE(r){
   return{id:String(r.id),sigla:String(r.sigla||r.id).slice(0,9),nome:String(r.nome||r.id),tipo:String(r.tipo||'Facção armada'),lat,lng,local:String(r.local||''),
    resumo:String(r.resumo||''),papel:String(r.papel||''),crises:arr(r.crises).map(String),atualizado:String(r.atualizado||''),
    eventos:arr(r.eventos).filter(e=>e&&e.texto).map(e=>({data:String(e.data||''),texto:String(e.texto)})),
-   presencas:arr(r.presencas).filter(p=>p&&coord(p.lat)!==null&&coord(p.lng)!==null).map(p=>({lat:+p.lat,lng:+p.lng,local:String(p.local||''),texto:String(p.texto||'')})),
+   prio:Math.min(3,Math.max(1,Math.round(num(r.prio,2)))),presencas:arr(r.presencas).filter(p=>p&&coord(p.lat)!==null&&coord(p.lng)!==null).map(p=>({lat:+p.lat,lng:+p.lng,local:String(p.local||''),texto:String(p.texto||'')})),
    fontes:arr(r.fontes).filter(f=>f&&safeUrl(f.u))};
 }
 
@@ -400,9 +402,10 @@ function tint(force){
 
 /* ================= visibilidade e camadas ================= */
 const qhit=h=>!filt.q||h.toLowerCase().includes(filt.q);
-function visC(c){return filt.sev.has(c.severidade)&&(!filt.reg||c.regiao===filt.reg)&&qhit(c.titulo+' '+c.pais+' '+c.local+' '+c.categoria+' '+c.atores.join(' ')+' '+c.resumo)}
-function visE(e){const g=typ(e.tipo).g;if(g==='org'&&!filt.org)return false;if(g==='arm'&&!filt.arm)return false;
-  if(filt.reg&&!e.crises.some(id=>K.c.store.get(id)?.regiao===filt.reg))return false;return qhit(e.sigla+' '+e.nome+' '+e.tipo+' '+e.resumo+' '+e.local)}
+const regOk=c=>!filt.reg||(filt.reg==='__BR'?/Brasil/.test(c.pais):c.regiao===filt.reg);
+function visC(c){return filt.sev.has(c.severidade)&&regOk(c)&&qhit(c.titulo+' '+c.pais+' '+c.local+' '+c.categoria+' '+c.atores.join(' ')+' '+c.resumo)}
+function visE(e){const g=typ(e.tipo).g;if(g==='org'&&!filt.org)return false;if(g==='arm'&&!filt.arm)return false;if(filt.tipo&&e.tipo!==filt.tipo)return false;
+  if(filt.reg&&!e.crises.some(id=>{const c=K.c.store.get(id);return c&&regOk(c)}))return false;return qhit(e.sigla+' '+e.nome+' '+e.tipo+' '+e.resumo+' '+e.local)}
 const entsOf=cid=>[...K.e.store.values()].filter(e=>e.crises.includes(cid));
 function related(){ // ids em destaque quando algo está aberto
   if(!focus)return null;const s={c:new Set(),e:new Set()};
@@ -422,7 +425,7 @@ function paint(){
   for(const [id,m] of K.e.marks){const e=K.e.store.get(id);const el=m.el,t=typ(e.tipo);
     el.dataset.g=t.g;el.style.setProperty('--t',t.c);el.querySelector('.sg').textContent=e.sigla;el.querySelector('.tip').textContent=`${e.nome} · ${e.tipo}`;
     el.setAttribute('aria-label',`${e.nome} (${e.tipo})`);
-    const show=visE(e)||(R&&R.e.has(id));el.classList.toggle('off',!show);el.classList.toggle('dim',!!R&&!R.e.has(id));el.classList.toggle('on',!!focus&&focus.k==='e'&&focus.id===id)}
+    const show=visE(e)||(R&&R.e.has(id));el.classList.toggle('off',!show);el.classList.toggle('far',!(R&&R.e.has(id))&&!filt.q&&!filt.tipo&&!filt.reg&&e.prio>zb);el.classList.toggle('dim',!!R&&!R.e.has(id));el.classList.toggle('on',!!focus&&focus.k==='e'&&focus.id===id)}
 }
 function buildSub(c){
   const col=SEV[c.severidade].c;
@@ -522,6 +525,8 @@ function renderLists(){
   for(const [ul,n] of [[ulC,nC],[ulE,nE]]){let em=ul.querySelector('.empty');if(!n&&!em){em=document.createElement('li');em.className='empty';em.textContent='Nada com esses filtros.';ul.appendChild(em)}else if(n&&em)em.remove();else if(em)ul.appendChild(em)}
   const regs=[...new Set(cs.map(c=>c.regiao))].sort(),sel=$('#reg'),have=[...sel.options].map(o=>o.value);
   for(const r of regs)if(!have.includes(r)){const o=document.createElement('option');o.value=r;o.textContent=r;sel.appendChild(o)}
+  const ts=[...new Set([...K.e.store.values()].map(e=>e.tipo))].sort(),st=$('#etipo'),ht=[...st.options].map(o=>o.value);
+  for(const t of ts)if(!ht.includes(t)){const o=document.createElement('option');o.value=t;o.textContent=t;st.appendChild(o)}
 }
 function renderIndex(){
   const cs=[...K.c.store.values()];if(!cs.length)return;
@@ -537,9 +542,11 @@ $('#legend').innerHTML=[4,3,2,1].map(s=>`<span><span class="sw" style="backgroun
 $('#sevchips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const s=+b.dataset.s;
   if(filt.sev.has(s)&&filt.sev.size>1){filt.sev.delete(s);b.setAttribute('aria-pressed','false')}else{filt.sev.add(s);b.setAttribute('aria-pressed','true')}flush()});
 $('#reg').addEventListener('change',e=>{filt.reg=e.target.value;flush()});
+$('#etipo').addEventListener('change',e=>{filt.tipo=e.target.value;flush()});
+globe.onZoom(p=>{const b=zbucket(p.altitude);if(b!==zb){zb=b;paint()}});
 let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{filt.q=e.target.value.trim().toLowerCase();flush()},180)});
 for(const [id,key] of [['#borg','org'],['#barm','arm']])$(id).addEventListener('click',e=>{filt[key]=!filt[key];e.currentTarget.setAttribute('aria-pressed',filt[key]);flush()});
-function setTab(t){tab=t;$('#tabC').setAttribute('aria-selected',t==='c');$('#tabE').setAttribute('aria-selected',t==='e');$('#paneC').hidden=t!=='c';$('#paneE').hidden=t!=='e';$('#sevchips').hidden=t!=='c'}
+function setTab(t){tab=t;$('#tabC').setAttribute('aria-selected',t==='c');$('#tabE').setAttribute('aria-selected',t==='e');$('#paneC').hidden=t!=='c';$('#paneE').hidden=t!=='e';$('#sevchips').hidden=t!=='c';$('#etipo').hidden=t!=='e'}
 $('#tabC').addEventListener('click',()=>setTab('c'));$('#tabE').addEventListener('click',()=>setTab('e'));
 function toggleSide(v){const s=$('#side'),on=v??!s.classList.contains('show');s.classList.toggle('show',on);$('#toggle').setAttribute('aria-expanded',on)}
 $('#toggle').addEventListener('click',()=>toggleSide());

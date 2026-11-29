@@ -213,6 +213,13 @@
 "contexto": "Ataques de colonos, frequentemente ao lado de soldados, vêm deslocando comunidades beduínas e de pastores, sobretudo na Área C. Novos postos avançados se multiplicam e o governo segue licitando moradias em assentamentos. Organizações israelenses e a ONU descrevem uma anexação já em curso, mesmo sem declaração formal.",
 "eventos": [
 {
+"data": "2026-08-28",
+"texto": "Rara ofensiva aérea israelense em Jenin mata três combatentes da Jihad Islâmica.",
+"lat": 32.46,
+"lng": 35.3,
+"local": "Jenin"
+},
+{
 "data": "2026-11-04",
 "texto": "Colonos ligados ao grupo Nachala tomam oito casas palestinas em Al-Duyuk al-Tahta.",
 "lat": 31.87,
@@ -257,6 +264,10 @@
 "paises": [],
 "fontes": [
 {
+"n": "Al Jazeera – Jenin",
+"u": "https://aljazeera.com/news/2026/8/28/israeli-strike-kills-three-palestinians-in-west-banks-jenin"
+},
+{
 "n": "FMEP – relatório semanal",
 "u": "https://fmep.org/blog/resourcecat/fmep-settlement-report/"
 },
@@ -269,7 +280,7 @@
 "u": "https://news.un.org/en/story/2026/07/1168045"
 }
 ],
-"atualizado": "2026-11-27T19:50:00Z"
+"atualizado": "2026-11-29T09:40:00Z"
 },
 {
 "id": "libano",
@@ -741,6 +752,20 @@
 "contexto": "O M23, apoiado por Ruanda segundo Kinshasa, EUA e peritos da ONU, controla Goma e outras cidades desde 2025. O acordo-quadro de Doha (nov/2025) e o roteiro de agosto de 2026 instalaram uma missão de verificação do cessar-fogo, mas só parte dos protocolos foi assinada. Em outubro surgiu a Frente para a Refundação da Nação (FRN).",
 "eventos": [
 {
+"data": "2026-11-11",
+"texto": "ADF (Estado Islâmico) mata ao menos 22 e sequestra 10 perto da fronteira com Uganda.",
+"lat": 1.45,
+"lng": 30.05,
+"local": "Ituri"
+},
+{
+"data": "2026-11-06",
+"texto": "Ataque da ADF à aldeia de Cantine deixa ao menos 33 mortos.",
+"lat": 0.49,
+"lng": 29.47,
+"local": "Cantine, Kivu do Norte (aprox.)"
+},
+{
 "data": "2026-11-03",
 "texto": "Chefe da MONUSCO se reúne com líderes da nova coalizão FRN.",
 "lat": -1.68,
@@ -770,6 +795,10 @@
 ],
 "fontes": [
 {
+"n": "Al Jazeera – Cantine",
+"u": "https://aljazeera.com/news/2026/11/6/armed-men-kill-at-least-33-in-village-in-ebola-hit-eastern-drc"
+},
+{
 "n": "Africanews / AP",
 "u": "https://www.africanews.com/amp/2026/11/03/un-peacekeeping-head-meets-leaders-of-rebel-coalition-in-eastern-drc/"
 },
@@ -778,7 +807,7 @@
 "u": "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east"
 }
 ],
-"atualizado": "2026-11-27T19:50:00Z"
+"atualizado": "2026-11-29T09:40:00Z"
 },
 {
 "id": "mali",
@@ -920,6 +949,13 @@
 "contexto": "O ACLED aponta alta de 86% nos eventos jihadistas nas zonas de fronteira entre 2024 e 2025, com o JNIM realizando suas primeiras operações dentro da Nigéria. Os EUA bombardearam alvos do EI em Sokoto em dezembro de 2025. Em abril de 2026, um general morreu em ataque a base em Borno.",
 "eventos": [
 {
+"data": "2026-06-14",
+"texto": "Lakurawa mata 20 no noroeste, perto da fronteira com o Níger.",
+"lat": 12.45,
+"lng": 4.2,
+"local": "Kebbi (aprox.)"
+},
+{
 "data": "2026-04-10",
 "texto": "Jihadistas matam um general e soldados em base no estado de Borno.",
 "lat": 11.85,
@@ -960,6 +996,10 @@
 ],
 "fontes": [
 {
+"n": "Citizen Digital / AFP",
+"u": "https://www.citizen.digital/article/jihadists-kill-20-in-northwest-nigeria-near-niger-border-report-n384612"
+},
+{
 "n": "Guardian Nigeria / ACLED",
 "u": "https://guardian.ng/news/nigeria/national/islamist-militancy-surges-in-nigeria-despite-us-intervention-acled-report/"
 },
@@ -968,7 +1008,7 @@
 "u": "https://www.africanews.com/2026/04/10/nigeria-jihadists-kill-army-general-and-soldiers-in-attack-on-borno-state-base/"
 }
 ],
-"atualizado": "2026-11-27T19:50:00Z"
+"atualizado": "2026-11-29T09:40:00Z"
 },
 {
 "id": "somalia",
@@ -1519,6 +1559,13 @@
 "contexto": "O governo de Daniel Noboa perdeu o referendo de 2025 para uma Constituinte e bases estrangeiras. A fragmentação das gangues após prisões e mortes de chefes alimenta disputas internas, com massacres em prisões e alta de homicídios.",
 "eventos": [
 {
+"data": "2026-11-16",
+"texto": "Operação militar em Montecristi mata suspeito de Los Lobos e apreende 530 pacotes de droga.",
+"lat": -1.05,
+"lng": -80.66,
+"local": "Montecristi, Manabí"
+},
+{
 "data": "2026-11-29",
 "texto": "Eleições locais sob forte esquema de segurança."
 },
@@ -1543,6 +1590,14 @@
 ],
 "fontes": [
 {
+"n": "Teleamazonas",
+"u": "https://www.teleamazonas.com/actualidad/noticias/seguridad/operacion-loco-oviedo-manabi-deja-abatido-media-tonelada-droga-decomisada-133259/"
+},
+{
+"n": "ACLED – Equador",
+"u": "https://acleddata.com/report/pressure-rises-ecuadors-government-rein-escalating-gang-violence"
+},
+{
 "n": "ACLED – América Latina jul/2026",
 "u": "https://acleddata.com/all-analysis-ecuador"
 },
@@ -1551,7 +1606,7 @@
 "u": "https://americasquarterly.org/issue_category/security"
 }
 ],
-"atualizado": "2026-11-27T19:50:00Z"
+"atualizado": "2026-11-29T09:40:00Z"
 },
 {
 "id": "servia",
@@ -1853,6 +1908,17 @@
 "contexto": "Islamabad acusa Cabul de abrigar o TTP e realiza ataques aéreos (Operação Ghazab lil-Haq) desde fevereiro. As conversas no Formato de Moscou fracassaram em outubro, e há relatos de contatos paquistaneses com grupos antitalibãs.",
 "eventos": [
 {
+"data": "2026-11-11",
+"texto": "Ataque reivindicado pelo TTP mata 10 policiais paquistaneses; choques na fronteira desde 29/out."
+},
+{
+"data": "2026-11-01",
+"texto": "Choques em Angoor Adda e perto de Torkham.",
+"lat": 34.12,
+"lng": 71.1,
+"local": "Torkham"
+},
+{
 "data": "2026-11-01",
 "texto": "Confrontos em Angoor Adda e perto de Torkham.",
 "lat": 32.6,
@@ -1896,6 +1962,10 @@
 ],
 "fontes": [
 {
+"n": "FDD Long War Journal – 12/nov",
+"u": "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
+},
+{
 "n": "FDD Long War Journal",
 "u": "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
 },
@@ -1904,7 +1974,7 @@
 "u": "https://asianews.network/?p=312060"
 }
 ],
-"atualizado": "2026-11-27T19:50:00Z"
+"atualizado": "2026-11-29T09:40:00Z"
 },
 {
 "id": "mianmar",
@@ -3390,5 +3460,1078 @@
 "arcos": [],
 "numeros": [],
 "atualizado": "2026-11-27T21:10:00Z"
+},
+{
+"id": "brasil-faccoes",
+"titulo": "Brasil: expansão nacional das facções (PCC, CV, TCP)",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": -23.55,
+"lng": -46.63,
+"local": "São Paulo",
+"resumo": "PCC e CV atuam em praticamente todas as unidades da federação; a Abin lista três facções nacionais e 31 capazes de afetar a segurança de um estado inteiro.",
+"contexto": "O mapa do Ministério da Justiça passou de 72 para 88 organizações criminosas entre 2023 e 2024, quase metade no Nordeste. O TCP cresce como aliado de quem enfrenta o CV. Os EUA designaram PCC e CV como organizações terroristas estrangeiras.",
+"eventos": [
+{
+"data": "2026-06-15",
+"texto": "Em junho, os EUA designam o PCC organização terrorista estrangeira; o CV recebe a mesma classificação."
+},
+{
+"data": "2026-04-13",
+"texto": "Alianças entre PCC, CV e TCP com grupos locais já alcançam 17 estados."
+}
+],
+"atores": [
+"PCC",
+"Comando Vermelho",
+"TCP",
+"Governo federal",
+"Governos estaduais"
+],
+"paises": [
+"Brazil"
+],
+"fontes": [
+{
+"n": "Folha PE – Abin: 3 facções nacionais",
+"u": "https://www.folhape.com.br/noticias/brasil-tem-tres-faccoes-nacionais-e-31-com-impacto-na-seguranca-dos/448883/"
+},
+{
+"n": "Jornal de Brasília – alianças em 17 estados",
+"u": "https://jornaldebrasilia.com.br/noticias/brasil/aliancas-entre-faccoes-criminosas-ja-atingem-17-estados-tcp-se-expande-com-apoio-do-pcc/"
+},
+{
+"n": "Gazeta do Povo – 46 das 88 orcrims no Nordeste",
+"u": "https://www.gazetadopovo.com.br/republica/por-que-46-das-88-organizacoes-criminosas-brasileiras-estao-no-nordeste/"
+},
+{
+"n": "InSight Crime – PCC",
+"u": "https://insightcrime.org/noticias-sobre-crimen-organizado-en-brasil/primer-comando-capital-pcc"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "brasil-rio",
+"titulo": "Rio de Janeiro: guerra do CV contra polícia, milícias e TCP",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": -22.86,
+"lng": -43.27,
+"local": "Complexos do Alemão e da Penha",
+"resumo": "Após a operação mais letal da história do estado (121 mortos em out/2025), novas fases da Operação Contenção continuam; o CV avança sobre áreas de milícia.",
+"contexto": "O CV responde por mais da metade das áreas sob controle armado no Grande Rio. Desde 2022 tomou 19 comunidades de milícias em Jacarepaguá; áreas disputadas tiveram 124 mortes violentas até jun/2026.",
+"eventos": [
+{
+"data": "2026-11-13",
+"texto": "Operação Conexão Baixada prende 9 do CV no Lixão.",
+"lat": -22.79,
+"lng": -43.31,
+"local": "Duque de Caxias"
+},
+{
+"data": "2026-11-03",
+"texto": "Operação da PM na Cidade de Deus.",
+"lat": -22.95,
+"lng": -43.36,
+"local": "Cidade de Deus"
+},
+{
+"data": "2026-08-13",
+"texto": "PM entra em 27 comunidades do CV; 4 mortos e 13 presos."
+},
+{
+"data": "2025-10-28",
+"texto": "Operação Contenção deixa 121 mortos, incluindo policiais.",
+"lat": -22.86,
+"lng": -43.27,
+"local": "Alemão / Penha"
+}
+],
+"atores": [
+"Comando Vermelho",
+"TCP",
+"Milícias",
+"Governo do RJ"
+],
+"paises": [
+"Brazil"
+],
+"fontes": [
+{
+"n": "SBT News – Conexão Baixada",
+"u": "https://sbtnews.sbt.com.br/noticia/brasil/policia-civil-prende-criminosos-em-operacao-contra-o-cv-no-rio"
+},
+{
+"n": "Agência Brasil – 13/ago",
+"u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-08/pm-do-rj-prende-13-em-acao-contra-comando-vermelho-4-morreram"
+},
+{
+"n": "InSight Crime – CV",
+"u": "https://insightcrime.org/?p=2183"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "brasil-bahia",
+"titulo": "Bahia: guerra CV x BDM e alianças com PCC e TCP",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": -12.97,
+"lng": -38.5,
+"local": "Salvador",
+"resumo": "CV (com o Comando da Paz) e o Bonde do Maluco disputam Salvador e o interior; 62% dos municípios baianos tiveram homicídios até maio.",
+"contexto": "O BDM se aliou ao PCC e ao TCP; o CV consolidou presença com o Comando da Paz e o Bonde do Ajeita. Há ainda a Katiara e a dissidência Honda 34 em Juazeiro. A polícia alcançou 70 chefes de facção em 2026.",
+"eventos": [
+{
+"data": "2026-09-15",
+"texto": "Nove apontados como BDM morrem em ação da PM.",
+"lat": -12.89,
+"lng": -38.4,
+"local": "Cajazeiras XI"
+},
+{
+"data": "2026-06-23",
+"texto": "Homicídios em 259 municípios entre janeiro e maio."
+}
+],
+"atores": [
+"Comando Vermelho",
+"Comando da Paz",
+"BDM",
+"PCC",
+"TCP",
+"Katiara"
+],
+"paises": [
+"Brazil"
+],
+"fontes": [
+{
+"n": "Bahia Notícias – facções na Bahia",
+"u": "https://www.bahianoticias.com.br/noticia/306484-faccoes-criminosas-remodelam-violencia-na-bahia-em-meio-a-disputas-territoriais-aliancas-e-transformacoes-internas"
+},
+{
+"n": "Correio – Cajazeiras",
+"u": "https://www.correio24horas.com.br/salvador/nove-homens-sao-mortos-em-operacao-da-pm-em-cajazeiras-0926"
+},
+{
+"n": "Metrópoles – facções aliadas",
+"u": "https://www.metropoles.com/brasil/faccoes-menores-e-aliadas-ao-pcc-e-ao-cv-preocupam-autoridades"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "brasil-ceara",
+"titulo": "Ceará: hegemonia do CV após o fim da GDE",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 2,
+"tendencia": "desescalando",
+"lat": -3.73,
+"lng": -38.52,
+"local": "Fortaleza",
+"resumo": "A facção cearense Guardiões do Estado se extinguiu em 2025 diante do CV; homicídios caíram após a “pacificação” de 30/dez, mas a Massa/TDN ainda resiste em Caucaia.",
+"contexto": "Membros da GDE migraram para o TCP e depois para o CV. Chefes cearenses dão ordens a partir do Rio; os portos de Pecém e Mucuripe tornam o estado estratégico.",
+"eventos": [
+{
+"data": "2026-07-04",
+"texto": "Nove líderes da extinta GDE migram para o CV no presídio de segurança máxima."
+},
+{
+"data": "2026-06-27",
+"texto": "Massa/TDN perde bairros de Caucaia para o CV.",
+"lat": -3.74,
+"lng": -38.65,
+"local": "Caucaia"
+}
+],
+"atores": [
+"Comando Vermelho",
+"Massa/TDN",
+"TCP (remanescente)"
+],
+"paises": [
+"Brazil"
+],
+"fontes": [
+{
+"n": "O Povo – fim da GDE",
+"u": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/09/15/faccoes-no-ceara-ha-um-ano-o-cv-se-expandia-e-a-gde-acabava.html"
+},
+{
+"n": "Diário do Nordeste – Massa x CV",
+"u": "https://diariodonordeste.verdesmares.com.br/seguranca/mapa-das-faccoes-onde-a-massa-ainda-enfrenta-o-cv-no-ceara-1.3773230"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "brasil-amazonia",
+"titulo": "Amazônia Legal: 17 facções e rota da cocaína",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": -3.1,
+"lng": -60.02,
+"local": "Manaus",
+"resumo": "O CV domina mais de um quarto das cidades amazônicas; o PCC está em 90; as duas guerreiam em 43 municípios.",
+"contexto": "Atuam também grupos regionais como Amigos do Estado, Bonde dos 40 e PCM (MA), FTA e UCA (AP), Comando Classe A (PA), Bonde dos 13 (AC), Tropa do Castelar (MT) e Piratas do Solimões, além do Tren de Aragua. O Pará virou hub logístico do tráfico.",
+"eventos": [
+{
+"data": "2026-09-10",
+"texto": "Expansão do CV transforma a Amazônia em grande rota de cocaína para a Europa."
+},
+{
+"data": "2025-11-20",
+"texto": "Facções presentes em 44% dos municípios da região.",
+"lat": -1.46,
+"lng": -48.49,
+"local": "Belém"
+}
+],
+"atores": [
+"Comando Vermelho",
+"PCC",
+"Comando Classe A",
+"FTA",
+"UCA",
+"Bonde dos 40",
+"PCM",
+"Bonde dos 13",
+"Tropa do Castelar"
+],
+"paises": [
+"Brazil"
+],
+"fontes": [
+{
+"n": "InfoMoney – 17 facções na Amazônia",
+"u": "https://www.infomoney.com.br/?p=3110226"
+},
+{
+"n": "Folha PE – facções na Amazônia +32%",
+"u": "https://www.folhape.com.br/noticias/presenca-de-faccoes-criminosas-na-amazonia-cresce-32-em-um-ano/451266/"
+},
+{
+"n": "Metrópoles – guerra em 43 cidades",
+"u": "https://www.metropoles.com/brasil/pcc-e-cv-vivem-guerra-em-43-cidades-da-amazonia-legal-saiba-quais"
+},
+{
+"n": "O Liberal – Pará hub do tráfico",
+"u": "https://www.oliberal.com/politica/para-virou-hub-logistico-do-trafico-de-drogas-na-amazonia-com-comando-vermelho-afirma-gaeco-1.1136313"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "brasil-nordeste",
+"titulo": "Nordeste: facções locais sob avanço do CV",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": -5.79,
+"lng": -35.21,
+"local": "Natal",
+"resumo": "O Sindicato do Crime perde força no RN enquanto o CV ocupa espaço; um fundador da facção potiguar, ligado ao CV, foi preso no Recife em 10/nov.",
+"contexto": "Bahia e Pernambuco têm os cenários mais fragmentados do país. Na Paraíba atuam a Okaida e a Estados Unidos; no Maranhão, PCM e Bonde dos 40; o Sindicato do RN nasceu de uma dissidência do PCC.",
+"eventos": [
+{
+"data": "2026-11-10",
+"texto": "Fundador do Sindicato do Crime preso pela FICCO.",
+"lat": -8.05,
+"lng": -34.88,
+"local": "Recife"
+},
+{
+"data": "2026-08-13",
+"texto": "Operação contra o CV no Maranhão atinge lideranças em quatro estados.",
+"lat": -2.53,
+"lng": -44.3,
+"local": "São Luís"
+}
+],
+"atores": [
+"Sindicato do Crime",
+"Comando Vermelho",
+"PCC",
+"Okaida",
+"PCM",
+"Bonde dos 40"
+],
+"paises": [
+"Brazil"
+],
+"fontes": [
+{
+"n": "Agora RN – Sindicato perde força",
+"u": "https://agorarn.com.br/policia/sindicato-perde-forca-ecv-ocupa-espaco-no-rn/"
+},
+{
+"n": "Portal de Prefeitura – prisão no Recife",
+"u": "https://portaldeprefeitura.com.br/policia/fundador-do-sindicato-do-crime-do-rio-grande-do-norte-e-preso-pela/635778/"
+},
+{
+"n": "Brasil Paralelo – mapa das facções",
+"u": "https://www.brasilparalelo.com.br/noticias/mapa-das-faccoes-veja-todos-os-grupos-que-atuam-no-brasil"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "brasil-sul",
+"titulo": "Sul do Brasil: Os Manos, Bala na Cara e PGC",
+"pais": "Brasil",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 1,
+"tendencia": "estável",
+"lat": -30.03,
+"lng": -51.23,
+"local": "Porto Alegre",
+"resumo": "As facções nacionais não criaram raízes no RS, dominado por Os Manos e Bala na Cara; em SC o PGC, rival do PCC, é alvo de operações.",
+"contexto": "Antibala e Os Abertos disputam o varejo em Porto Alegre; o PCC atua como fornecedor. No Paraná, ao menos 15 facções domésticas controlam o porto de Paranaguá.",
+"eventos": [
+{
+"data": "2026-01-19",
+"texto": "Paranaguá é o terceiro porto em apreensões de cocaína.",
+"lat": -25.52,
+"lng": -48.51,
+"local": "Paranaguá"
+}
+],
+"atores": [
+"Os Manos",
+"Bala na Cara",
+"Antibala",
+"PGC"
+],
+"paises": [
+"Brazil"
+],
+"fontes": [
+{
+"n": "InSight Crime – Rio Grande do Sul",
+"u": "https://insightcrime.org/es/noticias-crimen-organizado-brasil/rio-grande-do-sul-brasil/"
+},
+{
+"n": "SBT News – facções no RS",
+"u": "https://sbtnews.sbt.com.br/noticia/brasil/faccoes-nacionais-nao-criam-raizes-no-rio-grande-do-sul-mas-grupos-locais-mantem-aliancas-e-disputas-por-territorio"
+},
+{
+"n": "CNN Brasil – PGC",
+"u": "https://www.cnnbrasil.com.br/nacional/sul/sc/faccao-aliada-ao-cv-e-rival-do-pcc-e-alvo-de-operacao-em-sc/"
+},
+{
+"n": "Correio Braziliense – avanço de facções (jan/2026)",
+"u": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/01/19/1407bd/pdf/A02-POL-1901-DIG.pdf"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "fronteira-pcc",
+"titulo": "Fronteira Brasil–Paraguai–Bolívia: guerra PCC x CV",
+"pais": "Brasil / Paraguai / Bolívia",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": -22.54,
+"lng": -55.73,
+"local": "Ponta Porã / Pedro Juan Caballero",
+"resumo": "PCC e CV transferiram o centro de suas operações do Paraguai para a Bolívia e disputam corredores fronteiriços com mortes.",
+"contexto": "A Bolívia enviou 250 policiais a San Matías e expulsou 17 chefes das facções; o PCC tenta controlar Santa Rosa del Abuná (Pando). Em MS, a Tropa do Castelar, dissidência do CV aliada ao PCC, domina o escoamento de maconha.",
+"eventos": [
+{
+"data": "2026-08-03",
+"texto": "Bolívia acusa PCC e CV por mortes e envia reforços à fronteira.",
+"lat": -16.36,
+"lng": -58.4,
+"local": "San Matías"
+},
+{
+"data": "2026-08-12",
+"texto": "Membro de facção ligada ao PCC é executado na fronteira paraguaia."
+}
+],
+"atores": [
+"PCC",
+"Comando Vermelho",
+"Tropa do Castelar",
+"Governo boliviano",
+"Senad (Paraguai)"
+],
+"paises": [
+"Paraguay",
+"Bolivia"
+],
+"fontes": [
+{
+"n": "Gazeta do Povo – PCC x CV na Bolívia",
+"u": "https://www.gazetadopovo.com.br/mundo/bolivia-alerta-sobre-guerra-entre-pcc-e-cv-no-pais-e-promete-tolerancia-zero/"
+},
+{
+"n": "Midiamax – Bolívia culpa CV e PCC",
+"u": "https://midiamax.com.br/mundo/2026/bolivia-atribui-culpa-cv-pcc-nove-mortes-territorio-andino/"
+},
+{
+"n": "Correio do Estado – facções em MS",
+"u": "https://correiodoestado.com.br/cidades/em-terceiro-no-ranking-ms-tem-10-das-64-faccoes-criminosas-em-atuacao/452612/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "mexico-sinaloa",
+"titulo": "Sinaloa: guerra Chapitos x Mayiza",
+"pais": "México",
+"regiao": "Américas",
+"categoria": "Conflito armado",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 24.8,
+"lng": -107.39,
+"local": "Culiacán",
+"resumo": "Outubro teve 191 homicídios em Sinaloa, recorde de 2026; Sheinbaum admitiu em 9/nov que o estado não recuperou a paz.",
+"contexto": "A guerra começou em set/2024 após a entrega de “El Mayo” aos EUA e já soma mais de 2.400 homicídios. O vácuo permitiu a expansão do Cártel de Guasave no norte do estado.",
+"eventos": [
+{
+"data": "2026-11-09",
+"texto": "Governo federal anuncia reforço de segurança em Mazatlán.",
+"lat": 23.25,
+"lng": -106.41,
+"local": "Mazatlán"
+}
+],
+"atores": [
+"Los Chapitos",
+"La Mayiza",
+"Exército",
+"CJNG"
+],
+"paises": [
+"Mexico"
+],
+"fontes": [
+{
+"n": "Crónica",
+"u": "https://www.cronica.com.mx/nacional/2026/11/09/sinaloa-no-ha-recuperado-la-paz-gobierno-federal-anuncia-inversion-de-900-mdp-para-reforzar-seguridad/"
+},
+{
+"n": "Expansión – 2.400 homicídios",
+"u": "https://politica.expansion.mx/estados/2026/02/11/mas-de-2-400-homicidios-deja-guerra-entre-los-chapitos-y-los-mayitos-en-sinaloa"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "peru",
+"titulo": "Peru: extorsão e estado de emergência",
+"pais": "Peru",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -12.05,
+"lng": -77.04,
+"local": "Lima",
+"resumo": "O governo de Keiko Fujimori prorrogou o estado de emergência e criou em 3/nov um comando unificado polícia–Forças Armadas contra o crime organizado.",
+"contexto": "O premiê afirmou que 4 em cada 10 peruanos já foram vítimas de extorsão. Há estados de emergência em Lima, Callao, Trujillo, Piura e em áreas do VRAEM.",
+"eventos": [
+{
+"data": "2026-11-03",
+"texto": "Prorrogação por 60 dias e criação do Comando Unificado PNP–FF.AA.",
+"lat": -12.05,
+"lng": -77.04,
+"local": "Lima"
+}
+],
+"atores": [
+"Governo Fujimori",
+"Redes de extorsão",
+"Tren de Aragua"
+],
+"paises": [
+"Peru"
+],
+"fontes": [
+{
+"n": "El Peruano",
+"u": "https://elperuano.pe/noticia/308198-crimen-organizado-gobierno-refuerza-acciones-conjuntas-de-la-policia-y-las-fuerzas-armadas"
+},
+{
+"n": "Primicias",
+"u": "https://www.primicias.ec/internacional/peru-poblacion-victima-extorsion-protestas-lima-107932/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "pandillas-ca",
+"titulo": "Guatemala e Honduras: guerra contra Barrio 18 e MS-13",
+"pais": "Guatemala / Honduras",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 14.63,
+"lng": -90.51,
+"local": "Cidade da Guatemala",
+"resumo": "Depois de motins e da morte de 10 policiais em janeiro, a Guatemala declarou as gangues terroristas; especialistas dizem que as estruturas seguem intactas.",
+"contexto": "A Guatemala fechou 2025 com 3.139 assassinatos (+10%). Guatemala, Honduras e Costa Rica planejam megaprisões no modelo salvadorenho.",
+"eventos": [
+{
+"data": "2026-01-18",
+"texto": "Estado de sítio após motins do Barrio 18 em três presídios.",
+"lat": 14.63,
+"lng": -90.51,
+"local": "Cidade da Guatemala"
+},
+{
+"data": "2026-05-09",
+"texto": "Barrio 18 embosca policiais em Honduras.",
+"lat": 15.5,
+"lng": -88.03,
+"local": "Honduras"
+}
+],
+"atores": [
+"Barrio 18",
+"MS-13",
+"Governo Arévalo",
+"Governo hondurenho"
+],
+"paises": [
+"Guatemala",
+"Honduras"
+],
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://aljazeera.com/news/2026/1/19/guatemalas-president-declares-30-day-state-of-emergency-after-prison-riots"
+},
+{
+"n": "La Opinión",
+"u": "https://laopinion.com/2026/02/19/guatemala-vive-crisis-pandillera-pese-a-descenso-de-homicidios-que-anuncio-su-presidente/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "rosario",
+"titulo": "Argentina: narcoviolência em Rosario",
+"pais": "Argentina",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 1,
+"tendencia": "estável",
+"lat": -32.95,
+"lng": -60.65,
+"local": "Rosario",
+"resumo": "Forças federais ocupam Rosario sob o Plano Bandeira; Los Monos e Los Menores persistem apesar de operações.",
+"contexto": "Em julho, homicídios aleatórios como represália às medidas do governo de Santa Fe levaram ao envio de grupos táticos federais.",
+"eventos": [
+{
+"data": "2026-07-15",
+"texto": "Cidade sitiada por forças federais após onda de ataques.",
+"lat": -32.95,
+"lng": -60.65,
+"local": "Rosario"
+},
+{
+"data": "2026-02-01",
+"texto": "Morte de “Pillín” Bracamonte; Los Menores são suspeitos."
+}
+],
+"atores": [
+"Los Monos",
+"Los Menores",
+"Governo de Santa Fe",
+"Forças federais"
+],
+"paises": [
+"Argentina"
+],
+"fontes": [
+{
+"n": "Última Hora",
+"u": "https://www.ultimahora.com/rosario-epicentro-del-narcotrafico-esta-sitiada-por-fuerzas-de-seguridad"
+},
+{
+"n": "InSight Crime – Los Menores",
+"u": "https://insightcrime.org/news/despite-crackdowns-argentinas-menores-persist/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "caribe-gangues",
+"titulo": "Caribe: gangues em Trinidad e Tobago e Jamaica",
+"pais": "Trinidad e Tobago / Jamaica",
+"regiao": "Américas",
+"categoria": "Crime organizado",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 10.65,
+"lng": -61.51,
+"local": "Port of Spain",
+"resumo": "Estados de emergência sucessivos reduziram confrontos de gangues em Trinidad, que tem mais de 180 grupos; a taxa de homicídios segue alta.",
+"contexto": "As gangues Sixx e Seven se espalham para ilhas vizinhas; armas vindas dos EUA alimentam a violência regional.",
+"eventos": [
+{
+"data": "2026-08-31",
+"texto": "ACLED registra nova queda de 16% nos confrontos entre jan e ago."
+}
+],
+"atores": [
+"Gangues locais",
+"Governo Persad-Bissessar"
+],
+"paises": [
+"Trinidad and Tobago",
+"Jamaica"
+],
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/expert-comment/will-trinidad-and-tobagos-security-gains-outlast-end-state-emergency"
+},
+{
+"n": "Jamaica Observer",
+"u": "https://www.jamaicaobserver.com/2026/06/24/uk-report-claims-180-gangs-operating-trinidad-tobago/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "triplice-fronteira",
+"titulo": "Tríplice Fronteira: redes financeiras do Hezbollah",
+"pais": "Brasil / Paraguai / Argentina",
+"regiao": "Américas",
+"categoria": "Terrorismo",
+"severidade": 1,
+"tendencia": "estável",
+"lat": -25.55,
+"lng": -54.59,
+"local": "Foz do Iguaçu / Ciudad del Este",
+"resumo": "O Hezbollah mantém na região redes de lavagem, contrabando e tráfico que financiam o grupo e o Irã; os EUA oferecem até US$ 10 milhões por informações.",
+"contexto": "A presença remonta aos anos 1980 e às bombas de Buenos Aires. Analistas apontam o uso crescente de “hawala digital”; a queda de Maduro em jan/2026 enfraqueceu o eixo venezuelano.",
+"eventos": [
+{
+"data": "2026-10-16",
+"texto": "Estudo detalha a “hawala digital” do Hezbollah na região."
+}
+],
+"atores": [
+"Hezbollah",
+"Força Quds (Irã)",
+"Brasil",
+"Paraguai",
+"Argentina"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Small Wars Journal",
+"u": "https://smallwarsjournal.com/?p=154432"
+},
+{
+"n": "Diálogo Américas",
+"u": "https://dialogo-americas.com/articles/a-weakened-hezbollah-remains-a-threat-in-latin-america/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ei-siria-iraque",
+"titulo": "Estado Islâmico: “nova fase” na Síria e no Iraque",
+"pais": "Síria / Iraque",
+"regiao": "Oriente Médio",
+"categoria": "Terrorismo",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 34.9,
+"lng": 39.0,
+"local": "Deserto da Badia",
+"resumo": "O EI declarou em fev/2026 uma nova fase contra o governo sírio; ataques às forças de Damasco passaram de 16 em 2025 para 52 no 1º semestre.",
+"contexto": "A ONU estima 10 mil membros nos antigos redutos. A retirada americana do Iraque alimenta temores de vácuo; a Jordânia matou mais de 20 militantes em ataques aéreos no sul da Síria em outubro.",
+"eventos": [
+{
+"data": "2026-10-27",
+"texto": "Jordânia bombardeia o EI no sul da Síria.",
+"lat": 32.6,
+"lng": 36.5,
+"local": "Sul da Síria"
+},
+{
+"data": "2026-02-21",
+"texto": "Porta-voz do EI anuncia “nova fase de operações”."
+}
+],
+"atores": [
+"Estado Islâmico",
+"Governo sírio",
+"SDF",
+"Iraque",
+"Jordânia",
+"EUA"
+],
+"paises": [
+"Syria",
+"Iraq"
+],
+"fontes": [
+{
+"n": "The National",
+"u": "https://www.thenationalnews.com/news/mena/2026/06/26/isis-attacks-against-syrian-forces-rising-sharply-warns-conflict-monitor/"
+},
+{
+"n": "Al-Monitor / Reuters",
+"u": "https://www.al-monitor.com/originals/2026/07/explainer-what-islamic-state-militant-group-jordan-targeted-syria"
+},
+{
+"n": "EUAA – ISIL na Síria",
+"u": "https://www.euaa.europa.eu/syria-security-situation/125-isil"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "europa-jihadismo",
+"titulo": "Europa: terrorismo jihadista de atores isolados",
+"pais": "União Europeia",
+"regiao": "Europa",
+"categoria": "Terrorismo",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 52.52,
+"lng": 13.4,
+"local": "Berlim",
+"resumo": "O ataque à Parada do Orgulho de Berlim (1 morto, 29 feridos) em julho expôs a ameaça de jovens radicalizados online pelo EI.",
+"contexto": "Grupos jihadistas responderam pela maior parte dos ataques e de 70% das prisões por terrorismo na UE em 2025, um terço delas de menores. O EI-Sahel tenta montar um corredor logístico até a Espanha.",
+"eventos": [
+{
+"data": "2026-07-26",
+"texto": "Atacante leal ao EI joga van contra multidão na parada de Berlim.",
+"lat": 52.52,
+"lng": 13.4,
+"local": "Berlim"
+},
+{
+"data": "2026-10-18",
+"texto": "Analistas alertam para corredor Sahel–Espanha do EI.",
+"lat": 40.42,
+"lng": -3.7,
+"local": "Madri"
+}
+],
+"atores": [
+"Estado Islâmico",
+"Al-Qaeda",
+"Europol"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Lawfare",
+"u": "https://www.lawfaremedia.org/article/the-rising-islamic-state-threat-to-europe-and-the-west"
+},
+{
+"n": "AJC / AP – Europol",
+"u": "https://www.ajc.com/news/2026/09/eu-warns-of-a-chilling-new-terror-menace-25-years-after-911-as-online-youths-seek-violent-thrills/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "eua-jihadismo",
+"titulo": "EUA: complôs inspirados pelo Estado Islâmico",
+"pais": "Estados Unidos",
+"regiao": "Américas",
+"categoria": "Terrorismo",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 44.85,
+"lng": -93.24,
+"local": "Mall of America, Minnesota",
+"resumo": "O FBI prendeu um apoiador do EI que planejava um massacre no Mall of America em 24/out; foi o sexto caso ligado ao EI no país em 2026.",
+"contexto": "A inteligência americana considera atores solitários radicalizados o cenário de ataque mais provável; adolescentes dominam os complôs recentes.",
+"eventos": [
+{
+"data": "2026-10-24",
+"texto": "Data escolhida para o ataque frustrado ao Mall of America.",
+"lat": 44.85,
+"lng": -93.24,
+"local": "Bloomington"
+},
+{
+"data": "2026-09-12",
+"texto": "Preso jovem da Pensilvânia que planejava ataque pelo EI.",
+"lat": 40.27,
+"lng": -76.88,
+"local": "Pensilvânia"
+}
+],
+"atores": [
+"Estado Islâmico (inspiração)",
+"FBI"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Long War Journal – Mall of America",
+"u": "https://www.longwarjournal.org/archives/2026/10/fbi-arrests-alleged-islamic-state-supporter-accused-of-plotting-mall-of-america-attack.php"
+},
+{
+"n": "FDD – sexto caso",
+"u": "https://www.fdd.org/analysis/2026/09/15/fbi-arrests-pennsylvania-man-accused-of-plotting-islamic-state-inspired-attack/"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "caxemira",
+"titulo": "Caxemira: grupos jihadistas e tensão Índia–Paquistão",
+"pais": "Índia / Paquistão",
+"regiao": "Ásia-Pacífico",
+"categoria": "Terrorismo",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 34.08,
+"lng": 74.8,
+"local": "Srinagar",
+"resumo": "Um ano após Pahalgam e a Operação Sindoor, a Índia acusou Hafiz Saeed como chefe do Lashkar-e-Taiba e de sua fachada TRF; um ataque letal em agosto foi o primeiro desde 2025.",
+"contexto": "LeT, Jaish-e-Mohammed e Hizbul Mujahideen operam a partir do Paquistão; a Índia acusa Islamabad de apoiá-los, o que o Paquistão nega.",
+"eventos": [
+{
+"data": "2026-08-01",
+"texto": "Primeiro ataque letal na Caxemira desde o massacre de turistas de 2025.",
+"lat": 34.08,
+"lng": 74.8,
+"local": "Srinagar"
+},
+{
+"data": "2026-04-22",
+"texto": "Um ano do ataque de Pahalgam.",
+"lat": 34.01,
+"lng": 75.32,
+"local": "Pahalgam"
+}
+],
+"atores": [
+"Lashkar-e-Taiba / TRF",
+"Jaish-e-Mohammed",
+"Índia",
+"Paquistão"
+],
+"paises": [
+"India",
+"Pakistan"
+],
+"fontes": [
+{
+"n": "Daily Sabah",
+"u": "https://www.dailysabah.com/world/asia-pacific/deadly-assault-in-kashmir-marks-1st-since-2025-tourist-attack/amp"
+},
+{
+"n": "Khaleej Times",
+"u": "https://www.khaleejtimes.com/world/asia/india-pakistan-kashmir-pahalgam-attack-anniversary"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "ira-baluchistao",
+"titulo": "Irã: insurgência baluche sunita no Sistão-Baluchistão",
+"pais": "Irã",
+"regiao": "Oriente Médio",
+"categoria": "Insurgência",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 29.5,
+"lng": 60.86,
+"local": "Zahedan",
+"resumo": "A coalizão JMM, liderada pelo Jaish al-Adl, intensificou ataques em outubro; houve ao menos 37 incidentes armados na província desde janeiro.",
+"contexto": "A minoria baluche sunita denuncia marginalização. O salafista Ansar al-Furqan atua à parte; o Irã executa militantes e ataca bases na fronteira com o Paquistão.",
+"eventos": [
+{
+"data": "2026-10-15",
+"texto": "Cinco ataques da JMM em sete dias.",
+"lat": 29.5,
+"lng": 60.86,
+"local": "Sistão-Baluchistão"
+}
+],
+"atores": [
+"Jaish al-Adl / JMM",
+"Ansar al-Furqan",
+"IRGC"
+],
+"paises": [
+"Iran"
+],
+"fontes": [
+{
+"n": "Long War Journal",
+"u": "https://www.longwarjournal.org/archives/2026/10/insurgent-attacks-surge-in-southeastern-iran.php"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "filipinas-mindanao",
+"titulo": "Filipinas: remanescentes do EI em Mindanao",
+"pais": "Filipinas",
+"regiao": "Ásia-Pacífico",
+"categoria": "Insurgência",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 6.95,
+"lng": 124.42,
+"local": "Maguindanao del Sur",
+"resumo": "Dawlah Islamiyah e BIFF estão muito enfraquecidos, mas uma emboscada matou cinco policiais em março; militares mataram dois do DI-Hassan em 8/nov.",
+"contexto": "Sulu foi declarada livre do Abu Sayyaf; as eleições parlamentares da região autônoma BARMM foram adiadas quatro vezes.",
+"eventos": [
+{
+"data": "2026-11-08",
+"texto": "Dois membros do DI-Hassan mortos em Ampatuan.",
+"lat": 6.84,
+"lng": 124.46,
+"local": "Ampatuan"
+},
+{
+"data": "2026-03-28",
+"texto": "Emboscada do Dawlah Islamiyah mata 5 policiais.",
+"lat": 6.86,
+"lng": 124.43,
+"local": "Shariff Aguak"
+}
+],
+"atores": [
+"Dawlah Islamiyah",
+"BIFF",
+"Forças Armadas das Filipinas"
+],
+"paises": [
+"Philippines"
+],
+"fontes": [
+{
+"n": "Daily Tribune",
+"u": "https://tribune.net.ph/2026/11/08/two-dawlah-islamiyah-hassan-group-members-killed-in-maguindanao-del-sur-operation"
+},
+{
+"n": "Manila Bulletin",
+"u": "https://mb.com.ph/2026/02/16/ph-army-readies-3-infantry-divisions-for-barmm-parliamentary-polls-as-terror-threats-dwindle"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
+},
+{
+"id": "rohingya-fronteira",
+"titulo": "Fronteira Bangladesh–Mianmar: grupos armados rohingya x Arakan Army",
+"pais": "Mianmar / Bangladesh",
+"regiao": "Ásia-Pacífico",
+"categoria": "Conflito armado",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 20.85,
+"lng": 92.37,
+"local": "Maungdaw",
+"resumo": "ARSA, RSO e ARA, alinhados ao regime militar, abriram uma segunda frente contra o Arakan Army enquanto este cerca Sittwe.",
+"contexto": "O Arakan Army acusa oficiais da guarda de fronteira de Bangladesh de apoiar os grupos rohingya, que recrutam nos campos de refugiados.",
+"eventos": [
+{
+"data": "2026-11-06",
+"texto": "Arakan Army enfrenta segunda frente na fronteira.",
+"lat": 20.85,
+"lng": 92.37,
+"local": "Maungdaw"
+},
+{
+"data": "2026-11-10",
+"texto": "Bangladesh confirma conversas com o AA sobre repatriação.",
+"lat": 21.43,
+"lng": 92.01,
+"local": "Cox's Bazar"
+}
+],
+"atores": [
+"ARSA",
+"RSO",
+"ARA",
+"Arakan Army",
+"Junta de Mianmar"
+],
+"paises": [
+"Myanmar",
+"Bangladesh"
+],
+"fontes": [
+{
+"n": "The Irrawaddy",
+"u": "https://www.irrawaddy.com/opinion/guest-column/arakan-army-faces-second-front-at-bangladesh-border.html"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T09:40:00Z"
 }
 ]
