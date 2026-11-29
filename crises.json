@@ -5573,5 +5573,1722 @@
 "arcos": [],
 "numeros": [],
 "atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "mar-somalia",
+"titulo": "Pirataria somali: Golfo de Áden e bacia somali",
+"pais": "Somália / Iêmen (águas internacionais)",
+"regiao": "Mares e oceanos",
+"categoria": "Pirataria",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 10.2,
+"lng": 53.2,
+"local": "Mar Arábico, ao largo de Puntland",
+"resumo": "Piratas somalis fizeram oito sequestros de navios de janeiro a setembro e respondem por 94% dos tripulantes feitos reféns no mundo. Com o fim da monção, voltaram a operar longe da costa.",
+"contexto": "Os grupos usam dhows e pesqueiros sequestrados como navios-mãe para atacar mercantes a centenas de milhas da costa. O JMIC classifica a ameaça como moderada. Puntland mobilizou forças na costa, e a Índia, a UE e outras marinhas patrulham a área.",
+"eventos": [
+{
+"data": "2026-11-16",
+"texto": "Esquife com quatro homens armados se aproxima de um petroleiro no Mar Arábico.",
+"lat": 13.5,
+"lng": 59.0,
+"local": "Mar Arábico"
+},
+{
+"data": "2026-11-02",
+"texto": "Marinha indiana liberta o dhow iraniano AZINI após 48 horas de operação; os 23 a bordo estão salvos.",
+"lat": 10.4,
+"lng": 55.5,
+"local": "Mar Arábico"
+},
+{
+"data": "2026-10-29",
+"texto": "12 piratas sequestram o dhow iraniano AZINI a ~185 milhas náuticas a leste de Bandarbeyla.",
+"lat": 9.5,
+"lng": 53.9,
+"local": "A leste de Bandarbeyla"
+},
+{
+"data": "2026-08-22",
+"texto": "Piratas sequestram o petroleiro Asana a ~120 km a sudoeste de al-Mukalla (Iêmen).",
+"lat": 13.9,
+"lng": 48.3,
+"local": "Golfo de Áden"
+},
+{
+"data": "2026-08-19",
+"texto": "Sequestro do cargueiro Lutuf, de bandeira de Camarões, com 10 tripulantes.",
+"lat": 7.0,
+"lng": 49.6,
+"local": "Costa somali"
+},
+{
+"data": "2026-07-06",
+"texto": "OMI pede a libertação de 44 marinheiros mantidos em águas somalis."
+}
+],
+"numeros": [
+{
+"v": "8",
+"r": "navios sequestrados (jan–set)"
+},
+{
+"v": "94%",
+"r": "dos reféns marítimos do mundo"
+},
+{
+"v": "22",
+"r": "tripulantes no Asana (out)"
+}
+],
+"atores": [
+"Grupos de Ação Pirata",
+"Puntland",
+"Marinha da Índia",
+"EUNAVFOR Atalanta",
+"UKMTO/JMIC"
+],
+"arcos": [
+{
+"de": [
+9.5,
+50.8
+],
+"para": [
+13.5,
+59.0
+],
+"r": "Alcance dos esquifes a partir de Puntland"
+},
+{
+"de": [
+7.0,
+49.4
+],
+"para": [
+13.9,
+48.3
+],
+"r": "Rota até o Golfo de Áden"
+}
+],
+"fontes": [
+{
+"n": "ICC/IMB – 9 meses de 2026",
+"u": "https://iccwbo.org/news-publications/news/maritime-piracy-incidents-remain-at-historic-lows-despite-somali-piracy-concerns/"
+},
+{
+"n": "MarineLink – AZINI",
+"u": "https://www.marinelink.com/amp/news/maritime/dhow"
+},
+{
+"n": "gCaptain – Mar Arábico",
+"u": "https://gcaptain.com/armed-skiff-approaches-tanker-far-out-in-arabian-sea/"
+},
+{
+"n": "AP / ABC – Asana",
+"u": "https://abcnews.com/International/wireStory/somali-pirates-hijack-oil-tanker-off-yemen-latest-135860915"
+},
+{
+"n": "Canberra Times / AP",
+"u": "https://www.canberratimes.com.au/story/9335342/somali-pirates-hijack-oil-tanker-off-yemen/"
+},
+{
+"n": "News of Bahrain",
+"u": "https://www.newsofbahrain.com/en/article/somali-piracy-threatens-global-shipping"
+},
+{
+"n": "ONU – OMI",
+"u": "https://www.globalsecurity.org/military/library/news/2026/07/mil-260706-unnews04.htm"
+}
+],
+"paises": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "estreito-singapura",
+"titulo": "Estreito de Singapura: nova onda de assaltos a navios",
+"pais": "Indonésia / Singapura (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Pirataria",
+"severidade": 2,
+"tendencia": "escalando",
+"lat": 1.1,
+"lng": 103.85,
+"local": "Canal Phillip, Estreito de Singapura",
+"resumo": "Três navios foram abordados em nove dias no início de novembro, na faixa leste do esquema de separação de tráfego, em águas indonésias. Um tripulante ficou ferido.",
+"contexto": "Os ladrões costumam levar peças de motor. Mesmo com a queda de 2026, todos os 28 casos do ano no estreito ocorreram ali; em 54% das abordagens os invasores mostraram armas.",
+"eventos": [
+{
+"data": "2026-11-02",
+"texto": "Tripulante ferido por invasores armados a bordo de um graneleiro.",
+"lat": 1.12,
+"lng": 103.9,
+"local": "Estreito de Singapura"
+},
+{
+"data": "2026-10-25",
+"texto": "Seis ladrões armados amarram um marinheiro em rebocador ao largo de Pulau Nongsa.",
+"lat": 1.2,
+"lng": 104.1,
+"local": "Pulau Nongsa"
+},
+{
+"data": "2026-03-19",
+"texto": "ReCAAP emite alerta após três assaltos no Canal Phillip."
+}
+],
+"numeros": [
+{
+"v": "28",
+"r": "assaltos no estreito em 2026"
+},
+{
+"v": "54%",
+"r": "com invasores armados"
+},
+{
+"v": "50",
+"r": "incidentes na Ásia (jan–set)"
+}
+],
+"atores": [
+"Gangues de Batam e Riau",
+"ReCAAP ISC",
+"Marinha de Singapura",
+"Polícia de Riau"
+],
+"fontes": [
+{
+"n": "Seatrade Maritime",
+"u": "https://www.seatrade-maritime.com/piracy/crew-member-injured-in-singapore-strait-ship-robbery"
+},
+{
+"n": "Marine Insight",
+"u": "https://www.marineinsight.com/one-of-the-worlds-busiest-shipping-lanes-sees-three-robberies-in-eight-days/"
+},
+{
+"n": "Safety4Sea – ReCAAP",
+"u": "https://safety4sea.com/recaap-isc-one-incident-of-armed-robbery-20-26-october/"
+},
+{
+"n": "Baird Maritime – ReCAAP",
+"u": "https://www.bairdmaritime.com/security/incidents/piracy/asian-piracy-incidents-fall-2026"
+}
+],
+"arcos": [],
+"paises": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "golfo-guine",
+"titulo": "Golfo da Guiné: pirataria em mínima histórica, sequestros persistem",
+"pais": "Nigéria / Gabão / São Tomé (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Pirataria",
+"severidade": 2,
+"tendencia": "desescalando",
+"lat": 2.5,
+"lng": 6.5,
+"local": "Golfo da Guiné",
+"resumo": "Só dois incidentes foram registrados de janeiro a setembro, nenhum no 3º trimestre. Ainda assim, piratas sequestraram tripulantes no Gabão e passageiros na Nigéria.",
+"contexto": "Os países costeiros e parceiros europeus reforçaram as patrulhas. Analistas alertam que a queda não significa o fim das redes de financiadores no Delta do Níger.",
+"eventos": [
+{
+"data": "2026-03-08",
+"texto": "16 passageiros sequestrados de uma embarcação sem bandeira; a Marinha nigeriana os resgata.",
+"lat": 4.4,
+"lng": 7.2,
+"local": "Delta do Níger"
+},
+{
+"data": "2026-01-10",
+"texto": "Piratas abordam um arrastão em águas do Gabão e sequestram nove marinheiros.",
+"lat": 0.4,
+"lng": 9.2,
+"local": "Gabão"
+}
+],
+"numeros": [
+{
+"v": "2",
+"r": "incidentes (jan–set)"
+},
+{
+"v": "21",
+"r": "incidentes em 2025"
+}
+],
+"atores": [
+"Piratas do Delta do Níger",
+"Marinha da Nigéria",
+"Marinha do Gabão"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Maritime Executive",
+"u": "https://maritime-executive.com/index.php/article/maritime-piracy-in-2026-fell-to-1992-levels-despite-somalia-yemen-surge"
+},
+{
+"n": "EUA – MARAD 2026-009",
+"u": "https://www.maritime.dot.gov/msci/2026-009-gulf-guinea-piracyarmed-robberykidnapping-ransom"
+},
+{
+"n": "TRT Afrika",
+"u": "https://www.trtafrika.com/article/eb166bcaa6b9"
+},
+{
+"n": "ICC/IMB – 2025",
+"u": "https://iccwbo.org/news-publications/report/global-maritime-piracy-and-armed-robbery-increased-in-2025/"
+}
+],
+"arcos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "ormuz-navegacao",
+"titulo": "Ormuz: guerra contra a navegação comercial",
+"pais": "Irã / Omã / EAU (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Guerra naval",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 26.55,
+"lng": 56.4,
+"local": "Estreito de Ormuz",
+"resumo": "O Irã atacou ao menos 34 navios comerciais em outubro, recorde desde o início da guerra. Em novembro os ataques continuam quase diariamente, e os EUA também atingem navios que furam seu bloqueio.",
+"contexto": "EUA e Irã reivindicam o controle do estreito. Washington opera um sistema de comboios com parceiros árabes; o tráfego segue abaixo do nível pré-guerra, mas o petróleo ainda passa (cerca de 11 milhões de barris/dia em outubro).",
+"eventos": [
+{
+"data": "2026-11-07",
+"texto": "Tripulação abandona petroleiro em Ormuz; os EUA atingem um graneleiro no Golfo de Omã. Oitavo navio atacado pelo Irã no mês.",
+"lat": 25.3,
+"lng": 57.6,
+"local": "Golfo de Omã"
+},
+{
+"data": "2026-11-05",
+"texto": "JMIC registra quatro ataques no estreito em 96 horas."
+},
+{
+"data": "2026-11-01",
+"texto": "Petroleiro atingido por dois projéteis no Golfo Pérsico.",
+"lat": 26.9,
+"lng": 52.5,
+"local": "Golfo Pérsico"
+},
+{
+"data": "2026-10-17",
+"texto": "Dois navios atingidos por minas navais na mesma semana.",
+"lat": 26.5,
+"lng": 56.4,
+"local": "Estreito de Ormuz"
+}
+],
+"numeros": [
+{
+"v": "34+",
+"r": "navios atacados em outubro"
+},
+{
+"v": "8",
+"r": "ataques de 1 a 7 de nov"
+},
+{
+"v": "24",
+"r": "mortes confirmadas de marinheiros"
+}
+],
+"atores": [
+"IRGC",
+"CENTCOM",
+"UKMTO/JMIC",
+"Omã"
+],
+"paises": [
+"Iran",
+"Oman"
+],
+"arcos": [
+{
+"de": [
+27.18,
+56.27
+],
+"para": [
+25.3,
+57.6
+],
+"r": "Ataques iranianos a partir de Bandar Abbas"
+}
+],
+"fontes": [
+{
+"n": "Seatrade – outubro",
+"u": "https://www.seatrade-maritime.com/security/what-is-iran-s-aim-with-accelerated-attacks-on-shipping-"
+},
+{
+"n": "Seatrade – 8/nov",
+"u": "https://www.seatrade-maritime.com/security/crew-abandon-tanker-in-hormuz-us-strikes-bulker-in-gulf-of-oman"
+},
+{
+"n": "Gulf News – JMIC",
+"u": "https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866"
+},
+{
+"n": "gCaptain",
+"u": "https://gcaptain.com/new-wave-of-attacks-hits-tankers-and-lng-carrier-in-strait-of-hormuz-and-persian-gulf/"
+},
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/10/17/us-and-iran-both-claim-control-of-strait-of-hormuz-amid-attacks-on-vessels"
+},
+{
+"n": "Kyiv/NV – mortes",
+"u": "https://english.nv.ua/nation/drone-strikes-ukraine-bound-ship-in-romanian-waters-50659248.html"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "mar-vermelho",
+"titulo": "Mar Vermelho e Bab el-Mandeb: campanha naval houthi",
+"pais": "Iêmen (águas) / Eritreia / Djibuti",
+"regiao": "Mares e oceanos",
+"categoria": "Guerra naval",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 13.2,
+"lng": 42.9,
+"local": "Estreito de Bab el-Mandeb",
+"resumo": "Os Houthis retomaram em julho os ataques a navios ligados à Arábia Saudita: foram 12 ataques ou tentativas desde então. Em novembro não houve incidentes recentes, mas a ameaça segue alta.",
+"contexto": "A campanha começou em 2023 com o sequestro do Galaxy Leader e já atingiu mais de 100 navios. As travessias de Suez sobem (1.338 em outubro), mas ainda estão abaixo das cerca de 2.000 mensais de 2023.",
+"eventos": [
+{
+"data": "2026-11-12",
+"texto": "Lloyd’s List: sem incidentes recentes; travessias pelo estreito sul subiram 17% em outubro."
+},
+{
+"data": "2026-08-12",
+"texto": "Seis mortos em ataque houthi a um navio em Bab el-Mandeb, segundo o governo iemenita.",
+"lat": 12.6,
+"lng": 43.3,
+"local": "Bab el-Mandeb"
+},
+{
+"data": "2026-07-22",
+"texto": "Houthis reivindicam ataque a dois petroleiros sauditas.",
+"lat": 15.0,
+"lng": 41.8,
+"local": "Sul do Mar Vermelho"
+}
+],
+"numeros": [
+{
+"v": "12",
+"r": "ataques desde julho"
+},
+{
+"v": "1.338",
+"r": "travessias de Suez em outubro"
+}
+],
+"atores": [
+"Houthis",
+"Arábia Saudita",
+"EUNAVFOR Aspides",
+"CENTCOM"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+14.8,
+42.95
+],
+"para": [
+12.6,
+43.3
+],
+"r": "Mísseis e drones a partir de Hodeida"
+}
+],
+"fontes": [
+{
+"n": "Africa Center",
+"u": "https://africacenter.org/spotlight/2026-houthi-red-sea-threats/"
+},
+{
+"n": "Lloyd’s List Intelligence",
+"u": "https://www.lloydslistintelligence.com/resources/blog/red-sea-brief---12-november-2026"
+},
+{
+"n": "Al Jazeera – 12/ago",
+"u": "https://www.aljazeera.com/news/2026/8/12/six-killed-in-houthi-attack-on-bab-al-mandeb-ship-yemens-government-says"
+},
+{
+"n": "gCaptain – histórico",
+"u": "https://gcaptain.com/red-sea-corridor-slips-back-into-crisis-as-houthi-threats-resurface/"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "mar-negro",
+"titulo": "Mar Negro: a rota marítima mais perigosa do mundo",
+"pais": "Ucrânia / Rússia / Romênia / Bulgária / Turquia (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Guerra naval",
+"severidade": 4,
+"tendencia": "escalando",
+"lat": 44.0,
+"lng": 31.5,
+"local": "Mar Negro",
+"resumo": "Drones aéreos e navais atingiram 570 navios no Mar Negro em 2026, com ao menos 40 marinheiros mortos. Desde outubro a Rússia intensificou ataques perto da Romênia e da Bulgária; a Ucrânia ataca petroleiros da frota sombra.",
+"contexto": "Os ataques se espalharam para o sul e para longe da costa: no 3º trimestre houve 29 fora da antiga área de risco. A Ucrânia começou em julho uma campanha contra petroleiros, e o risco passou a atingir graneleiros, porta-contêineres e ro-ros.",
+"eventos": [
+{
+"data": "2026-11-14",
+"texto": "Drones atingem três navios perto do canal de Sulina; a Romênia aciona caças duas vezes.",
+"lat": 45.15,
+"lng": 29.75,
+"local": "Canal de Sulina"
+},
+{
+"data": "2026-10-28",
+"texto": "O porta-contêineres Contship Jet afunda após ataque de drones navais ao largo da Bulgária.",
+"lat": 42.8,
+"lng": 28.4,
+"local": "Costa búlgara"
+},
+{
+"data": "2026-10-25",
+"texto": "Financial Times chama o Mar Negro de rota marítima mais perigosa do mundo."
+}
+],
+"numeros": [
+{
+"v": "570",
+"r": "navios atacados em 2026"
+},
+{
+"v": "40+",
+"r": "marinheiros mortos"
+},
+{
+"v": "29",
+"r": "ataques fora da antiga área de risco (T3)"
+}
+],
+"atores": [
+"Forças russas",
+"Marinha/SBU da Ucrânia",
+"Romênia",
+"Bulgária",
+"Turquia",
+"OTAN"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+44.6,
+33.5
+],
+"para": [
+45.15,
+29.75
+],
+"r": "Drones russos a partir da Crimeia"
+},
+{
+"de": [
+46.5,
+30.7
+],
+"para": [
+44.7,
+37.8
+],
+"r": "Drones navais ucranianos contra Novorossiysk"
+}
+],
+"fontes": [
+{
+"n": "Reuters / gCaptain",
+"u": "https://gcaptain.com/three-ships-struck-by-drones-in-black-sea-near-romanian-shipping-canal/"
+},
+{
+"n": "NV – 570 navios",
+"u": "https://english.nv.ua/nation/drone-strikes-ukraine-bound-ship-in-romanian-waters-50659248.html"
+},
+{
+"n": "Seatrade – Ambrey",
+"u": "https://seatrade-maritime.com/security/drones-and-usvs-replace-mines-as-black-sea-s-floating-hazard"
+},
+{
+"n": "CNN / KEYT",
+"u": "https://keyt.com/news/national-world/cnn-world/2026/11/02/russian-drone-attacks-turn-the-black-sea-into-the-worlds-deadliest-waterway/"
+},
+{
+"n": "TimesLive / Reuters",
+"u": "https://www.timeslive.co.za/news/world/2026-11-15-three-more-merchant-ships-struck-by-drones-in-black-sea/"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "baltico-sombra",
+"titulo": "Báltico e Mar do Norte: frota sombra e sabotagem submarina",
+"pais": "Finlândia / Estônia / Letônia / Suécia (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Sabotagem submarina",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 58.6,
+"lng": 21.0,
+"local": "Mar Báltico",
+"resumo": "A frota sombra russa, além de driblar sanções do petróleo, é apontada como plataforma de guerra híbrida: cabos danificados por âncoras e drones de reconhecimento sobre bases e aeroportos.",
+"contexto": "A Ucrânia documentou 1.392 navios da frota sombra, que levam até 80% do petróleo russo exportado por mar. A OTAN criou a patrulha Baltic Sentry depois que o Eagle S cortou cinco cabos no Natal de 2024. A ACLED prevê mais incidentes nos próximos dois anos.",
+"eventos": [
+{
+"data": "2026-05-22",
+"texto": "ACLED: frota sombra é ameaça híbrida sustentada no Báltico e no Mar do Norte."
+},
+{
+"data": "2026-01-26",
+"texto": "Cabo de fibra óptica entre a Letônia e Gotland apresenta falha; OTAN e polícia investigam.",
+"lat": 57.2,
+"lng": 19.6,
+"local": "Entre Ventspils e Gotland"
+},
+{
+"data": "2026-01-15",
+"texto": "13 países europeus e a Islândia alertam contra a interferência de GPS nas rotas do Báltico e do Mar do Norte."
+}
+],
+"numeros": [
+{
+"v": "1.392",
+"r": "navios da frota sombra (Ucrânia)"
+},
+{
+"v": "80%",
+"r": "do petróleo russo exportado por mar"
+}
+],
+"atores": [
+"Frota sombra russa",
+"Baltic Sentry (OTAN)",
+"Finlândia",
+"Suécia",
+"Estônia"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+59.88,
+29.9
+],
+"para": [
+56.0,
+10.5
+],
+"r": "Rota da frota sombra (Primorsk → estreitos dinamarqueses)"
+}
+],
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/report/russias-shadow-fleet-presents-sustained-hybrid-war-threat-sea"
+},
+{
+"n": "Pravda.ua",
+"u": "https://pravda.com.ua/eng/news/2026/05/22/8035919/"
+},
+{
+"n": "Malay Mail – cronologia",
+"u": "https://www.malaymail.com/news/world/2026/01/06/baltic-sea-cable-sabotage-timeline-from-nord-stream-to-2026-whos-behind-the-attacks/204485"
+},
+{
+"n": "Foreign Policy",
+"u": "https://foreignpolicy.com/2026/01/16/baltic-cable-cutting-russia-trump-greenland/"
+},
+{
+"n": "GPS World",
+"u": "https://www.gpsworld.com/?p=115490"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "ataques-lanchas-eua",
+"titulo": "Caribe e Pacífico Oriental: ataques dos EUA a lanchas do narcotráfico",
+"pais": "Águas da Colômbia, Venezuela, Equador e América Central",
+"regiao": "Mares e oceanos",
+"categoria": "Guerra naval",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 9.0,
+"lng": -86.0,
+"local": "Pacífico Oriental",
+"resumo": "Em um ano de campanha (Operação Southern Spear), ao menos 230 pessoas morreram em ataques militares dos EUA a barcos acusados de levar drogas. O governo apresentou poucas provas.",
+"contexto": "Washington chama os mortos de “narcoterroristas”; especialistas questionam a legalidade. No Equador, pescadores relatam barcos afundados e tripulantes desaparecidos: o pesqueiro Fiorella sumiu com oito homens em janeiro.",
+"eventos": [
+{
+"data": "2026-09-09",
+"texto": "Ataque a uma lancha no Caribe mata três; a campanha completa um ano com 230+ mortos.",
+"lat": 13.5,
+"lng": -71.0,
+"local": "Caribe"
+},
+{
+"data": "2026-03-26",
+"texto": "O pesqueiro equatoriano Don Maca é atacado e afundado; 20 tripulantes são capturados.",
+"lat": -0.5,
+"lng": -84.0,
+"local": "Pacífico, a oeste de Manta"
+},
+{
+"data": "2026-01-20",
+"texto": "O pesqueiro Fiorella, de Jaramijó, é atacado; oito tripulantes seguem desaparecidos.",
+"lat": -1.0,
+"lng": -83.0,
+"local": "Pacífico Oriental"
+}
+],
+"numeros": [
+{
+"v": "230+",
+"r": "mortos em ataques a barcos"
+},
+{
+"v": "67",
+"r": "ataques até ago/2026"
+}
+],
+"atores": [
+"SOUTHCOM",
+"Guarda Costeira dos EUA",
+"Pescadores do Equador",
+"Cartéis"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+25.81,
+-80.35
+],
+"para": [
+9.0,
+-86.0
+],
+"r": "Operações do SOUTHCOM no Pacífico"
+},
+{
+"de": [
+25.81,
+-80.35
+],
+"para": [
+13.5,
+-71.0
+],
+"r": "Operações no Caribe"
+}
+],
+"fontes": [
+{
+"n": "USNI News – 1 ano",
+"u": "https://news.usni.org/?p=125087"
+},
+{
+"n": "PBS – 67 ataques",
+"u": "https://pbs.org/newshour/nation/u-s-forces-strike-vessel-in-pacific-killing-2-accused-of-trafficking-drugs"
+},
+{
+"n": "Rio Times – pescadores",
+"u": "https://www.riotimesonline.com/ecuador-fishermen-drone-attacks-southern-spear-may-2026/"
+},
+{
+"n": "Al Jazeera – Southern Spear",
+"u": "https://www.aljazeera.com/news/2026/2/17/us-kills-11-people-in-three-strikes-on-alleged-drug-trafficking-vessels"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "narco-maritimo",
+"titulo": "Rotas marítimas da cocaína: narcossubmarinos e portos",
+"pais": "Colômbia / Equador / Brasil / México → EUA, Europa e África",
+"regiao": "Mares e oceanos",
+"categoria": "Crime marítimo",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 10.0,
+"lng": -35.0,
+"local": "Atlântico (corredor América do Sul–Europa)",
+"resumo": "Cartéis usam semissubmersíveis — alguns não tripulados e com Starlink — para cruzar o Pacífico e o Atlântico. Nos portos, a cocaína vai escondida em contêineres e no casco dos navios.",
+"contexto": "Em Santos, o maior porto do hemisfério sul, as apreensões de 2026 já passavam de uma tonelada em maio; o PCC esconde droga em caixas de mar para driblar a fiscalização. Os EUA apreenderam cerca de 112 toneladas no Pacífico Oriental desde agosto de 2025.",
+"eventos": [
+{
+"data": "2026-11-10",
+"texto": "BBC Brasil: cocaína escondida em casco de navios em portos brasileiros já soma seis vezes o volume do ano anterior.",
+"lat": -23.96,
+"lng": -46.3,
+"local": "Porto de Santos"
+},
+{
+"data": "2026-05-10",
+"texto": "PF, Receita e Marinha acham 341 kg no casco do navio Green K-Max 1 em Santos.",
+"lat": -23.96,
+"lng": -46.3,
+"local": "Porto de Santos"
+},
+{
+"data": "2026-02-24",
+"texto": "Guarda Costeira dos EUA intercepta narcossubmarino no Pacífico Oriental; quatro presos.",
+"lat": 5.0,
+"lng": -90.0,
+"local": "Pacífico Oriental"
+},
+{
+"data": "2026-02-19",
+"texto": "Marinha do México apreende narcossubmarino com ~4 t a 250 milhas de Manzanillo.",
+"lat": 15.0,
+"lng": -104.5,
+"local": "Ao sul de Manzanillo"
+},
+{
+"data": "2026-01-30",
+"texto": "Narcossubmarino com 6,5 t interceptado a ~500 milhas ao sul dos Açores.",
+"lat": 30.5,
+"lng": -27.0,
+"local": "Atlântico, ao sul dos Açores"
+}
+],
+"numeros": [
+{
+"v": "6,5 t",
+"r": "maior carga num submarino (Açores)"
+},
+{
+"v": "~112 t",
+"r": "apreendidas pelos EUA no Pacífico"
+}
+],
+"atores": [
+"PCC",
+"Clã do Golfo",
+"’Ndrangheta",
+"Los Choneros",
+"Cartéis mexicanos"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+1.8,
+-78.8
+],
+"para": [
+15.0,
+-104.5
+],
+"r": "Pacífico: Colômbia/Equador → México"
+},
+{
+"de": [
+-23.96,
+-46.3
+],
+"para": [
+38.7,
+-27.2
+],
+"r": "Atlântico: Brasil → Açores/Europa"
+},
+{
+"de": [
+-23.96,
+-46.3
+],
+"para": [
+9.5,
+-13.7
+],
+"r": "Santos → África Ocidental"
+},
+{
+"de": [
+9.0,
+-76.0
+],
+"para": [
+36.5,
+-6.3
+],
+"r": "Caribe colombiano → Península Ibérica"
+}
+],
+"fontes": [
+{
+"n": "Small Wars Journal – Açores",
+"u": "https://smallwarsjournal.com/2026/01/30/narco-sub-seized-azores-520m-cocaine/"
+},
+{
+"n": "IBTimes – México",
+"u": "https://www.ibtimes.co.uk/mexican-navy-seizes-narco-submarine-cocaine-1781556"
+},
+{
+"n": "The Watch",
+"u": "https://thewatch-journal.com/?p=8262"
+},
+{
+"n": "Marinha do Brasil – Santos",
+"u": "https://www.marinha.mil.br/com8dn/node/239"
+},
+{
+"n": "A Gazeta / BBC Brasil",
+"u": "https://www.agazeta.com.br/mundo/o-novo-esconderijo-da-cocaina-no-porto-de-santos-1126"
+},
+{
+"n": "Yahoo / AFP – Starlink",
+"u": "https://www.yahoo.com/news/drone-narco-sub-equipped-starlink-102921451.html"
+},
+{
+"n": "SeafoodSource",
+"u": "https://www.seafoodsource.com/news/attacks-on-ecuadorian-fishers-in-early-2026-continue-to-leave-more-questions-than-answers"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "equador-mar",
+"titulo": "Costa do Equador: pirataria contra pescadores e recrutamento pelo narco",
+"pais": "Equador",
+"regiao": "Mares e oceanos",
+"categoria": "Pirataria",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": -1.6,
+"lng": -81.2,
+"local": "Costa de Manabí e Golfo de Guayaquil",
+"resumo": "Ao menos 80 pescadores sumiram em Manabí em um ano. Los Choneros e Los Lobos recrutam pescadores à força para levar cocaína, e piratas atacam barcos para roubar motores e cargas.",
+"contexto": "Os pequenos portos de Manabí viraram polo da cocaína. Pescadores ficam entre as ameaças dos cartéis e os ataques militares dos EUA. No Golfo de Guayaquil, piratas também saqueiam contêineres de navios.",
+"eventos": [
+{
+"data": "2026-10-08",
+"texto": "Cinco pescadores mortos a tiros em alto-mar; o barco volta a Posorja com um sobrevivente.",
+"lat": -2.85,
+"lng": -80.6,
+"local": "Ao largo de Posorja"
+},
+{
+"data": "2026-08-15",
+"texto": "Reuters: cartéis extorquem e recrutam pescadores de Jaramijó e Manta.",
+"lat": -0.95,
+"lng": -80.63,
+"local": "Jaramijó"
+}
+],
+"numeros": [
+{
+"v": "80+",
+"r": "pescadores desaparecidos em Manabí"
+}
+],
+"atores": [
+"Los Choneros",
+"Los Lobos",
+"Marinha do Equador"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Reuters / MarineLink",
+"u": "https://www.marinelink.com/news/cartel-threats-us-airstrikes-ecuador-542139"
+},
+{
+"n": "KCH – Posorja",
+"u": "https://kchcomunicacion.com/?p=558258"
+},
+{
+"n": "Focus Malaysia / InSight",
+"u": "https://focusmalaysia.my/?p=237946"
+}
+],
+"arcos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "haiti-baia",
+"titulo": "Haiti: gangues praticam pirataria na baía de Porto Príncipe",
+"pais": "Haiti",
+"regiao": "Mares e oceanos",
+"categoria": "Pirataria",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 18.62,
+"lng": -72.55,
+"local": "Baía de Porto Príncipe / Golfo de Gonâve",
+"resumo": "Com as estradas nas mãos das gangues, o mar virou a linha vital do comércio — e as gangues passaram a sequestrar barcos, cobrar pedágio e atacar até a Guarda Costeira.",
+"contexto": "O escritório da ONU aponta que as gangues usam rotas marítimas para mover drogas impunemente, além de extorquir e roubar barcos. O porto da capital recebe 80% da carga do país.",
+"eventos": [
+{
+"data": "2025-12-23",
+"texto": "Patrulha da Guarda Costeira que escoltava 13 veleiros rumo a La Gonâve é atacada perto de Gressier.",
+"lat": 18.55,
+"lng": -72.53,
+"local": "Gressier"
+}
+],
+"atores": [
+"Viv Ansanm",
+"Guarda Costeira do Haiti",
+"GSF"
+],
+"paises": [],
+"fontes": [
+{
+"n": "AyiboPost",
+"u": "https://ayibopost.com/?p=66078"
+},
+{
+"n": "Le Nouvelliste",
+"u": "https://lenouvelliste.com/en/article/262824/several-suspected-bandits-killed-in-maritime-clashes-with-the-coast-guard"
+},
+{
+"n": "Maritime Executive",
+"u": "https://news.maritime-executive.com/article/haitian-gangs-are-setting-up-shop-for-seaborne-drug-smuggling"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "amazonia-rios",
+"titulo": "Amazônia: piratas dos rios (“ratos d’água”)",
+"pais": "Brasil (Pará, Amazonas)",
+"regiao": "Mares e oceanos",
+"categoria": "Pirataria",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -1.68,
+"lng": -50.48,
+"local": "Estreito de Breves, Marajó",
+"resumo": "Quadrilhas armadas atacam balsas de combustível, barcos de passageiros e ribeirinhos. O Estreito de Breves, no Marajó, é a “área vermelha”; transportadoras só navegam com escolta.",
+"contexto": "Os piratas cercam as balsas em barcos rápidos, sobem armados e roubam combustível e carga. Os ataques se concentram no Pará (Baía do Guajará e Marajó) e nos rios Solimões e Madeira. Em 2025 foi roubado cerca de 1 milhão de litros de combustível.",
+"eventos": [
+{
+"data": "2026-02-19",
+"texto": "Marinha inspeciona mais de 4,2 mil embarcações na Amazônia Ocidental (Operação NAVSEG).",
+"lat": -3.13,
+"lng": -60.02,
+"local": "Manaus"
+}
+],
+"numeros": [
+{
+"v": "~1 mi L",
+"r": "de combustível roubados em 2025"
+},
+{
+"v": "R$ 100 mi",
+"r": "de prejuízo anual estimado"
+}
+],
+"atores": [
+"Piratas dos rios",
+"Facções (CV, PCC)",
+"Marinha do Brasil",
+"PF"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+-3.35,
+-64.72
+],
+"para": [
+-1.68,
+-50.48
+],
+"r": "Rota fluvial Solimões–Amazonas"
+}
+],
+"fontes": [
+{
+"n": "eixos – 1 milhão de litros",
+"u": "https://eixos.com.br/combustiveis-e-bioenergia/piratas-roubaram-1-milhao-de-litros-de-combustiveis-em-2025/"
+},
+{
+"n": "Revista Marítima",
+"u": "https://portaldeperiodicos.marinha.mil.br/index.php/revistamaritima/article/download/8595/7936/28884"
+},
+{
+"n": "Defesa Aérea & Naval",
+"u": "https://defesaaereanaval.com.br/naval/piratas-saqueiam-r-100-milhoes-por-ano-na-amazonia"
+},
+{
+"n": "Marinha – 9º DN",
+"u": "https://www.marinha.mil.br/com9dn/pt-br/node/2098"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "mediterraneo",
+"titulo": "Mediterrâneo: redes de contrabando de migrantes",
+"pais": "Líbia / Tunísia / Itália / Grécia (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Crime marítimo",
+"severidade": 3,
+"tendencia": "estável",
+"lat": 34.3,
+"lng": 16.0,
+"local": "Mediterrâneo Central",
+"resumo": "Ao menos 1.430 pessoas morreram ou desapareceram no Mediterrâneo no 1º semestre. Redes libias embarcam migrantes em barcos precários, inclusive rumo a Creta.",
+"contexto": "O início de 2026 foi o mais letal desde 2014, com naufrágios durante o ciclone Harry. A OIM diz que as redes agem com impunidade; ONGs de resgate enfrentam detenções na Itália.",
+"eventos": [
+{
+"data": "2026-01-26",
+"texto": "OIM relata vários naufrágios mortais no Mediterrâneo Central durante o ciclone Harry.",
+"lat": 34.0,
+"lng": 13.5,
+"local": "Mediterrâneo Central"
+}
+],
+"numeros": [
+{
+"v": "1.430+",
+"r": "mortos ou desaparecidos (1º sem.)"
+}
+],
+"atores": [
+"Redes de contrabando na Líbia",
+"Guarda costeira líbia",
+"Itália",
+"Grécia",
+"OIM"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+32.08,
+23.96
+],
+"para": [
+35.3,
+25.1
+],
+"r": "Tobruk → Creta"
+},
+{
+"de": [
+32.9,
+13.2
+],
+"para": [
+35.5,
+12.6
+],
+"r": "Trípoli → Lampedusa"
+}
+],
+"fontes": [
+{
+"n": "FRA (UE)",
+"u": "https://fra.europa.eu/et/publication/print/pdf/node/49581"
+},
+{
+"n": "ONU / OIM",
+"u": "https://www.globalsecurity.org/military/library/news/2026/01/mil-260126-unnews04.htm"
+},
+{
+"n": "ECRE",
+"u": "https://ecre.org/?p=20238"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "pesca-ilegal",
+"titulo": "Pesca ilegal: frota chinesa de águas distantes na América do Sul",
+"pais": "Equador (Galápagos) / Peru / Argentina (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Crime marítimo",
+"severidade": 2,
+"tendencia": "estável",
+"lat": -2.0,
+"lng": -95.0,
+"local": "Limite da ZEE de Galápagos",
+"resumo": "Centenas de barcos chineses de lula rondam Galápagos e o Atlântico Sul e frequentemente “apagam” seus transmissores. Estados costeiros reforçam a vigilância.",
+"contexto": "A frota foi citada pelos EUA por pesca ilegal e abusos trabalhistas. Em janeiro de 2026 o Japão destinou US$ 1,9 milhão para vigilância marítima de Argentina, Equador, Peru e Uruguai.",
+"eventos": [
+{
+"data": "2026-01-15",
+"texto": "Comitê da Câmara dos EUA publica relatório sobre a “ofensiva pesqueira global” da China."
+},
+{
+"data": "2026-01-10",
+"texto": "Japão financia vigilância contra pesca ilegal na Argentina, Equador, Peru e Uruguai."
+}
+],
+"atores": [
+"Frota pesqueira chinesa",
+"Marinha do Equador",
+"Prefectura Naval (Argentina)"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+-45.5,
+-59.0
+],
+"para": [
+-2.0,
+-95.0
+],
+"r": "Rota anual Atlântico Sul → Galápagos"
+}
+],
+"fontes": [
+{
+"n": "Diálogo Américas",
+"u": "https://dialogo-americas.com/articles/iuu-fishing-and-the-chinese-fleet-a-geopolitical-challenge-to-south-american-maritime-sovereignty/"
+},
+{
+"n": "Oceana",
+"u": "https://usa.oceana.org/press-releases/oceana-analysis-shows-chinas-fishing-fleet-swarms-galapagos-then-disappears-from-sight/"
+},
+{
+"n": "Câmara dos EUA – jan/2026",
+"u": "https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/final-china-s-global-fishing-offensive-compressed-1.pdf"
+}
+],
+"numeros": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "sulu-celebes",
+"titulo": "Mares de Sulu e Celebes: sequestros contidos",
+"pais": "Filipinas / Malásia (águas)",
+"regiao": "Mares e oceanos",
+"categoria": "Pirataria",
+"severidade": 1,
+"tendencia": "desescalando",
+"lat": 5.5,
+"lng": 120.5,
+"local": "Mar de Sulu",
+"resumo": "Pelo sexto ano seguido não houve sequestro de tripulantes na área, antes alvo do Abu Sayyaf. A ameaça é classificada como “baixa”, mas a recomendação de vigilância continua.",
+"contexto": "Operações militares nas Filipinas desmontaram a base do Abu Sayyaf em Sulu. Nas Filipinas, porém, houve 10 assaltos em portos e fundeadouros no 1º semestre.",
+"eventos": [
+{
+"data": "2026-08-24",
+"texto": "ReCAAP: sexto ano consecutivo sem sequestros no Sulu-Celebes."
+}
+],
+"atores": [
+"Abu Sayyaf (remanescentes)",
+"Guarda Costeira das Filipinas",
+"ESSCOM (Malásia)"
+],
+"paises": [],
+"fontes": [
+{
+"n": "ReCAAP – semanal",
+"u": "https://www.recaap.org/resources/ck/files/reports/weekly/2026/ReCAAP%20ISC%20Weekly%20Report%20(18-24%20Aug)%202026.pdf"
+},
+{
+"n": "Bernama",
+"u": "https://www.bernama.com/en/news.php?id=2523414"
+},
+{
+"n": "ReCAAP – semestral",
+"u": "https://www.recaap.org/resources/ck/files/reports/half-year/ReCAAP%20ISC%20Half%20Yearly%20Report%202026.pdf"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "gnss-interferencia",
+"titulo": "Interferência de GPS contra a aviação no Báltico",
+"pais": "Rússia (Kaliningrado) → Lituânia / Polônia / Suécia / Finlândia",
+"regiao": "Espaço aéreo",
+"categoria": "Guerra híbrida aérea",
+"severidade": 3,
+"tendencia": "escalando",
+"lat": 54.7,
+"lng": 20.5,
+"local": "Kaliningrado",
+"resumo": "Bloqueio e falsificação de sinais de GPS viraram rotina para aviões e navios no Báltico. A Rússia passou de 3 para 36 antenas de spoofing em um ano, segundo a Lituânia.",
+"contexto": "As fontes estão na região de São Petersburgo e em Kaliningrado. Os picos coincidem com ataques de drones ucranianos à Rússia. Na Suécia, os incidentes saltaram de 55 em 2023 para 733 em 2025.",
+"eventos": [
+{
+"data": "2026-03-21",
+"texto": "The Times: guerra eletrônica russa perturba a navegação por satélite no Báltico."
+},
+{
+"data": "2026-03-09",
+"texto": "Lituânia: interferências seguem; spoofing passou de centenas para mais de 3 mil casos por mês no verão de 2025.",
+"lat": 54.69,
+"lng": 25.28,
+"local": "Vilnius"
+}
+],
+"numeros": [
+{
+"v": "36",
+"r": "antenas de spoofing russas"
+},
+{
+"v": "3.000+",
+"r": "casos/mês (pico de 2025)"
+},
+{
+"v": "30+",
+"r": "fontes de bloqueio"
+}
+],
+"atores": [
+"Forças russas de guerra eletrônica",
+"Lituânia",
+"Polônia",
+"Suécia",
+"EASA",
+"OACI"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+54.7,
+20.5
+],
+"para": [
+56.9,
+18.0
+],
+"r": "Interferência sobre o Báltico central"
+},
+{
+"de": [
+59.9,
+30.3
+],
+"para": [
+60.2,
+24.9
+],
+"r": "São Petersburgo → Golfo da Finlândia"
+}
+],
+"fontes": [
+{
+"n": "LRT",
+"u": "https://www.lrt.lt/en/news-in-english/19/2862230/gps-jamming-incidents-reported-by-pilots-continue-in-lithuania-regulator-says"
+},
+{
+"n": "Liga.net",
+"u": "https://news.liga.net/en/amp/world/news/lithuania-warns-of-russias-fake-gps-signals-in-the-depths-of-europe"
+},
+{
+"n": "RBC-Ucrânia / The Times",
+"u": "https://newsukraine.rbc.ua/news/russia-uses-electronic-warfare-to-jam-gps-1774055703.html"
+},
+{
+"n": "Moscow Times – Suécia",
+"u": "https://www.themoscowtimes.com/2025/09/04/sweden-accuses-russia-of-widespread-gps-jamming-over-baltic-sea-a90427/pdf"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "drones-aeroportos",
+"titulo": "Europa: drones fecham aeroportos",
+"pais": "Alemanha / Dinamarca / Noruega / Luxemburgo / Bélgica",
+"regiao": "Espaço aéreo",
+"categoria": "Guerra híbrida aérea",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 48.35,
+"lng": 11.79,
+"local": "Aeroporto de Munique",
+"resumo": "Avistamentos de drones continuam paralisando aeroportos europeus. Munique fechou de novo em março e maio; Luxemburgo fechou em setembro.",
+"contexto": "A onda começou em setembro de 2025, com Copenhague, Oslo e Aalborg; a Dinamarca ligou os casos a incursões russas. Parte dos avistamentos depois se revela ser de aeronaves comuns, o que dificulta a atribuição.",
+"eventos": [
+{
+"data": "2026-09-20",
+"texto": "Aeroporto de Luxemburgo fecha após avistamentos de drones.",
+"lat": 49.63,
+"lng": 6.21,
+"local": "Luxemburgo"
+},
+{
+"data": "2026-05-30",
+"texto": "Voos suspensos em Munique após novo avistamento.",
+"lat": 48.35,
+"lng": 11.79,
+"local": "Munique"
+},
+{
+"data": "2026-03-13",
+"texto": "Munique fecha durante a noite por vários avistamentos.",
+"lat": 48.35,
+"lng": 11.79,
+"local": "Munique"
+}
+],
+"atores": [
+"Rússia (suspeita)",
+"Polícias e forças aéreas da UE",
+"OTAN"
+],
+"paises": [],
+"fontes": [
+{
+"n": "Euronews",
+"u": "https://www.euronews.com/2026/05/30/flights-suspended-at-munich-airport-after-reported-drone-sighting"
+},
+{
+"n": "DroneLife – Luxemburgo",
+"u": "https://dronelife.com/2026/09/21/luxembourg-airport-drone-sightings/"
+},
+{
+"n": "Express & Star / AP",
+"u": "https://www.expressandstar.com/world-news/munich-airport-reopens-after-drone-sightings-forced-overnight-closure-5664650"
+},
+{
+"n": "Dawn – cronologia",
+"u": "https://www.dawn.com/news/amp/1944133"
+}
+],
+"arcos": [],
+"numeros": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "baloes-belarus",
+"titulo": "Lituânia: balões de contrabando vindos de Belarus",
+"pais": "Belarus → Lituânia",
+"regiao": "Espaço aéreo",
+"categoria": "Crime aéreo",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 54.64,
+"lng": 25.28,
+"local": "Aeroporto de Vilnius",
+"resumo": "Balões meteorológicos carregados de cigarros cruzam a fronteira e fecham o aeroporto de Vilnius. A Lituânia chama de ataque híbrido e declarou emergência.",
+"contexto": "Desde outubro de 2025 o aeroporto ficou fechado mais de 60 horas, com 350 voos e 51 mil passageiros afetados. A Lituânia fechou a fronteira; Minsk retaliou retendo mais de mil caminhões lituanos.",
+"eventos": [
+{
+"data": "2026-01-27",
+"texto": "Onda mais intensa do ano fecha Vilnius várias vezes e afeta 1.700 passageiros.",
+"lat": 54.64,
+"lng": 25.28,
+"local": "Vilnius"
+},
+{
+"data": "2025-10-04",
+"texto": "Primeiro fechamento oficial de Vilnius: 25 balões, 30 voos afetados.",
+"lat": 54.64,
+"lng": 25.28,
+"local": "Vilnius"
+}
+],
+"numeros": [
+{
+"v": "60+ h",
+"r": "de aeroporto fechado"
+},
+{
+"v": "51 mil",
+"r": "passageiros afetados"
+}
+],
+"atores": [
+"Contrabandistas belarussos",
+"Governo de Belarus",
+"Lituânia"
+],
+"paises": [
+"Lithuania"
+],
+"arcos": [
+{
+"de": [
+53.68,
+23.83
+],
+"para": [
+54.64,
+25.28
+],
+"r": "Balões de Grodno rumo a Vilnius"
+}
+],
+"fontes": [
+{
+"n": "LRT – jan/2026",
+"u": "https://www.lrt.lt/en/news-in-english/19/2820090/smuggler-balloons-disrupt-vilnius-airport-again-most-intense-wave-this-year"
+},
+{
+"n": "SBS – emergência",
+"u": "https://www.sbs.com.au/news/article/lithuania-smuggling-balloons-emergency/n711gx7vq"
+},
+{
+"n": "LRT – cronologia",
+"u": "https://www.lrt.lt/en/news-in-english/19/2771303/chronology-of-contraband-balloon-hybrid-attack-here-s-what-you-should-know"
+},
+{
+"n": "NPR",
+"u": "https://www.npr.org/2025/12/03/nx-s1-5630000/belarus-weather-balloons-lithuania-airport"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "narcovoos",
+"titulo": "Narcovoos: avionetas da cocaína na América Central",
+"pais": "Venezuela / Colômbia → Honduras / Guatemala",
+"regiao": "Espaço aéreo",
+"categoria": "Crime aéreo",
+"severidade": 2,
+"tendencia": "desescalando",
+"lat": 15.4,
+"lng": -84.6,
+"local": "La Mosquitia, Honduras",
+"resumo": "Avionetas saídas da Colômbia e da Venezuela pousam em pistas clandestinas em Honduras. Os voos caíram 80% desde 2021, mas o crime abre novas pistas e muda de rota.",
+"contexto": "As pistas se espalham por Gracias a Dios, Olancho, Colón, Yoro e Cortés. Analistas dizem que hoje a maior parte da droga passa por mar e que parte dos envios migrou para pistas oficiais.",
+"eventos": [
+{
+"data": "2026-09-04",
+"texto": "Operações inutilizam 59 pistas clandestinas em Honduras.",
+"lat": 15.4,
+"lng": -84.6,
+"local": "La Mosquitia"
+},
+{
+"data": "2026-07-25",
+"texto": "Destruídas três de seis pistas encontradas em Cortés.",
+"lat": 15.5,
+"lng": -88.0,
+"local": "Cortés"
+},
+{
+"data": "2026-05-13",
+"texto": "Polícia frustrou ao menos quatro voos clandestinos entre fevereiro e maio."
+}
+],
+"numeros": [
+{
+"v": "−80%",
+"r": "voos ilegais (2021–2026)"
+},
+{
+"v": "59",
+"r": "pistas inutilizadas"
+}
+],
+"atores": [
+"Cartéis colombianos e mexicanos",
+"Forças Armadas de Honduras",
+"JTF-Bravo (EUA)"
+],
+"paises": [
+"Honduras"
+],
+"arcos": [
+{
+"de": [
+7.0,
+-69.0
+],
+"para": [
+15.4,
+-84.6
+],
+"r": "Apure (Venezuela) → Mosquitia"
+},
+{
+"de": [
+8.5,
+-73.5
+],
+"para": [
+15.4,
+-84.6
+],
+"r": "Colômbia → Mosquitia"
+}
+],
+"fontes": [
+{
+"n": "La Prensa (HN)",
+"u": "https://www.laprensa.hn/sucesos/operativos-contra-narcos-honduras-dejan-59-narcopistas-inhabilitadas-GDLP1244828"
+},
+{
+"n": "El Heraldo (HN)",
+"u": "https://www.elheraldo.hn/elheraldoplus/investigaciones/narcopistas-droga-honduras-narcotrafico-OH30268170"
+},
+{
+"n": "TuNota",
+"u": "https://www.tunota.com/honduras-hoy/honduras-cierra-pistas-al-narco-y-frustra-vuelos-clandestinos-2026-05-13"
+},
+{
+"n": "La Prensa – Cortés",
+"u": "https://www.laprensa.hn/honduras/destruyen-tres-de-seis-narcopistas-en-cortes-honduras-AXLP383289"
+}
+],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "aeroportos-trafico",
+"titulo": "Aeroportos: funcionários aliciados pelo narcotráfico",
+"pais": "Canadá / Países Baixos / Bélgica / Nova Zelândia",
+"regiao": "Espaço aéreo",
+"categoria": "Crime aéreo",
+"severidade": 1,
+"tendencia": "estável",
+"lat": 45.47,
+"lng": -73.74,
+"local": "Aeroporto de Montreal",
+"resumo": "Redes criminosas corrompem carregadores de bagagem e tripulantes para tirar drogas das áreas restritas dos aeroportos sem passar pela fiscalização.",
+"contexto": "O padrão se repete em Bruxelas, Auckland, Barcelona e Porto Rico: malas sem dono embarcadas na origem são retiradas por funcionários no destino.",
+"eventos": [
+{
+"data": "2026-09-29",
+"texto": "Tripulante preso com 18 kg de cocaína na bagagem em Schiphol.",
+"lat": 52.31,
+"lng": 4.76,
+"local": "Amsterdã-Schiphol"
+},
+{
+"data": "2026-08-26",
+"texto": "RCMP prende dois funcionários da Air Canada; caso começou com 62,5 kg de cocaína vindos de Punta Cana.",
+"lat": 45.47,
+"lng": -73.74,
+"local": "Montreal-Trudeau"
+}
+],
+"atores": [
+"Redes de narcotráfico",
+"RCMP",
+"Alfândega neerlandesa"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+18.57,
+-68.36
+],
+"para": [
+45.47,
+-73.74
+],
+"r": "Punta Cana → Montreal"
+}
+],
+"fontes": [
+{
+"n": "RCMP",
+"u": "https://rcmp.ca/en/news/2026/08/4356320"
+},
+{
+"n": "NL Times",
+"u": "https://nltimes.nl/node/92116"
+},
+{
+"n": "Brussels Times",
+"u": "https://www.brusselstimes.com/brussels/2343622/brussels-airport-luggage-handlers-arrested-in-drug-network-bust"
+}
+],
+"numeros": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "sabotagem-carga-aerea",
+"titulo": "Complô do GRU contra aviões de carga",
+"pais": "Rússia → Alemanha / Reino Unido / Polônia",
+"regiao": "Espaço aéreo",
+"categoria": "Sabotagem",
+"severidade": 2,
+"tendencia": "estável",
+"lat": 51.42,
+"lng": 12.24,
+"local": "Hub da DHL, Leipzig-Halle",
+"resumo": "Investigadores atribuem à inteligência militar russa (GRU) pacotes incendiários enviados pela DHL, testes de um plano para provocar incêndios em aviões rumo à América do Norte.",
+"contexto": "Em julho de 2024, pacotes despachados de Vilnius pegaram fogo em Leipzig, Birmingham e perto de Varsóvia. Em março de 2026 a polícia confirmou a autoria do GRU, que recruta agentes descartáveis pelo Telegram.",
+"eventos": [
+{
+"data": "2026-03-07",
+"texto": "Investigadores detalham os dispositivos escondidos em eletrônicos e almofadas de massagem."
+},
+{
+"data": "2024-07-20",
+"texto": "Pacote incendiário pega fogo no hub da DHL em Leipzig pouco antes de um voo.",
+"lat": 51.42,
+"lng": 12.24,
+"local": "Leipzig"
+}
+],
+"atores": [
+"GRU",
+"Polícias da Alemanha, Polônia e Reino Unido",
+"DHL"
+],
+"paises": [],
+"arcos": [
+{
+"de": [
+54.69,
+25.28
+],
+"para": [
+51.42,
+12.24
+],
+"r": "Pacotes despachados de Vilnius"
+},
+{
+"de": [
+54.69,
+25.28
+],
+"para": [
+52.45,
+-1.75
+],
+"r": "Vilnius → Birmingham"
+}
+],
+"fontes": [
+{
+"n": "Euromaidan Press",
+"u": "https://euromaidanpress.com/2026/03/07/russian-military-intel-hid-fire-bombs-in-parcels-targeting-european-cargo-planes/"
+},
+{
+"n": "Yahoo / Telegraph",
+"u": "https://www.yahoo.com/news/articles/russian-spies-behind-parcel-bomb-173708663.html"
+},
+{
+"n": "Flying Magazine",
+"u": "https://www.flyingmag.com/russia-accused-of-plotting-sabotage-against-u-s-bound-aircraft/"
+}
+],
+"numeros": [],
+"atualizado": "2026-11-29T11:30:00Z"
 }
 ]

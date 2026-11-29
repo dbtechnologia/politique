@@ -82,6 +82,8 @@ select{min-height:38px;padding:6px 10px;border-radius:10px;border:1px solid var(
 /* marcadores de crise */
 .mk{position:relative;width:24px;height:24px;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;border:0;padding:0;background:none;transition:opacity .4s}
 .mk i{position:absolute;inset:7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--c) 40%);box-shadow:0 0 0 1.5px rgba(0,0,0,.6),0 0 14px 2px var(--c)}
+.mk[data-m=mar] i{border-radius:3px;transform:rotate(45deg);inset:7.5px}.mk[data-m=ar] i{border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%);box-shadow:none;filter:drop-shadow(0 0 6px var(--c))}.mk[data-m=mar] b{border-radius:4px;transform:rotate(45deg);animation-name:pingd}
+.legend .dm{display:inline-block;width:9px;height:9px;background:var(--mute)}.legend .dm.mar{transform:rotate(45deg);border-radius:2px}.legend .dm.ar{clip-path:polygon(50% 0,100% 100%,0 100%)}
 .mk b{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--c);opacity:0;animation:ping 2.4s infinite}
 .mk[data-s="4"]{width:32px;height:32px}.mk[data-s="4"] i{inset:9px}.mk[data-s="1"] b{display:none}
 .mk.hid,.mk.off{opacity:0;pointer-events:none}
@@ -89,7 +91,7 @@ select{min-height:38px;padding:6px 10px;border-radius:10px;border:1px solid var(
 .mk.upd b{animation:ping .7s 6}
 .tip{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 12px Archivo,sans-serif;padding:4px 9px;border-radius:7px;background:rgba(5,8,14,.92);border:1px solid var(--line);opacity:0;pointer-events:none;transition:opacity .15s;color:var(--ink)}
 .mk:hover .tip,.mk:focus-visible .tip,.ek:hover .tip,.ek:focus-visible .tip{opacity:1}
-@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.2);opacity:0}}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.2);opacity:0}}@keyframes pingd{0%{transform:rotate(45deg) scale(.6);opacity:.9}100%{transform:rotate(45deg) scale(2.2);opacity:0}}
 /* marcadores de entidades: alfinetes com sigla */
 .ek{position:relative;transform:translate(-50%,calc(-100% - 2px));pointer-events:auto;cursor:pointer;border:0;padding:0;background:none;transition:opacity .4s;display:flex;flex-direction:column;align-items:center}
 .ek .sg{font:700 10.5px/1 Archivo,sans-serif;letter-spacing:.02em;padding:4px 6px;border-radius:5px;background:rgba(6,10,18,.88);color:var(--ink);border:1px solid var(--t);box-shadow:0 0 10px -2px var(--t)}
@@ -98,6 +100,7 @@ select{min-height:38px;padding:6px 10px;border-radius:10px;border:1px solid var(
 .ek .ft{width:5px;height:5px;border-radius:50%;background:var(--t);margin-top:-1px}
 .ek .tip{bottom:calc(100% + 4px)}
 .ek.hid,.ek.off,.ek.far{opacity:0;pointer-events:none}.ek.dim{opacity:.3}
+.ek.hid,.mk.hid,.ek.off,.mk.off,.ek.far,.mk.far{opacity:0!important;pointer-events:none!important}
 .ek.on .sg{background:var(--t);color:#05080e}
 /* balão */
 #balloon{position:fixed;z-index:8;width:min(430px,calc(100vw - 24px));max-height:min(72vh,660px);display:none;flex-direction:column;box-shadow:0 22px 60px rgba(0,0,0,.6);border-radius:14px;background:rgba(8,12,20,.95);border:1px solid var(--line);transition:opacity .2s;backdrop-filter:blur(10px)}
@@ -273,7 +276,7 @@ body.lo .mk b{animation:none}body.lo #balloon.open{animation:none}
     <div class="tools">
       <input id="q" class="search" type="search" placeholder="Buscar  ( / )" aria-label="Buscar país, ator ou organização">
       <div class="frow"><div class="chips" id="sevchips" role="group" aria-label="Filtrar por gravidade"></div></div>
-      <select id="reg" aria-label="Filtrar por região"><option value="">Todas as regiões</option><option value="__BR">Brasil (estados)</option></select>
+      <select id="reg" aria-label="Filtrar por região"><option value="">Todas as regiões</option><option value="__BR">Brasil (estados)</option><option value="__MA">Mares, oceanos e céu</option></select>
       <select id="pcont" aria-label="Filtrar Estados" hidden><option value="">Todos os Estados e regiões</option><option value="__crise">Só com crise ativa</option></select>
       <select id="etipo" aria-label="Filtrar atores por tipo" hidden><option value="">Todos os tipos de ator</option></select>
     </div>
@@ -298,7 +301,8 @@ body.lo .mk b{animation:none}body.lo #balloon.open{animation:none}
 {
 const SEV={4:{n:'Crítica',c:'#ff4d3d'},3:{n:'Alta',c:'#ff9a2e'},2:{n:'Moderada',c:'#f2cf4a'},1:{n:'Baixa',c:'#7cc8ff'}};
 const TYP={'Organização internacional':{c:'#6cb8ff',g:'org'},'Missão de paz':{c:'#7fe0c7',g:'org'},'Aliança militar':{c:'#a7b8ff',g:'org'},
- 'Força estatal':{c:'#dcbb82',g:'arm'},'Facção armada':{c:'#e58ad6',g:'arm'},'Grupo jihadista':{c:'#b98cf0',g:'arm'},'Crime organizado':{c:'#e9c7a4',g:'arm'},'Movimento político':{c:'#9fd4a6',g:'arm'}};
+ 'Força estatal':{c:'#dcbb82',g:'arm'},'Facção armada':{c:'#e58ad6',g:'arm'},'Grupo jihadista':{c:'#b98cf0',g:'arm'},'Crime organizado':{c:'#e9c7a4',g:'arm'},'Movimento político':{c:'#9fd4a6',g:'arm'},
+ 'Pirataria':{c:'#ff8b5e',g:'arm'},'Crime marítimo':{c:'#4fc3f7',g:'arm'},'Crime aéreo':{c:'#ffd166',g:'arm'},'Missão naval':{c:'#5ee0d2',g:'org'}};
 const typ=t=>TYP[t]||{c:'#c0c8d8',g:'arm'};
 const QSAVED=(()=>{try{return localStorage.getItem('gc-q')}catch(e){return null}})();
 let LO=QSAVED?QSAVED==='lo':((navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=4||(innerWidth<720&&devicePixelRatio>2));
@@ -436,7 +440,8 @@ function tint(force){
 
 /* ================= visibilidade e camadas ================= */
 const qhit=h=>!filt.q||h.toLowerCase().includes(filt.q);
-const regOk=c=>!filt.reg||(filt.reg==='__BR'?/Brasil/.test(c.pais):c.regiao===filt.reg);
+const MA=new Set(['Mares e oceanos','Espaço aéreo']);
+const regOk=c=>!filt.reg||(filt.reg==='__BR'?/Brasil/.test(c.pais):filt.reg==='__MA'?MA.has(c.regiao):c.regiao===filt.reg);
 function visC(c){return filt.sev.has(c.severidade)&&regOk(c)&&qhit(c.titulo+' '+c.pais+' '+c.local+' '+c.categoria+' '+c.atores.join(' ')+' '+c.resumo)}
 function visE(e){const g=typ(e.tipo).g;if(g==='org'&&!filt.org)return false;if(g==='arm'&&!filt.arm)return false;if(filt.tipo&&e.tipo!==filt.tipo)return false;
   if(filt.reg&&!e.crises.some(id=>{const c=K.c.store.get(id);return c&&regOk(c)}))return false;return qhit(e.sigla+' '+e.nome+' '+e.tipo+' '+e.resumo+' '+e.local)}
@@ -455,7 +460,7 @@ function mkEnt(e){const b=document.createElement('button');b.className='ek';b.ty
 function paint(){
   const R=related();
   for(const [id,m] of K.c.marks){const c=K.c.store.get(id);const el=m.el;
-    el.dataset.s=c.severidade;el.style.setProperty('--c',SEV[c.severidade].c);el.querySelector('.tip').textContent=c.titulo;
+    el.dataset.s=c.severidade;el.dataset.m=c.regiao==='Mares e oceanos'?'mar':c.regiao==='Espaço aéreo'?'ar':'';el.style.setProperty('--c',SEV[c.severidade].c);el.querySelector('.tip').textContent=c.titulo;
     el.setAttribute('aria-label',`${c.titulo} — gravidade ${SEV[c.severidade].n}`);el.classList.toggle('off',!visC(c));el.classList.toggle('dim',!!R&&!R.c.has(id));el.classList.toggle('far',LO&&zb===1&&c.severidade<=2&&!(R&&R.c.has(id))&&!filt.q&&!filt.reg)}
   for(const [id,m] of K.e.marks){const e=K.e.store.get(id);const el=m.el,t=typ(e.tipo);
     el.dataset.g=t.g;el.style.setProperty('--t',t.c);el.querySelector('.sg').textContent=e.sigla;el.querySelector('.tip').textContent=`${e.nome} · ${e.tipo}`;
@@ -587,6 +592,7 @@ function renderIndex(){
 function flashItem(k,id){const li=K[k].items.get(id);if(!li)return;const b=li.firstChild;b.classList.remove('flash');void b.offsetWidth;b.classList.add('flash')}
 $('#sevchips').innerHTML=[4,3,2,1].map(s=>`<button class="chip" type="button" aria-pressed="true" data-s="${s}"><span class="sw" style="background:${SEV[s].c}"></span>${SEV[s].n}</button>`).join('');
 $('#legend').innerHTML=[4,3,2,1].map(s=>`<span><span class="sw" style="background:${SEV[s].c}"></span>${SEV[s].n}</span>`).join('')+
+  '<span><span class="dm mar"></span>Crise marítima</span><span><span class="dm ar"></span>Crise aérea</span>'+
   Object.entries(TYP).map(([n,t])=>`<span><span class="sq" style="background:${t.c}"></span>${esc(n)}</span>`).join('');
 $('#sevchips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const s=+b.dataset.s;
   if(filt.sev.has(s)&&filt.sev.size>1){filt.sev.delete(s);b.setAttribute('aria-pressed','false')}else{filt.sev.add(s);b.setAttribute('aria-pressed','true')}flush()});

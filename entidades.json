@@ -183,7 +183,8 @@
 "resumo": "Sucedeu a missão liderada pelo Quênia em 1º/abr/2026, com teto de 5.500 militares e policiais e poder de prisão.",
 "papel": "Neutralizar gangues, proteger infraestrutura e abrir acesso humanitário, ao lado da polícia haitiana.",
 "crises": [
-"haiti"
+"haiti",
+"haiti-baia"
 ],
 "eventos": [
 {
@@ -281,7 +282,11 @@
 "flanco-leste",
 "groenlandia",
 "kosovo",
-"ucrania-russia"
+"ucrania-russia",
+"baltico-sombra",
+"mar-negro",
+"drones-aeroportos",
+"gnss-interferencia"
 ],
 "eventos": [
 {
@@ -587,7 +592,9 @@
 "papel": "Operações dos EUA no Oriente Médio, incluindo a guerra com o Irã.",
 "crises": [
 "ira",
-"iemen-arabia"
+"iemen-arabia",
+"ormuz-navegacao",
+"mar-vermelho"
 ],
 "eventos": [
 {
@@ -673,7 +680,8 @@
 "ira-baluchistao",
 "iraque",
 "libano",
-"triplice-fronteira"
+"triplice-fronteira",
+"ormuz-navegacao"
 ],
 "eventos": [
 {
@@ -810,7 +818,8 @@
 "resumo": "Ataca diariamente alvos de petróleo e aeroportos sauditas desde 7/nov e declarou bloqueio naval à Arábia Saudita.",
 "papel": "Controla o norte do Iêmen; aliado do Irã.",
 "crises": [
-"iemen-arabia"
+"iemen-arabia",
+"mar-vermelho"
 ],
 "presencas": [
 {
@@ -1137,7 +1146,8 @@
 "resumo": "Coalizão das principais gangues haitianas; controla a maior parte da capital e avança sobre outros departamentos.",
 "papel": "Alvo central da Força de Supressão de Gangues.",
 "crises": [
-"haiti"
+"haiti",
+"haiti-baia"
 ],
 "fontes": [
 {
@@ -1338,7 +1348,9 @@
 "papel": "Um dos cartéis mais poderosos do México.",
 "crises": [
 "mexico",
-"mexico-sinaloa"
+"mexico-sinaloa",
+"narco-maritimo",
+"narcovoos"
 ],
 "fontes": [
 {
@@ -1423,7 +1435,8 @@
 "fronteira-pcc",
 "brasil-amazonia",
 "brasil-bahia",
-"brasil-nordeste"
+"brasil-nordeste",
+"narco-maritimo"
 ],
 "presencas": [
 {
@@ -1505,7 +1518,8 @@
 "brasil-ceara",
 "brasil-amazonia",
 "brasil-nordeste",
-"fronteira-pcc"
+"fronteira-pcc",
+"amazonia-rios"
 ],
 "presencas": [
 {
@@ -2011,14 +2025,15 @@
 "id": "piratas",
 "sigla": "Piratas",
 "nome": "Piratas do Solimões",
-"tipo": "Crime organizado",
+"tipo": "Pirataria",
 "lat": -3.35,
 "lng": -64.72,
 "local": "Tefé (aprox.)",
 "resumo": "Quadrilhas que roubam carregamentos de droga nos rios amazônicos.",
 "papel": "Atuam na Rota do Solimões.",
 "crises": [
-"brasil-amazonia"
+"brasil-amazonia",
+"amazonia-rios"
 ],
 "fontes": [
 {
@@ -2277,7 +2292,8 @@
 "resumo": "Maior grupo criminal do Equador, designado terrorista pelos EUA; expande guerras territoriais pela costa.",
 "papel": "Narcotráfico, mineração ilegal e extorsão.",
 "crises": [
-"equador"
+"equador",
+"equador-mar"
 ],
 "fontes": [
 {
@@ -2305,7 +2321,9 @@
 "resumo": "Antiga maior organização do Equador, enfraquecida pela extradição de seu líder aos EUA em 2025; mantém força em Manabí.",
 "papel": "Rival de Los Lobos.",
 "crises": [
-"equador"
+"equador",
+"equador-mar",
+"narco-maritimo"
 ],
 "prio": 3,
 "fontes": [
@@ -2451,7 +2469,8 @@
 "resumo": "Maior grupo narcotraficante da Colômbia.",
 "papel": "Domina rotas de cocaína no Caribe colombiano.",
 "crises": [
-"colombia"
+"colombia",
+"narco-maritimo"
 ],
 "fontes": [
 {
@@ -3305,7 +3324,8 @@
 "papel": "Narcotráfico, lavagem e obras públicas.",
 "crises": [
 "mafias-italia",
-"brasil-faccoes"
+"brasil-faccoes",
+"narco-maritimo"
 ],
 "prio": 1,
 "presencas": [
@@ -3521,5 +3541,485 @@
 "presencas": [],
 "eventos": [],
 "atualizado": "2026-11-29T10:30:00Z"
+},
+{
+"id": "pag-somalia",
+"sigla": "PAG-Som",
+"nome": "Grupos de Ação Pirata somalis",
+"tipo": "Pirataria",
+"lat": 7.98,
+"lng": 49.82,
+"local": "Eyl, Puntland",
+"resumo": "Bandos que usam dhows sequestrados como navios-mãe para atacar mercantes no Mar Arábico.",
+"papel": "Sequestro de navios e de tripulantes por resgate.",
+"crises": [
+"mar-somalia"
+],
+"prio": 1,
+"presencas": [
+{
+"lat": 6.97,
+"lng": 49.37,
+"local": "Garacad",
+"texto": ""
+},
+{
+"lat": 9.49,
+"lng": 50.81,
+"local": "Bandarbeyla",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "MarineLink",
+"u": "https://www.marinelink.com/amp/news/maritime/dhow"
+},
+{
+"n": "Gulf News – Garacad",
+"u": "https://gulfnews.com/world/africa/pirates-near-somalia-hijack-cargo-ship-off-garacad-1.500520105"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "piratas-delta",
+"sigla": "Pir.Delta",
+"nome": "Piratas do Delta do Níger",
+"tipo": "Pirataria",
+"lat": 4.92,
+"lng": 6.26,
+"local": "Bayelsa",
+"resumo": "Redes que sequestram tripulantes no Golfo da Guiné, hoje em retração.",
+"papel": "Sequestro por resgate.",
+"crises": [
+"golfo-guine"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "Atlantic Council",
+"u": "https://www.atlanticcouncil.org/wp-content/uploads/2025/09/Atlantic-piracy-current-threats-and-maritime-governance-in-the-Gulf-of-Guinea.pdf"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "ladroes-riau",
+"sigla": "Riau",
+"nome": "Gangues de assalto do Estreito de Singapura",
+"tipo": "Pirataria",
+"lat": 1.13,
+"lng": 104.05,
+"local": "Batam, Riau",
+"resumo": "Grupos que sobem em navios em trânsito para roubar peças e pertences.",
+"papel": "Roubo armado a navios.",
+"crises": [
+"estreito-singapura"
+],
+"prio": 2,
+"fontes": [
+{
+"n": "ReCAAP – 2025",
+"u": "https://www.recaap.org/resources/ck/files/news/2026/Press%20release%20-%20ReCAAP%20ISC%20annual%20report%20(2025)%20-FINAL.pdf"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "ratos-dagua",
+"sigla": "Ratos",
+"nome": "Piratas dos rios (“ratos d’água”)",
+"tipo": "Pirataria",
+"lat": -1.68,
+"lng": -50.48,
+"local": "Breves, Marajó",
+"resumo": "Quadrilhas fortemente armadas que saqueiam balsas e barcos nos rios da Amazônia.",
+"papel": "Roubo de combustível, carga e passageiros.",
+"crises": [
+"amazonia-rios",
+"brasil-amazonia"
+],
+"presencas": [
+{
+"lat": -1.45,
+"lng": -48.5,
+"local": "Baía do Guajará",
+"texto": ""
+},
+{
+"lat": -8.76,
+"lng": -63.9,
+"local": "Rio Madeira",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "Revista Marítima",
+"u": "https://portaldeperiodicos.marinha.mil.br/index.php/revistamaritima/article/download/8595/7936/28884"
+}
+],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "frota-sombra",
+"sigla": "F.Sombra",
+"nome": "Frota sombra russa",
+"tipo": "Crime marítimo",
+"lat": 59.9,
+"lng": 26.5,
+"local": "Golfo da Finlândia",
+"resumo": "Centenas de petroleiros velhos e de dono obscuro que levam petróleo sob sanção; suspeitos de sabotar cabos.",
+"papel": "Evasão de sanções e guerra híbrida.",
+"crises": [
+"baltico-sombra",
+"mar-negro"
+],
+"prio": 1,
+"presencas": [
+{
+"lat": 44.7,
+"lng": 37.8,
+"local": "Novorossiysk",
+"texto": ""
+},
+{
+"lat": 57.0,
+"lng": 11.0,
+"local": "Estreitos dinamarqueses",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "ACLED",
+"u": "https://acleddata.com/report/russias-shadow-fleet-presents-sustained-hybrid-war-threat-sea"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "redes-libia",
+"sigla": "Contr.LY",
+"nome": "Redes de contrabando de migrantes na Líbia",
+"tipo": "Crime marítimo",
+"lat": 32.08,
+"lng": 23.96,
+"local": "Tobruk",
+"resumo": "Organizações que embarcam migrantes em barcos precários, cada vez mais a partir do leste líbio.",
+"papel": "Contrabando e tráfico de pessoas.",
+"crises": [
+"mediterraneo",
+"libia"
+],
+"presencas": [
+{
+"lat": 32.9,
+"lng": 13.2,
+"local": "Trípoli / Zuwara",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "ECRE",
+"u": "https://ecre.org/?p=20238"
+}
+],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "frota-pesca-cn",
+"sigla": "Pesca-CN",
+"nome": "Frota pesqueira chinesa de águas distantes",
+"tipo": "Crime marítimo",
+"lat": -2.0,
+"lng": -95.0,
+"local": "Limite da ZEE de Galápagos",
+"resumo": "Centenas de barcos de lula acusados de pesca ilegal e de desligar o rastreamento.",
+"papel": "Pesca ilegal, não reportada e não regulamentada.",
+"crises": [
+"pesca-ilegal"
+],
+"prio": 3,
+"presencas": [
+{
+"lat": -45.5,
+"lng": -59.0,
+"local": "Atlântico Sul (Milha 201)",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "Oceana",
+"u": "https://usa.oceana.org/press-releases/oceana-analysis-shows-chinas-fishing-fleet-swarms-galapagos-then-disappears-from-sight/"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "baloes-by",
+"sigla": "Balões",
+"nome": "Redes de contrabando por balões (Belarus)",
+"tipo": "Crime aéreo",
+"lat": 53.68,
+"lng": 23.83,
+"local": "Grodno (aprox.)",
+"resumo": "Contrabandistas que soltam balões meteorológicos com cigarros rumo à Lituânia.",
+"papel": "Contrabando aéreo com efeito de guerra híbrida.",
+"crises": [
+"baloes-belarus"
+],
+"prio": 2,
+"fontes": [
+{
+"n": "RFE/RL",
+"u": "https://www.rferl.org/a/balloons-belarus-smuggling-hybrid-attack-lithuania-cigarettes/33586992.html"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "narcoavionetas",
+"sigla": "Narcovoo",
+"nome": "Redes de narcoavionetas",
+"tipo": "Crime aéreo",
+"lat": 7.0,
+"lng": -69.0,
+"local": "Apure, Venezuela (aprox.)",
+"resumo": "Pilotos e financiadores que levam cocaína por avionetas até pistas clandestinas na América Central.",
+"papel": "Tráfico aéreo de cocaína.",
+"crises": [
+"narcovoos"
+],
+"prio": 3,
+"presencas": [
+{
+"lat": 15.4,
+"lng": -84.6,
+"local": "La Mosquitia, Honduras",
+"texto": ""
+}
+],
+"fontes": [
+{
+"n": "La Prensa (HN)",
+"u": "https://www.laprensa.hn/sucesos/operativos-contra-narcos-honduras-dejan-59-narcopistas-inhabilitadas-GDLP1244828"
+}
+],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "gru",
+"sigla": "GRU",
+"nome": "GRU (inteligência militar russa)",
+"tipo": "Força estatal",
+"lat": 55.78,
+"lng": 37.53,
+"local": "Moscou",
+"resumo": "Acusada de sabotagens na Europa, incluindo pacotes incendiários contra aviões de carga.",
+"papel": "Sabotagem e guerra híbrida.",
+"crises": [
+"sabotagem-carga-aerea",
+"flanco-leste"
+],
+"prio": 2,
+"fontes": [
+{
+"n": "Yahoo / Telegraph",
+"u": "https://www.yahoo.com/news/russian-spy-accused-hiring-disposable-165735791.html"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "atalanta",
+"sigla": "Atalanta",
+"nome": "EUNAVFOR Atalanta (UE)",
+"tipo": "Missão naval",
+"lat": 11.59,
+"lng": 43.15,
+"local": "Djibuti",
+"resumo": "Operação naval europeia contra a pirataria no Oceano Índico ocidental.",
+"papel": "Escolta, vigilância e interceptação de piratas.",
+"crises": [
+"mar-somalia"
+],
+"fontes": [
+{
+"n": "BIMCO",
+"u": "https://www.bimco.org/news-insights/bimco-news/2025/11/13-somali-pirates/"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "aspides",
+"sigla": "Aspides",
+"nome": "EUNAVFOR Aspides (UE)",
+"tipo": "Missão naval",
+"lat": 19.6,
+"lng": 39.0,
+"local": "Mar Vermelho",
+"resumo": "Missão europeia que protege navios mercantes contra ataques houthis.",
+"papel": "Escolta defensiva no Mar Vermelho.",
+"crises": [
+"mar-vermelho"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "FreightWaves",
+"u": "https://www.freightwaves.com/news/new-mideast-war-front-indian-ship-sinks-after-red-sea-attack"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "ukmto",
+"sigla": "UKMTO",
+"nome": "UKMTO / JMIC",
+"tipo": "Missão naval",
+"lat": 25.2,
+"lng": 55.27,
+"local": "Dubai",
+"resumo": "Centros britânico e multinacional que recebem alertas de navios e emitem avisos de segurança.",
+"papel": "Alerta e coordenação marítima.",
+"crises": [
+"ormuz-navegacao",
+"mar-somalia",
+"mar-vermelho"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "Gulf News",
+"u": "https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "baltic-sentry",
+"sigla": "B.Sentry",
+"nome": "Baltic Sentry (OTAN)",
+"tipo": "Missão naval",
+"lat": 59.44,
+"lng": 24.75,
+"local": "Golfo da Finlândia",
+"resumo": "Patrulha e alarme criados pela OTAN após o corte de cabos pelo Eagle S.",
+"papel": "Proteger cabos e dutos submarinos.",
+"crises": [
+"baltico-sombra"
+],
+"fontes": [
+{
+"n": "Foreign Policy",
+"u": "https://foreignpolicy.com/2026/01/16/baltic-cable-cutting-russia-trump-greenland/"
+}
+],
+"presencas": [],
+"eventos": [],
+"prio": 2,
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "recaap",
+"sigla": "ReCAAP",
+"nome": "ReCAAP ISC",
+"tipo": "Missão naval",
+"lat": 1.3,
+"lng": 103.82,
+"local": "Singapura",
+"resumo": "Centro intergovernamental de informação sobre pirataria na Ásia.",
+"papel": "Alertas e estatísticas regionais.",
+"crises": [
+"estreito-singapura",
+"sulu-celebes"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "ReCAAP",
+"u": "https://www.recaap.org/resources/ck/files/reports/half-year/ReCAAP%20ISC%20Half%20Yearly%20Report%202026.pdf"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "southern-spear",
+"sigla": "S.Spear",
+"nome": "Operação Southern Spear (SOUTHCOM)",
+"tipo": "Força estatal",
+"lat": 25.81,
+"lng": -80.35,
+"local": "Doral, Flórida",
+"resumo": "Campanha militar dos EUA que bombardeia barcos acusados de tráfico no Caribe e no Pacífico.",
+"papel": "Ataques letais a embarcações.",
+"crises": [
+"ataques-lanchas-eua",
+"venezuela"
+],
+"prio": 1,
+"fontes": [
+{
+"n": "Al Jazeera",
+"u": "https://www.aljazeera.com/news/2026/2/17/us-kills-11-people-in-three-strikes-on-alleged-drug-trafficking-vessels"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
+},
+{
+"id": "pacific-viper",
+"sigla": "P.Viper",
+"nome": "Operação Pacific Viper (Guarda Costeira dos EUA)",
+"tipo": "Força estatal",
+"lat": 37.78,
+"lng": -122.27,
+"local": "Alameda, Califórnia",
+"resumo": "Ofensiva de interdição de cocaína no Pacífico Oriental.",
+"papel": "Abordagem de lanchas e narcossubmarinos.",
+"crises": [
+"narco-maritimo"
+],
+"prio": 3,
+"fontes": [
+{
+"n": "Signal SCV",
+"u": "https://signalscv.com/2026/03/coast-guard-intercepts-semi-submersible-in-pacific-carrying-17600-pounds-of-cocaine/"
+}
+],
+"presencas": [],
+"eventos": [],
+"atualizado": "2026-11-29T11:30:00Z"
 }
 ]
