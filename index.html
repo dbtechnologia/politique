@@ -184,6 +184,14 @@ select{min-height:30px;padding:2px 6px;font-size:12.5px;border-radius:8px;flex:1
 #fhead b{color:var(--mute);font-weight:600;white-space:nowrap}
 #flast{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:300px}
 #fbody ol{max-height:26vh}
+#colpop{position:fixed;left:16px;top:66px;z-index:6;padding:10px 12px;width:min(380px,calc(100vw - 32px));font-size:12px;color:var(--mute)}
+#colpop .ch{display:flex;justify-content:space-between;gap:8px;color:var(--ink);font-size:13px}#colpop p{margin:6px 0 8px;line-height:1.4}
+#colpop .crow{display:flex;gap:6px;flex-wrap:wrap;align-items:center}#colpop select{min-height:34px;font-size:12px}
+#collog{margin:8px 0 0;padding:0 0 0 16px;max-height:150px;overflow:auto;line-height:1.35}#collog li{margin:2px 0}#collog li.bad{color:#ffb38a}
+#colinst{margin-top:8px}
+#bcol{position:relative}#coldot{position:absolute;right:3px;top:3px;width:6px;height:6px;border-radius:50%;background:transparent}
+#bcol.on #coldot{background:#5ee08a}#bcol.run #coldot{background:#ffd166;animation:pulse 1s infinite alternate}#bcol.err #coldot{background:#ff7a59}
+@keyframes pulse{to{opacity:.3}}
 #legpop{position:fixed;left:16px;top:66px;z-index:6;padding:10px 12px;max-width:min(420px,calc(100vw - 32px));font-size:12px;color:var(--mute)}
 #legpop .legend{border:0;padding:0}
 #legpop dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:10px 0 0}
@@ -249,6 +257,7 @@ body.lo .mk b{animation:none}body.lo #balloon.open{animation:none}
     <button class="ibtn" id="barm" type="button" aria-pressed="true" title="Facções e forças armadas (F)">ARM</button>
     <button class="ibtn" id="breset" type="button" title="Voltar à visão geral (R)">⟲</button>
     <button class="ibtn" id="bbrief" type="button" hidden title="Briefing global por IA">IA</button>
+    <button class="ibtn" id="bcol" type="button" hidden aria-expanded="false" aria-controls="colpop" title="Coletor automático de notícias">↻<i id="coldot"></i></button>
     <button class="ibtn" id="bq" type="button" aria-pressed="false" title="Modo leve para computadores simples (Q)">⚡</button>
     <button class="ibtn" id="bleg" type="button" aria-expanded="false" aria-controls="legpop" title="Legenda e atalhos">?</button>
   </div>
@@ -257,6 +266,14 @@ body.lo .mk b{animation:none}body.lo #balloon.open{animation:none}
     <div class="meter"><i id="tbar"></i></div><small id="tsub">Índice de tensão global</small>
   </div>
 </header>
+<div id="colpop" class="glass" hidden>
+  <div class="ch"><b>Coletor automático</b><span id="colst">desligado</span></div>
+  <p id="colmsg">Busca notícias na web sobre cada crise, extrai só fatos com data e fonte e atualiza o globo para todos os visitantes.</p>
+  <div class="crow"><button class="chip" id="coltog" type="button">Ativar</button><button class="chip" id="colnow" type="button" disabled>Coletar agora</button>
+   <select id="colint" aria-label="Intervalo entre ciclos"><option value="10">a cada 10 min</option><option value="20" selected>a cada 20 min</option><option value="45">a cada 45 min</option><option value="90">a cada 90 min</option></select></div>
+  <ol id="collog"></ol>
+  <button class="chip" id="colinst" type="button" hidden>Instalar como app para coletar em segundo plano</button>
+</div>
 <div id="legpop" class="glass" hidden>
   <div class="legend" id="legend"></div>
   <dl><dt><kbd>/</kbd></dt><dd>buscar</dd><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>crise anterior / próxima</dd><dt><kbd>Enter</kbd></dt><dd>abrir o 1º resultado da busca</dd>
@@ -610,7 +627,7 @@ $('#toggle').addEventListener('click',()=>toggleSide());
 
 const tog=(btn,el,on)=>{on=on??el.hidden;el.hidden=!on;btn.setAttribute('aria-expanded',on)};
 $('#bmore').addEventListener('click',()=>{tog($('#bmore'),$('#hdet'));$('#bmore').textContent=$('#hdet').hidden?'▾':'▴';placeLeg()});
-const placeLeg=()=>{$('#legpop').style.top=($('#hdr').getBoundingClientRect().bottom+8)+'px'};
+const placeLeg=()=>{const t=($('#hdr').getBoundingClientRect().bottom+8)+'px';$('#legpop').style.top=t;$('#colpop').style.top=t};
 $('#bleg').addEventListener('click',()=>{placeLeg();tog($('#bleg'),$('#legpop'))});
 $('#fhead').addEventListener('click',()=>tog($('#fhead'),$('#fbody')));
 function collapse(v){const s=$('#side'),min=v??!s.classList.contains('min');s.classList.toggle('min',min);$('#bcol').textContent=min?'+':'–';$('#bcol').setAttribute('aria-expanded',!min);try{localStorage.setItem('gc-min',min?'1':'0')}catch(e){}}
@@ -765,29 +782,170 @@ $('#bbrief').addEventListener('click',async()=>{
 /* ================= dados ao vivo ================= */
 const st=(cls,txt)=>{$('#ldot').className='dot '+cls;$('#lstate').textContent=txt};
 function showMeta(m){lastMeta=m;const t=m&&m.atualizadoEm;$('#lupd').textContent=t?`Última verificação ${rel(t)}`:''}
-const live={c:false,e:false};
+/* O banco (db) é uma camada sobre os arquivos publicados: cada documento substitui o item do arquivo com o mesmo id,
+   acrescenta itens novos, e "removido:true" retira um item. Assim o coletor grava só o que mudou. */
+const FILE={c:[],e:[]},OV={c:new Map(),e:new Map()};
+function merged(k){const out=new Map();for(const r of FILE[k])if(r&&r.id)out.set(String(r.id),r);
+  for(const [id,d] of OV[k]){if(d.removido)out.delete(id);else out.set(id,{...d,id})}return[...out.values()]}
+const applyAll=(k,ann)=>reconcile(k,merged(k),ann);
 Promise.all([fetch('crises.json',{cache:'no-store'}).then(r=>r.json()),fetch('entidades.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])
-  .then(([c,e])=>{if(!live.e)reconcile('e',e,false);if(!live.c)reconcile('c',c,false);log(`${K.c.store.size} crises e ${K.e.store.size} organizações e facções carregadas`)})
+  .then(([c,e])=>{FILE.c=arr(c);FILE.e=arr(e);applyAll('e',false);applyAll('c',false);log(`${K.c.store.size} crises e ${K.e.store.size} organizações e facções carregadas`)})
   .catch(()=>st('warn','Falha ao carregar o instantâneo'));
-function pollFiles(){setInterval(()=>{if(!live.c)fetch('crises.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(l=>reconcile('c',l,true)).catch(()=>{});
-  if(!live.e)fetch('entidades.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(l=>reconcile('e',l,true)).catch(()=>{})},120000)}
+setInterval(()=>{for(const [k,f] of [['c','crises.json'],['e','entidades.json']])
+  fetch(f+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(l=>{const sg=JSON.stringify(l);if(sg!==JSON.stringify(FILE[k])){FILE[k]=arr(l);applyAll(k,true)}}).catch(()=>{})},300000);
+let DB=null;
 (async()=>{
   try{SAMPLE=await window.claude?.use?.('sample')}catch(e){}if(SAMPLE)$('#bbrief').hidden=false;
-  let db=null;try{db=await window.claude?.use?.('db')}catch(e){}
-  if(!db){st('warn','Instantâneo publicado · verifica a cada 5 min');pollFiles();return}
+  try{DB=await window.claude?.use?.('db')}catch(e){}
+  if(!DB){st('warn','Instantâneo publicado · verifica a cada 5 min');return}
   st('warn','Sincronizando…');let ok=false;
   const timer=setTimeout(()=>{if(!ok)st('warn','Sem resposta do servidor; exibindo o último instantâneo')},10000);
-  const sub=(k,col)=>{let first=true;
-    db.collection(col).onSnapshot(snap=>{
+  const sub=(k,col)=>DB.collection(col).onSnapshot(snap=>{
       if(!snap.metadata.fromCache){ok=true;clearTimeout(timer);st('on','Ao vivo')}
-      if(first){first=false;if(snap.empty)return;live[k]=true;reconcile(k,snap.docs.map(d=>({...d.data(),id:d.data().id||d.id})),true);return}
-      live[k]=true;for(const ch of snap.docChanges()){const d=ch.doc.data()||{};
-        if(ch.type==='removed')remove(k,d.id||ch.doc.id,true);else upsert(k,{...d,id:d.id||ch.doc.id},true)}
-      flush();
-    },()=>{st('warn','Conexão encerrada · verificando o instantâneo a cada 5 min');pollFiles()});};
+      let ch=false;for(const c of snap.docChanges()){const id=c.doc.id;if(c.type==='removed')OV[k].delete(id);else OV[k].set(id,c.doc.data()||{});ch=true}
+      if(ch)applyAll(k,true);
+    },()=>st('warn','Conexão encerrada · verificando o instantâneo a cada 5 min'));
   sub('c','crises');sub('e','entidades');
-  db.doc('meta/status').onSnapshot(s=>{if(s.exists)showMeta(s.data())},()=>{});
+  DB.doc('meta/status').onSnapshot(s=>{if(s.exists)showMeta(s.data())},()=>{});
+  initCollector();
 })();
+
+/* ================= coletor automático =================
+   Roda no navegador do dono enquanto a página (ou o app instalado) estiver aberta.
+   1) busca notícias na web pelo conector "Parallel Search" do próprio dono;
+   2) pede ao Claude (sample) que extraia SOMENTE fatos datados presentes nos resultados, com o link de origem;
+   3) valida cada link contra o texto dos resultados e grava no banco; todos os visitantes recebem a mudança ao vivo. */
+const MS='Parallel Search',COLK='gc-col';
+let MCP=null,SCH=null,colOn=false,colBusy=false,colTimer=null,colFail=0,me=Math.random().toString(36).slice(2,10);
+const DISC=['conflito armado notícias de hoje','ataque terrorista hoje','tentativa de golpe de Estado','pirataria navio sequestrado esta semana','protestos violentos contra o governo hoje',
+ 'ataque de drones aeroporto fechado','cessar-fogo rompido','massacre facção criminosa','navio atacado estreito','eleição contestada crise política','sabotagem cabo submarino','sequestro em massa milícia'];
+const REG=['Américas','Europa','Oriente Médio','África','Ásia-Pacífico','Mares e oceanos','Espaço aéreo'];
+const today=()=>new Date().toISOString().slice(0,10);
+function clog(t,bad){const li=document.createElement('li');li.textContent=new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' · '+t;if(bad)li.className='bad';
+  const ol=$('#collog');ol.prepend(li);while(ol.children.length>30)ol.lastChild.remove()}
+function cstate(cls,txt){const b=$('#bcol');b.classList.remove('on','run','err');if(cls)b.classList.add(cls);$('#colst').textContent=txt}
+async function initCollector(){
+  try{MCP=await window.claude?.use?.('mcp')}catch(e){}
+  try{const D=await window.claude?.use?.('desktop');if(D&&D.install&&await D.install.state()==='available'){const bi=$('#colinst');bi.hidden=false;bi.onclick=()=>D.install.request().catch(()=>{})}}catch(e){}
+  if(!MCP||!SAMPLE||!DB)return;          // sem conector, IA ou banco: visitante comum, o coletor fica oculto
+  $('#bcol').hidden=false;
+  $('#bcol').addEventListener('click',()=>{placeLeg();tog($('#bcol'),$('#colpop'))});
+  $('#colint').value=localStorage.getItem(COLK+'-i')||'20';
+  $('#colint').addEventListener('change',e=>{localStorage.setItem(COLK+'-i',e.target.value);if(colOn)schedule(5000)});
+  $('#coltog').addEventListener('click',()=>colOn?stopCol('pausado'):startCol(true));
+  $('#colnow').addEventListener('click',()=>{if(colOn&&!colBusy)cycle()});
+  if(localStorage.getItem(COLK)==='on')startCol(false);
+}
+function stopCol(txt,bad){colOn=false;clearTimeout(colTimer);localStorage.setItem(COLK,'off');$('#coltog').textContent='Ativar';$('#colnow').disabled=true;cstate(bad?'err':'',txt)}
+async function startCol(click){
+  colOn=true;localStorage.setItem(COLK,'on');$('#coltog').textContent='Pausar';$('#colnow').disabled=false;cstate('on','ativo');
+  if(click){clog('Coletor ativado; o primeiro uso pede permissão para o conector e para a IA.')}
+  schedule(click?500:8000);
+}
+function schedule(ms){clearTimeout(colTimer);if(!colOn)return;
+  const base=(+$('#colint').value||20)*60000;colTimer=setTimeout(cycle,ms!=null?ms:Math.min(base*Math.pow(2,colFail),7200000))}
+async function schema(){
+  if(SCH)return SCH;
+  try{SCH=(await MCP.describeTool(MS,'web_search')).inputSchema||null}catch(e){}
+  if(!SCH){try{await MCP.callTool(MS,'web_search',{},{cache:false})}catch(e){if(['server_not_connected','not_in_manifest','needs_reauth','not_granted','blocked_by_policy'].includes(e&&e.code))throw e}
+    try{SCH=(await MCP.describeTool(MS,'web_search')).inputSchema||null}catch(e){}}
+  return SCH||{};
+}
+function inputFor(q,sc){const p=(sc&&sc.properties)||{},req=(sc&&sc.required)||[],o={};
+  for(const [k,v] of Object.entries(p)){const t=v&&v.type;
+    if(t==='string'&&(req.includes(k)||/quer|objective|^q$|search|prompt/i.test(k)))o[k]=q;
+    else if(t==='array'&&(req.includes(k)||/quer/i.test(k)))o[k]=[q];
+    else if((t==='integer'||t==='number')&&/max|limit|num|count|results/i.test(k))o[k]=8}
+  if(!Object.keys(o).length)o.query=q;return o}
+async function search(q){
+  const sc=await schema();
+  const r=await MCP.callTool(MS,'web_search',inputFor(q,sc),{cache:false});
+  const pl=r&&r.payload!==undefined?r.payload:(r&&r.content||[]).map(b=>b.text||'').join('\n');
+  return(typeof pl==='string'?pl:JSON.stringify(pl)).slice(0,16000);
+}
+const okDate=(d,min)=>/^\d{4}-\d{2}-\d{2}$/.test(d||'')&&d<=today()&&d>=min;
+const daysAgo=n=>new Date(Date.now()-n*864e5).toISOString().slice(0,10);
+function cleanEv(list,raw,min,seen){const out=[];
+  for(const e of arr(list)){if(!e||typeof e.texto!=='string'||typeof e.url!=='string')continue;
+    const u=e.url.trim();if(!/^https:\/\//.test(u)||!raw.includes(u))continue;      // o link precisa estar nos resultados da busca
+    if(!okDate(e.data,min))continue;const t=e.texto.trim().slice(0,220);const key=e.data+t.slice(0,40).toLowerCase();if(seen.has(key)||seen.has(u))continue;seen.add(key);seen.add(u);
+    const ev={data:e.data,texto:t,fonte:{n:String(e.fonte||new URL(u).hostname).slice(0,60),u}};
+    if(typeof e.lat==='number'&&typeof e.lng==='number'&&Math.abs(e.lat)<=90&&Math.abs(e.lng)<=180){ev.lat=e.lat;ev.lng=e.lng;ev.local=String(e.local||'').slice(0,60)}
+    out.push(ev);if(out.length>=3)break}
+  return out}
+const PRI={4:2,3:6,2:12,1:24};   // horas entre verificações por gravidade
+async function updateCrisis(c,meta){
+  const q=`${c.titulo.split(':')[0]} ${c.pais.split('/')[0]} notícias ${new Date().toLocaleDateString('pt-BR',{month:'long',year:'numeric'})}`;
+  const raw=await search(q);
+  const last=c.eventos.map(e=>e.data).filter(Boolean).sort().pop()||daysAgo(30);
+  const prompt=`Hoje é ${today()}. Você atualiza um monitor de crises. Use EXCLUSIVAMENTE os RESULTADOS DE BUSCA abaixo; não use conhecimento próprio.
+Crise: ${JSON.stringify({titulo:c.titulo,pais:c.pais,resumo:c.resumo,gravidade:c.severidade,tendencia:c.tendencia,ultimos:c.eventos.slice(0,5).map(e=>e.data+': '+e.texto)})}
+Liste acontecimentos NOVOS sobre ESTA crise com data explícita nos resultados, posteriores a ${last} e não repetidos acima. Para cada um: data (AAAA-MM-DD), texto em português do Brasil (até 160 caracteres, neutro, factual), url copiada exatamente dos resultados, fonte (nome do veículo) e, se o local estiver claro, local, lat e lng.
+Só altere "resumo" (até 260 caracteres), "gravidade" (1 baixa a 4 crítica, no máximo 1 nível de mudança) ou "tendencia" (escalando|estável|desescalando) se os novos fatos justificarem claramente; senão omita.
+Responda só JSON: {"novos":[{"data":"","texto":"","url":"","fonte":"","local":"","lat":0,"lng":0}],"resumo":"","gravidade":0,"tendencia":""}. Se não houver nada novo: {"novos":[]}.
+RESULTADOS DE BUSCA:
+${raw}`;
+  const r=await SAMPLE.json(prompt,{modelTier:'default',cache:false});
+  const seen=new Set([...c.eventos.map(e=>e.data+e.texto.slice(0,40).toLowerCase()),...c.fontes.map(f=>f.u)]);
+  const nov=cleanEv(r&&r.novos,raw,last<daysAgo(45)?daysAgo(45):last,seen);
+  meta.checked[c.id]=new Date().toISOString();
+  if(!nov.length)return 0;
+  const o=JSON.parse(JSON.stringify(c));
+  o.eventos=[...nov.map(({fonte,...e})=>e),...o.eventos].sort((a,b)=>(b.data||'').localeCompare(a.data||'')).slice(0,30);
+  for(const e of nov)if(!o.fontes.some(f=>f.u===e.fonte.u))o.fontes.unshift(e.fonte);o.fontes=o.fontes.slice(0,24);
+  if(r.resumo&&typeof r.resumo==='string'&&r.resumo.length>40)o.resumo=r.resumo.slice(0,300);
+  const g=Math.round(+r.gravidade);if(g>=1&&g<=4&&Math.abs(g-c.severidade)===1)o.severidade=g;
+  if(['escalando','estável','desescalando'].includes(r.tendencia))o.tendencia=r.tendencia;
+  o.atualizado=new Date().toISOString();o.coletor=true;
+  await DB.doc('crises/'+c.id).set(o);
+  clog(`${c.titulo.split(':')[0]}: ${nov.length} novo(s) acontecimento(s)`);
+  return nov.length;
+}
+async function discover(meta){
+  const q=DISC[(meta.disc||0)%DISC.length];meta.disc=(meta.disc||0)+1;
+  const raw=await search(q);
+  const known=[...K.c.store.values()].map(c=>c.titulo);
+  const prompt=`Hoje é ${today()}. Use EXCLUSIVAMENTE os RESULTADOS DE BUSCA abaixo; não use conhecimento próprio.
+Situações já monitoradas: ${JSON.stringify(known)}
+Há nos resultados uma crise política, conflito, ataque, golpe, ação de facção, pirataria ou crime aéreo dos últimos 10 dias que NÃO corresponda a nenhuma situação já monitorada (nem como parte dela)? Se houver dúvida, responda {"nova":null}.
+Se houver, devolva só JSON: {"nova":{"id":"slug-curto","titulo":"Lugar: descrição curta","pais":"","regiao":"${REG.join('|')}","categoria":"","severidade":1-4,"tendencia":"escalando|estável|desescalando","lat":0,"lng":0,"local":"","resumo":"até 260 caracteres","contexto":"até 300 caracteres","eventos":[{"data":"AAAA-MM-DD","texto":"","url":"copiada dos resultados","fonte":""}]}}. Texto em português do Brasil, neutro.
+RESULTADOS DE BUSCA:
+${raw}`;
+  const r=await SAMPLE.json(prompt,{modelTier:'default',cache:false});const n=r&&r.nova;if(!n||typeof n!=='object')return 0;
+  const id=String(n.id||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,40);
+  if(!id||K.c.store.has(id)||!REG.includes(n.regiao)||typeof n.lat!=='number'||typeof n.lng!=='number'||Math.abs(n.lat)>90||Math.abs(n.lng)>180)return 0;
+  const ev=cleanEv(n.eventos,raw,daysAgo(10),new Set());if(!ev.length)return 0;
+  const tl=String(n.titulo||'').toLowerCase();if(known.some(t=>t.toLowerCase()===tl))return 0;
+  const o={id,titulo:String(n.titulo).slice(0,90),pais:String(n.pais||'').slice(0,80),regiao:n.regiao,categoria:String(n.categoria||'Crise política').slice(0,40),
+    severidade:Math.min(3,Math.max(1,Math.round(+n.severidade||2))),tendencia:['escalando','estável','desescalando'].includes(n.tendencia)?n.tendencia:'estável',
+    lat:n.lat,lng:n.lng,local:String(n.local||'').slice(0,60),resumo:String(n.resumo||'').slice(0,300),contexto:String(n.contexto||'').slice(0,320),
+    eventos:ev.map(({fonte,...e})=>e),fontes:ev.map(e=>e.fonte),atores:[],numeros:[],arcos:[],paises:[],atualizado:new Date().toISOString(),coletor:true,nova:true};
+  await DB.doc('crises/'+id).set(o);clog(`Nova situação detectada: ${o.titulo}`);return 1;
+}
+async function cycle(){
+  if(!colOn||colBusy)return;colBusy=true;cstate('run','coletando…');
+  let meta={checked:{},disc:0};
+  try{
+    const ms=await DB.doc('meta/coletor').get();if(ms.exists)meta={checked:{},disc:0,...ms.data()};
+    if(meta.lease&&meta.lease.by!==me&&meta.lease.ate>Date.now()){clog('Outra janela do coletor está trabalhando; aguardando.');return}
+    meta.lease={by:me,ate:Date.now()+15*60000};await DB.doc('meta/coletor').set(meta);   // falha aqui = sem permissão de escrita
+    const now=Date.now(),due=[...K.c.store.values()].map(c=>{const t=Date.parse(meta.checked[c.id]||0)||0;return{c,over:(now-t)/3600000/(PRI[c.severidade]||12)}})
+      .filter(x=>x.over>=1).sort((a,b)=>b.over-a.over).slice(0,3);
+    let n=0;for(const {c} of due){if(!colOn)break;n+=await updateCrisis(c,meta)}
+    n+=await discover(meta);
+    meta.lease=null;meta.ultimo=new Date().toISOString();await DB.doc('meta/coletor').set(meta);
+    await DB.doc('meta/status').set({atualizadoEm:meta.ultimo,fonte:'coletor'});
+    clog(due.length?`Ciclo concluído: ${due.length} crise(s) verificada(s), ${n} mudança(s).`:`Ciclo concluído: tudo em dia, ${n} mudança(s).`);
+    colFail=0;cstate('on','ativo · último ciclo '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}));
+  }catch(e){const c=e&&e.code;colFail++;
+    if(c==='server_not_connected'||c==='needs_reauth'){stopCol('conector ausente',true);clog(`Adicione (ou reconecte) o conector “${MS}” em claude.ai › Configurações › Conectores e ative de novo.`,true)}
+    else if(c==='not_in_manifest'||c==='not_granted'||c==='blocked_by_policy'||c==='approval_required'){stopCol('sem permissão',true);clog('A permissão para o conector ou para a IA foi negada. Ative de novo para pedir outra vez.',true)}
+    else if(e&&(e.code==='permission-denied'||/permission|denied|insufficient/i.test(e.message||''))){stopCol('só o dono coleta',true);clog('Somente o dono do globo pode gravar atualizações.',true)}
+    else if(c==='rate_limited'){cstate('err','limite de uso · nova tentativa mais tarde');clog('Limite de uso da IA atingido; o próximo ciclo será adiado.',true)}
+    else{cstate('err','falha temporária');clog('Falha temporária ('+(c||'erro')+'); nova tentativa no próximo ciclo.',true)}
+    try{meta.lease=null;await DB.doc('meta/coletor').set(meta)}catch(_){}
+  }finally{colBusy=false;schedule()}
+}
 }
 </script>
 </body>
