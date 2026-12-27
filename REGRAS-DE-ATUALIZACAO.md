@@ -19,7 +19,7 @@ O repositório é público. Não grave nele nomes, e-mails, identificadores inte
 ### 1. Preparar
 
 1. Leia este arquivo e a memória do projeto sobre o Globo de Crises.
-2. Obtenha o repositório. Se o pull request do Globo estiver aberto, trabalhe no branch dele. Se já foi mesclado, use o branch `globo-atualizacao-diaria`, criado a partir do branch principal, e reaproveite o pull request desse branch se houver um aberto.
+2. Obtenha o repositório. Trabalhe no branch principal (`main`), atualizado com o que está no GitHub.
 3. Liste os arquivos do artifact e compare o `sha256` de `crises.json`, `entidades.json`, `index.html` e `motor.js` com os do repositório. Se diferirem, a versão do artifact é a que vale: baixe-a antes de mudar qualquer coisa.
 4. Leia as coleções `crises/` e `entidades/` do banco do artifact. Elas guardam o que o botão ↻ da página coletou. Confira cada item como qualquer novidade (passos 3 e 4) e incorpore aos arquivos o que se confirmar.
 5. Rode `node ferramentas/dados.js validar`. Corrija erros antes de seguir.
@@ -87,7 +87,7 @@ O repositório é público. Não grave nele nomes, e-mails, identificadores inte
 3. Atualize `meta/status` no banco: `atualizadoEm` (hora UTC), `fonte: "rodada diária"` e `resumo` com as contagens reais.
 4. Regenere a lista com `node ferramentas/dados.js lista <arquivo>`.
 5. Copie o build completo para a pasta de build.
-6. Faça um commit com o que mudou e envie ao GitHub. Nunca force o envio, não mescle o pull request e não escreva direto no branch principal.
+6. Faça um commit com o que mudou e envie direto ao branch principal, sem pull request, por decisão do dono do projeto. Isso vale para dados (`crises.json`, `entidades.json`) e só depois de o passo 6 passar. Nunca force o envio: se o GitHub recusar porque há commits novos, traga-os, repita o passo 6 e envie de novo.
 7. Escreva o relatório do dia: crises e atores revisados, fatos novos, crises criadas, conflitos entre fontes, o que ficou vencido na fila e o que não pôde ser feito.
 8. Avise o dono do projeto em português, em poucas linhas, com o que mudou de mais importante. Sem mudança relevante, diga isso em uma linha.
 
@@ -110,4 +110,4 @@ Uma vez por semana, na rodada de domingo, faça também:
 5. Nada de desfoque de fundo, granulado ou sombra animada em CSS: foi o que mais pesava na versão antiga.
 6. Animação só com `transform` e `opacity`. Respeite a preferência do sistema por menos movimento.
 7. Sem bibliotecas externas. Mudança no motor passa por `testar.js` e por comparação de quadros por segundo com `medir.js`, nas mesmas condições; perda acima de 10% em qualquer modo impede a entrega.
-8. A rodada diária mexe só em dados. Mudança na página vai em commit separado, com captura de tela dos dois modos.
+8. A rodada diária mexe só em dados. Mudança na página, no motor, nas ferramentas ou nestas regras vai em pull request separado, com captura de tela dos dois modos quando afetar o visual.
