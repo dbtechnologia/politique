@@ -41,6 +41,13 @@ O repositório é público. Não grave nele nomes, e-mails, identificadores inte
 
 ### 3. Buscar
 
+**Limite: 15 minutos por rodada diária**, contados da primeira à última busca ou abertura de página, incluindo a conferência do passo 4 e, aos domingos, as buscas da Parte B. Testes e entrega não contam.
+
+- Grave a hora de início com `date +%s > /tmp/inicio-buscas` e confira o tempo antes de cada lote com `echo $(( ($(date +%s) - $(cat /tmp/inicio-buscas)) / 60 ))`.
+- Faça buscas e aberturas de página em lotes paralelos. Comece pelos agregadores e pelas crises críticas; depois, altas, descoberta e o resto da fila.
+- Aos 12 minutos, não abra assunto novo: só termine de conferir o que já encontrou. Aos 15, pare.
+- O que não couber fica na fila do dia seguinte, sem mudar a data do registro, e entra no relatório. O limite vale mais que os prazos do passo 2 e que as quantidades mínimas deste passo. A qualidade da conferência não diminui: fato não conferido não é gravado.
+
 1. **Fontes já citadas.** Para cada crise da fila, procure novidades nos veículos que a ficha já cita (`node ferramentas/dados.js dominios` mostra todos os do projeto).
 2. **Fontes dentro das fontes.** Abra a primeira matéria encontrada e siga as referências dela até a origem do fato: comunicado oficial, documento da ONU, base de dados, agência que apurou. Cite a origem junto com a matéria. Pare quando chegar a quem viu, mediu ou decidiu.
 3. **Agregadores**, que cobrem muitas crises de uma vez: Just Security (Early Edition), ISW/Critical Threats (Ucrânia, Irã, África), ACLED, Crisis Group (CrisisWatch), Security Council Report, OCHA/ReliefWeb, IRC, Long War Journal, avisos UKMTO e ReCAAP.
